@@ -1,0 +1,905 @@
+Ticket ID,Subject,Ticket status,Priority,Ticket type,Via,Assignee name,Group,Created at,First reply time (min),Full resolution time (min),Satisfaction
+50000,Charged twice for subscription,Solved,urgent,Billing,Web form,Mia Support,Tier 1,2026-11-02 04:25:41 UTC,8,18,Good
+50001,Charged twice for subscription,Solved,normal,Billing,Email,Ava Agent,Billing,2026-11-13 18:07:14 UTC,85,340,Good
+50002,Charged twice for subscription,Pending,normal,Billing,Web form,Leo Agent,Tier 1,2026-10-22 22:04:36 UTC,118,,Bad
+50003,CSV export for weekly review,Solved,low,Feature request,Web form,Mia Support,Tier 1,2026-10-27 18:19:33 UTC,373,1086,
+50004,Can't log in after password reset,Solved,normal,Account,Email,Ava Agent,Billing,2026-10-15 17:36:50 UTC,79,333,
+50005,Production API returning 500 errors,Solved,normal,Technical,Web form,Ava Agent,Tier 1,2026-11-20 21:52:28 UTC,270,1994,
+50006,CSV export for weekly review,Solved,urgent,Feature request,Web form,Mia Support,Tier 1,2026-10-19 07:25:25 UTC,6,93,Good
+50007,Charged twice for subscription,Solved,normal,Billing,Chat,Adam Admin,Tier 1,2026-10-23 07:42:14 UTC,141,301,Bad
+50008,Charged twice for subscription,Solved,normal,Billing,Web form,Ava Agent,Tier 1,2026-11-13 19:41:43 UTC,210,672,Good
+50009,Invoice shows wrong company name,Solved,urgent,Billing,Web form,Adam Admin,Billing,2026-10-23 10:38:03 UTC,6,184,Good
+50010,CSV export for weekly review,Solved,normal,Feature request,Chat,Adam Admin,Tier 1,2026-10-19 15:29:30 UTC,225,1332,Bad
+50011,Invoice shows wrong company name,Solved,normal,Billing,Email,Noah Support,Tier 1,2026-12-04 16:19:41 UTC,71,824,
+50012,CSV export for weekly review,Pending,normal,Feature request,Email,Leo Agent,Tier 1,2026-11-29 07:12:33 UTC,79,,Good
+50013,Charged twice for subscription,Solved,normal,Billing,Chat,Adam Admin,Tier 1,2026-10-22 19:57:39 UTC,342,1599,
+50014,Dashboard loads slowly,Solved,high,Technical,Email,Ava Agent,Billing,2026-12-04 12:47:05 UTC,19,123,
+50015,Webhook deliveries failing,Solved,urgent,Technical,Email,Ava Agent,Billing,2026-10-20 06:52:55 UTC,3,76,Good
+50016,Question about data retention,Solved,normal,Other,Web form,Leo Agent,Billing,2026-11-10 18:52:57 UTC,379,1044,Good
+50017,Invoice shows wrong company name,Solved,normal,Billing,Chat,Ava Agent,Tier 1,2026-11-26 15:39:46 UTC,73,965,Good
+50018,Question about data retention,Solved,urgent,Other,Chat,Leo Agent,Billing,2026-10-12 03:32:28 UTC,9,28,Good
+50019,Webhook deliveries failing,Solved,low,Technical,Email,Leo Agent,Billing,2026-12-02 08:59:35 UTC,136,1225,Good
+50020,Can't log in after password reset,Solved,high,Account,Web form,Mia Support,Tier 1,2026-10-19 04:45:41 UTC,26,95,Good
+50021,Question about data retention,Open,normal,Other,Email,Ava Agent,Tier 1,2026-10-16 11:01:21 UTC,188,,Good
+50022,Dashboard loads slowly,Solved,low,Technical,Chat,Noah Support,Tier 2,2026-10-12 05:17:48 UTC,1055,4879,
+50023,Dashboard loads slowly,Solved,normal,Technical,Web form,Noah Support,Tier 1,2026-10-16 01:51:44 UTC,304,842,Good
+50024,Charged twice for subscription,Solved,high,Billing,Email,Adam Admin,Tier 1,2026-11-24 03:10:16 UTC,36,171,Good
+50025,CSV export for weekly review,Solved,high,Feature request,Web form,Noah Support,Tier 2,2026-11-25 17:12:32 UTC,28,371,Bad
+50026,Dashboard loads slowly,Solved,normal,Technical,Email,Mia Support,Billing,2026-12-07 10:12:53 UTC,96,1084,Bad
+50027,Charged twice for subscription,Solved,normal,Billing,Web form,Ava Agent,Tier 2,2026-10-30 07:44:18 UTC,51,430,Good
+50028,Invoice shows wrong company name,Solved,high,Billing,Chat,Leo Agent,Billing,2026-11-19 00:05:16 UTC,42,117,
+50029,Can't log in after password reset,Solved,normal,Account,Chat,Noah Support,Billing,2026-11-27 19:24:48 UTC,118,861,Good
+50030,Question about data retention,Open,normal,Other,Email,Ava Agent,Tier 1,2026-11-23 16:08:58 UTC,198,,Good
+50031,CSV export for weekly review,Solved,normal,Feature request,Email,Noah Support,Billing,2026-11-04 03:24:53 UTC,191,1226,Good
+50032,Invoice shows wrong company name,Solved,low,Billing,Web form,Ava Agent,Tier 2,2026-11-14 15:16:51 UTC,53,418,
+50033,Webhook deliveries failing,Solved,urgent,Technical,Email,Mia Support,Tier 1,2026-10-30 01:39:40 UTC,4,72,Good
+50034,Production API returning 500 errors,Solved,normal,Technical,Web form,Ava Agent,Tier 2,2026-12-04 06:43:31 UTC,69,738,Good
+50035,Webhook deliveries failing,Solved,low,Technical,Email,Adam Admin,Tier 1,2026-11-29 14:17:24 UTC,144,1994,Good
+50036,Charged twice for subscription,Solved,low,Billing,Email,Adam Admin,Tier 1,2026-12-02 12:01:10 UTC,364,2552,Good
+50037,Webhook deliveries failing,Open,normal,Technical,Web form,Mia Support,Tier 2,2026-11-03 12:07:59 UTC,260,,
+50038,Production API returning 500 errors,Solved,normal,Technical,Email,Mia Support,Billing,2026-10-30 01:53:42 UTC,105,4377,Good
+50039,Enable SSO for our team,Open,normal,Account,Email,Mia Support,Tier 2,2026-11-24 01:59:46 UTC,318,,Good
+50040,Webhook deliveries failing,Solved,normal,Technical,Web form,Noah Support,Tier 1,2026-10-31 20:16:25 UTC,136,461,Good
+50041,Question about data retention,Solved,high,Other,Chat,Leo Agent,Tier 1,2026-11-02 14:27:08 UTC,14,90,
+50042,Production API returning 500 errors,Open,normal,Technical,Email,Adam Admin,Tier 1,2026-11-05 16:13:24 UTC,52,,Good
+50043,Charged twice for subscription,Pending,high,Billing,Web form,Leo Agent,Tier 1,2026-11-20 13:19:54 UTC,22,,Good
+50044,CSV export for weekly review,Solved,urgent,Feature request,Email,Ava Agent,Tier 2,2026-10-21 21:06:52 UTC,2,45,Good
+50045,Charged twice for subscription,Solved,urgent,Billing,Email,Ava Agent,Tier 2,2026-11-17 12:16:14 UTC,4,127,
+50046,Enable SSO for our team,Solved,urgent,Account,Chat,Mia Support,Tier 2,2026-10-30 15:56:43 UTC,4,30,Bad
+50047,Invoice shows wrong company name,Solved,high,Billing,Web form,Ava Agent,Billing,2026-10-24 23:54:32 UTC,89,421,Good
+50048,Charged twice for subscription,Pending,low,Billing,Chat,Ava Agent,Tier 1,2026-10-22 13:58:42 UTC,107,,
+50049,Question about data retention,Solved,normal,Other,Web form,Ava Agent,Tier 2,2026-11-02 05:41:59 UTC,91,529,Good
+50050,Enable SSO for our team,Open,normal,Account,Web form,Adam Admin,Billing,2026-12-02 17:48:13 UTC,108,,
+50051,Charged twice for subscription,Solved,normal,Billing,Web form,Noah Support,Tier 1,2026-10-09 20:49:25 UTC,93,201,Good
+50052,Production API returning 500 errors,Solved,urgent,Technical,Web form,Mia Support,Tier 1,2026-11-24 10:59:17 UTC,3,128,
+50053,Dashboard loads slowly,Solved,normal,Technical,Email,Mia Support,Tier 1,2026-10-23 23:19:52 UTC,84,309,Good
+50054,Question about data retention,Solved,normal,Other,Chat,Leo Agent,Billing,2026-10-14 01:30:35 UTC,119,658,Good
+50055,Production API returning 500 errors,Solved,high,Technical,Email,Leo Agent,Tier 1,2026-11-27 03:49:53 UTC,40,316,Good
+50056,Enable SSO for our team,Solved,high,Account,Email,Ava Agent,Tier 1,2026-12-03 06:20:04 UTC,16,242,Good
+50057,Production API returning 500 errors,Solved,high,Technical,Chat,Adam Admin,Billing,2026-11-29 11:02:56 UTC,61,106,
+50058,Charged twice for subscription,Solved,normal,Billing,Email,Ava Agent,Tier 2,2026-10-15 19:22:13 UTC,64,297,Good
+50059,Webhook deliveries failing,Solved,urgent,Technical,Email,Noah Support,Tier 1,2026-11-05 19:19:04 UTC,7,26,Bad
+50060,Production API returning 500 errors,Solved,normal,Technical,Web form,Leo Agent,Tier 1,2026-11-06 08:26:18 UTC,294,2523,Good
+50061,Enable SSO for our team,Open,normal,Account,Email,Adam Admin,Tier 2,2026-10-21 03:52:05 UTC,52,,Good
+50062,CSV export for weekly review,Solved,normal,Feature request,Email,Noah Support,Billing,2026-10-22 02:06:24 UTC,22,311,
+50063,Webhook deliveries failing,Solved,low,Technical,Email,Leo Agent,Tier 1,2026-10-22 07:39:25 UTC,137,1007,
+50064,Charged twice for subscription,Solved,normal,Billing,Chat,Mia Support,Tier 2,2026-11-27 17:53:48 UTC,80,461,Good
+50065,Dashboard loads slowly,Solved,urgent,Technical,Web form,Leo Agent,Tier 2,2026-11-08 14:32:28 UTC,11,18,Good
+50066,Invoice shows wrong company name,Solved,low,Billing,Email,Ava Agent,Billing,2026-10-14 11:27:23 UTC,244,3345,
+50067,Invoice shows wrong company name,Solved,high,Billing,Chat,Adam Admin,Tier 2,2026-11-21 00:54:04 UTC,128,196,Good
+50068,Production API returning 500 errors,Solved,normal,Technical,Web form,Adam Admin,Tier 2,2026-11-13 15:13:37 UTC,67,342,Good
+50069,Charged twice for subscription,Open,normal,Billing,Web form,Noah Support,Billing,2026-11-27 03:49:33 UTC,26,,
+50070,Can't log in after password reset,Solved,normal,Account,Email,Adam Admin,Billing,2026-11-25 11:16:24 UTC,53,591,Good
+50071,Can't log in after password reset,Solved,normal,Account,Web form,Ava Agent,Tier 1,2026-11-20 18:59:42 UTC,185,438,Good
+50072,Charged twice for subscription,Solved,normal,Billing,Email,Leo Agent,Tier 2,2026-11-19 01:01:03 UTC,68,724,Bad
+50073,Webhook deliveries failing,Solved,normal,Technical,Web form,Ava Agent,Tier 1,2026-11-11 04:00:59 UTC,111,227,Bad
+50074,CSV export for weekly review,Open,normal,Feature request,Email,Noah Support,Billing,2026-11-16 11:38:41 UTC,125,,Bad
+50075,Question about data retention,Solved,normal,Other,Chat,Mia Support,Billing,2026-10-22 16:38:41 UTC,88,696,Good
+50076,CSV export for weekly review,Pending,urgent,Feature request,Chat,Ava Agent,Tier 2,2026-11-05 13:47:58 UTC,10,,Bad
+50077,Webhook deliveries failing,Open,urgent,Technical,Web form,Adam Admin,Billing,2026-11-22 16:16:18 UTC,8,,Good
+50078,Question about data retention,Solved,normal,Other,Chat,Adam Admin,Tier 1,2026-12-03 20:58:44 UTC,560,2160,Good
+50079,Dashboard loads slowly,Solved,urgent,Technical,Email,Ava Agent,Tier 1,2026-11-17 18:58:10 UTC,1,9,
+50080,Question about data retention,Solved,low,Other,Web form,Mia Support,Tier 1,2026-11-26 06:52:52 UTC,121,4042,Good
+50081,Enable SSO for our team,Solved,high,Account,Email,Mia Support,Billing,2026-11-28 09:20:21 UTC,45,93,
+50082,Webhook deliveries failing,Solved,normal,Technical,Web form,Ava Agent,Tier 1,2026-11-03 22:03:34 UTC,345,679,Good
+50083,Can't log in after password reset,Solved,low,Account,Chat,Ava Agent,Tier 2,2026-10-17 05:31:37 UTC,252,3146,
+50084,Can't log in after password reset,Solved,urgent,Account,Web form,Noah Support,Billing,2026-11-23 03:40:20 UTC,14,71,Good
+50085,Dashboard loads slowly,Solved,normal,Technical,Email,Mia Support,Billing,2026-12-07 20:14:29 UTC,493,1341,Good
+50086,Production API returning 500 errors,Solved,normal,Technical,Web form,Noah Support,Tier 1,2026-11-02 14:28:44 UTC,46,1355,
+50087,Dashboard loads slowly,Solved,high,Technical,Email,Leo Agent,Tier 2,2026-12-06 19:33:22 UTC,81,119,
+50088,Invoice shows wrong company name,Pending,high,Billing,Web form,Ava Agent,Tier 1,2026-11-09 06:06:40 UTC,93,,Good
+50089,Enable SSO for our team,Solved,normal,Account,Chat,Noah Support,Tier 1,2026-11-25 00:47:15 UTC,168,3165,Bad
+50090,Production API returning 500 errors,Solved,normal,Technical,Web form,Mia Support,Tier 2,2026-11-20 14:27:20 UTC,46,2789,Good
+50091,Dashboard loads slowly,Open,low,Technical,Chat,Adam Admin,Tier 1,2026-11-19 13:33:43 UTC,116,,
+50092,Question about data retention,Solved,urgent,Other,Chat,Leo Agent,Tier 2,2026-11-10 06:45:30 UTC,15,30,Good
+50093,Charged twice for subscription,Solved,high,Billing,Email,Leo Agent,Tier 2,2026-12-04 23:39:22 UTC,29,351,
+50094,CSV export for weekly review,Solved,high,Feature request,Email,Adam Admin,Billing,2026-12-03 07:51:25 UTC,111,267,Bad
+50095,Question about data retention,Solved,normal,Other,Chat,Adam Admin,Tier 2,2026-11-29 14:18:48 UTC,247,1306,Bad
+50096,Can't log in after password reset,Solved,high,Account,Web form,Leo Agent,Tier 2,2026-11-11 23:51:17 UTC,20,149,
+50097,Dashboard loads slowly,Solved,normal,Technical,Web form,Adam Admin,Billing,2026-10-13 18:57:20 UTC,72,887,Good
+50098,CSV export for weekly review,Solved,normal,Feature request,Chat,Noah Support,Billing,2026-10-20 07:11:49 UTC,194,2998,
+50099,CSV export for weekly review,Solved,normal,Feature request,Email,Mia Support,Tier 1,2026-10-24 16:05:47 UTC,63,609,Good
+50100,Can't log in after password reset,Solved,normal,Account,Chat,Ava Agent,Tier 1,2026-11-15 00:10:53 UTC,155,1546,Bad
+50101,Charged twice for subscription,Solved,normal,Billing,Email,Ava Agent,Tier 1,2026-11-20 00:01:39 UTC,290,3032,
+50102,Can't log in after password reset,Solved,normal,Account,Web form,Noah Support,Tier 1,2026-11-19 10:06:55 UTC,282,1742,
+50103,Production API returning 500 errors,Solved,low,Technical,Chat,Adam Admin,Tier 1,2026-10-31 12:21:32 UTC,183,1366,Good
+50104,Question about data retention,Solved,low,Other,Chat,Noah Support,Tier 2,2026-11-20 01:25:46 UTC,256,2216,Bad
+50105,Invoice shows wrong company name,Solved,high,Billing,Email,Mia Support,Tier 1,2026-11-19 22:44:38 UTC,53,327,
+50106,Question about data retention,Pending,normal,Other,Chat,Noah Support,Tier 1,2026-11-19 04:50:19 UTC,220,,
+50107,Enable SSO for our team,Pending,normal,Account,Web form,Noah Support,Tier 1,2026-11-27 13:36:44 UTC,40,,Good
+50108,Enable SSO for our team,Solved,urgent,Account,Chat,Noah Support,Tier 1,2026-11-11 04:40:00 UTC,10,87,Good
+50109,Dashboard loads slowly,Pending,normal,Technical,Email,Ava Agent,Tier 1,2026-11-25 01:23:49 UTC,25,,Good
+50110,Invoice shows wrong company name,Pending,normal,Billing,Web form,Leo Agent,Tier 1,2026-12-02 21:52:39 UTC,63,,
+50111,Enable SSO for our team,Solved,normal,Account,Web form,Ava Agent,Billing,2026-10-18 05:40:51 UTC,241,383,
+50112,Charged twice for subscription,Solved,low,Billing,Chat,Mia Support,Billing,2026-11-23 19:21:55 UTC,293,740,
+50113,Charged twice for subscription,Solved,normal,Billing,Chat,Leo Agent,Tier 2,2026-10-27 14:18:44 UTC,82,1191,
+50114,Invoice shows wrong company name,Pending,normal,Billing,Chat,Ava Agent,Billing,2026-11-26 15:22:34 UTC,116,,Good
+50115,Charged twice for subscription,Solved,normal,Billing,Chat,Noah Support,Tier 2,2026-11-24 08:37:48 UTC,112,4903,
+50116,Webhook deliveries failing,Solved,high,Technical,Chat,Leo Agent,Tier 1,2026-11-12 18:12:12 UTC,8,115,Good
+50117,Can't log in after password reset,Solved,normal,Account,Email,Ava Agent,Tier 1,2026-12-07 11:55:06 UTC,191,945,Good
+50118,Webhook deliveries failing,Solved,high,Technical,Email,Ava Agent,Billing,2026-12-02 18:31:37 UTC,68,167,Good
+50119,Invoice shows wrong company name,Solved,low,Billing,Email,Ava Agent,Billing,2026-11-23 15:54:58 UTC,2824,4527,Good
+50120,Webhook deliveries failing,Solved,high,Technical,Web form,Ava Agent,Tier 1,2026-10-23 05:23:15 UTC,9,90,Good
+50121,Production API returning 500 errors,Solved,normal,Technical,Web form,Mia Support,Tier 2,2026-11-26 06:43:47 UTC,95,653,Good
+50122,Charged twice for subscription,Solved,normal,Billing,Email,Mia Support,Tier 1,2026-10-27 04:58:43 UTC,26,300,Bad
+50123,Webhook deliveries failing,Solved,normal,Technical,Email,Adam Admin,Tier 2,2026-11-10 10:20:52 UTC,147,1403,Good
+50124,Production API returning 500 errors,Solved,normal,Technical,Web form,Ava Agent,Tier 2,2026-10-21 08:36:53 UTC,48,882,
+50125,Webhook deliveries failing,Solved,urgent,Technical,Web form,Leo Agent,Tier 2,2026-12-04 08:15:59 UTC,6,48,Good
+50126,Webhook deliveries failing,Solved,normal,Technical,Web form,Leo Agent,Tier 1,2026-10-20 05:33:49 UTC,76,193,Good
+50127,Webhook deliveries failing,Solved,urgent,Technical,Chat,Mia Support,Tier 1,2026-11-22 06:37:19 UTC,13,54,Good
+50128,Production API returning 500 errors,Solved,high,Technical,Web form,Mia Support,Billing,2026-12-03 15:08:55 UTC,72,202,
+50129,CSV export for weekly review,Solved,normal,Feature request,Web form,Noah Support,Tier 1,2026-10-14 03:46:31 UTC,131,487,Good
+50130,Charged twice for subscription,Solved,low,Billing,Email,Leo Agent,Tier 1,2026-12-04 23:12:16 UTC,340,920,Good
+50131,Production API returning 500 errors,Solved,high,Technical,Web form,Leo Agent,Tier 1,2026-11-10 18:32:48 UTC,37,86,
+50132,Question about data retention,Solved,urgent,Other,Chat,Adam Admin,Tier 2,2026-11-06 13:38:53 UTC,5,256,
+50133,Can't log in after password reset,Solved,high,Account,Web form,Leo Agent,Billing,2026-10-13 16:09:43 UTC,26,138,Bad
+50134,CSV export for weekly review,Solved,normal,Feature request,Email,Noah Support,Tier 1,2026-10-26 13:25:49 UTC,156,1032,Good
+50135,Production API returning 500 errors,Pending,normal,Technical,Chat,Adam Admin,Tier 2,2026-11-12 01:18:07 UTC,740,,Good
+50136,CSV export for weekly review,Solved,normal,Feature request,Chat,Adam Admin,Billing,2026-10-16 17:18:53 UTC,158,280,Good
+50137,Question about data retention,Solved,normal,Other,Web form,Adam Admin,Tier 1,2026-11-27 10:14:12 UTC,349,2033,Good
+50138,Can't log in after password reset,Solved,normal,Account,Email,Leo Agent,Tier 2,2026-11-27 05:35:04 UTC,44,466,Good
+50139,Production API returning 500 errors,Solved,low,Technical,Chat,Leo Agent,Tier 2,2026-11-04 21:12:39 UTC,263,5991,
+50140,CSV export for weekly review,Pending,normal,Feature request,Web form,Adam Admin,Tier 2,2026-10-09 17:37:07 UTC,233,,Good
+50141,CSV export for weekly review,Solved,normal,Feature request,Email,Ava Agent,Tier 2,2026-11-12 20:20:00 UTC,66,1440,Good
+50142,Enable SSO for our team,Solved,low,Account,Chat,Mia Support,Tier 2,2026-11-30 07:20:13 UTC,132,691,Good
+50143,Charged twice for subscription,Solved,normal,Billing,Chat,Leo Agent,Tier 1,2026-10-12 21:22:28 UTC,124,558,
+50144,Can't log in after password reset,Solved,normal,Account,Web form,Noah Support,Tier 1,2026-11-12 14:49:39 UTC,174,603,Good
+50145,Question about data retention,Solved,low,Other,Email,Mia Support,Tier 1,2026-12-03 22:21:52 UTC,211,828,Good
+50146,Charged twice for subscription,Solved,normal,Billing,Email,Ava Agent,Tier 1,2026-11-16 03:22:36 UTC,229,1976,Good
+50147,Question about data retention,Solved,normal,Other,Chat,Ava Agent,Tier 1,2026-11-27 18:17:55 UTC,65,786,Good
+50148,CSV export for weekly review,Solved,normal,Feature request,Email,Noah Support,Tier 1,2026-10-22 16:31:52 UTC,51,508,Good
+50149,Webhook deliveries failing,Solved,low,Technical,Email,Leo Agent,Billing,2026-11-09 12:01:03 UTC,3982,4920,
+50150,Production API returning 500 errors,Solved,low,Technical,Email,Mia Support,Tier 2,2026-11-01 14:19:26 UTC,212,838,Good
+50151,Webhook deliveries failing,Solved,urgent,Technical,Web form,Adam Admin,Tier 2,2026-11-24 00:50:55 UTC,3,34,Bad
+50152,Enable SSO for our team,Solved,high,Account,Email,Leo Agent,Tier 2,2026-12-04 11:35:15 UTC,23,153,Good
+50153,Webhook deliveries failing,Solved,high,Technical,Email,Adam Admin,Billing,2026-11-26 14:53:50 UTC,16,192,
+50154,Enable SSO for our team,Solved,normal,Account,Web form,Ava Agent,Billing,2026-11-17 11:34:15 UTC,41,697,
+50155,Invoice shows wrong company name,Solved,normal,Billing,Chat,Adam Admin,Tier 1,2026-10-20 00:24:45 UTC,196,4416,Good
+50156,Can't log in after password reset,Solved,normal,Account,Chat,Mia Support,Tier 1,2026-10-19 22:25:18 UTC,59,944,
+50157,Invoice shows wrong company name,Solved,high,Billing,Web form,Leo Agent,Tier 2,2026-11-07 03:11:18 UTC,42,319,Good
+50158,Dashboard loads slowly,Solved,normal,Technical,Chat,Adam Admin,Tier 1,2026-11-25 17:19:40 UTC,57,980,Good
+50159,Charged twice for subscription,Solved,low,Billing,Web form,Ava Agent,Tier 2,2026-11-26 20:18:57 UTC,352,772,Bad
+50160,Webhook deliveries failing,Solved,high,Technical,Chat,Mia Support,Billing,2026-11-06 23:39:53 UTC,7,549,Good
+50161,Dashboard loads slowly,Solved,normal,Technical,Email,Noah Support,Tier 2,2026-11-23 13:43:32 UTC,330,658,Good
+50162,Invoice shows wrong company name,Solved,high,Billing,Email,Ava Agent,Billing,2026-10-14 11:22:26 UTC,25,486,Bad
+50163,Production API returning 500 errors,Solved,high,Technical,Web form,Leo Agent,Billing,2026-10-19 20:22:44 UTC,69,128,Bad
+50164,Enable SSO for our team,Solved,low,Account,Web form,Adam Admin,Tier 1,2026-11-18 14:53:49 UTC,113,1027,Good
+50165,CSV export for weekly review,Pending,normal,Feature request,Email,Adam Admin,Billing,2026-11-01 05:20:28 UTC,62,,Good
+50166,Question about data retention,Solved,normal,Other,Chat,Adam Admin,Billing,2026-10-16 13:31:12 UTC,97,352,Good
+50167,Enable SSO for our team,Open,low,Account,Email,Adam Admin,Billing,2026-10-20 00:01:49 UTC,170,,Bad
+50168,Can't log in after password reset,Solved,high,Account,Chat,Leo Agent,Tier 2,2026-11-05 20:52:22 UTC,65,137,Bad
+50169,Dashboard loads slowly,Solved,high,Technical,Email,Noah Support,Billing,2026-11-19 04:44:14 UTC,47,215,Good
+50170,Enable SSO for our team,Solved,low,Account,Chat,Adam Admin,Billing,2026-10-30 21:03:32 UTC,394,2637,Good
+50171,Invoice shows wrong company name,Solved,low,Billing,Chat,Leo Agent,Tier 2,2026-12-06 04:25:38 UTC,297,12594,
+50172,CSV export for weekly review,Solved,normal,Feature request,Email,Noah Support,Tier 2,2026-11-14 06:14:43 UTC,37,2702,Good
+50173,Invoice shows wrong company name,Solved,high,Billing,Email,Noah Support,Tier 2,2026-10-16 06:35:47 UTC,131,171,Good
+50174,Invoice shows wrong company name,Solved,low,Billing,Email,Noah Support,Tier 1,2026-11-16 03:47:32 UTC,824,1209,Good
+50175,Invoice shows wrong company name,Solved,high,Billing,Web form,Ava Agent,Billing,2026-11-20 06:36:30 UTC,19,111,
+50176,Dashboard loads slowly,Solved,normal,Technical,Web form,Ava Agent,Billing,2026-10-23 23:55:22 UTC,77,703,Good
+50177,Invoice shows wrong company name,Solved,urgent,Billing,Chat,Mia Support,Tier 1,2026-11-04 10:51:38 UTC,16,35,
+50178,Dashboard loads slowly,Pending,high,Technical,Web form,Ava Agent,Tier 1,2026-11-12 02:51:16 UTC,144,,Good
+50179,Charged twice for subscription,Solved,low,Billing,Web form,Mia Support,Tier 1,2026-10-21 16:30:55 UTC,937,1811,
+50180,Question about data retention,Solved,high,Other,Web form,Adam Admin,Tier 2,2026-11-19 02:23:21 UTC,130,246,Good
+50181,Webhook deliveries failing,Solved,normal,Technical,Web form,Adam Admin,Billing,2026-11-17 10:14:01 UTC,27,397,Good
+50182,Question about data retention,Solved,low,Other,Web form,Leo Agent,Tier 1,2026-11-17 04:44:02 UTC,119,1038,Bad
+50183,Webhook deliveries failing,Solved,normal,Technical,Web form,Noah Support,Tier 2,2026-10-31 23:23:32 UTC,134,349,
+50184,Charged twice for subscription,Open,low,Billing,Email,Adam Admin,Billing,2026-11-29 04:08:13 UTC,356,,Good
+50185,Can't log in after password reset,Pending,urgent,Account,Chat,Ava Agent,Tier 2,2026-11-25 17:42:59 UTC,9,,Good
+50186,Dashboard loads slowly,Solved,normal,Technical,Email,Leo Agent,Tier 1,2026-10-23 08:34:01 UTC,38,1435,
+50187,Can't log in after password reset,Solved,normal,Account,Web form,Mia Support,Billing,2026-12-06 02:04:51 UTC,93,167,Bad
+50188,Charged twice for subscription,Open,urgent,Billing,Email,Adam Admin,Billing,2026-11-03 01:55:26 UTC,15,,Bad
+50189,Can't log in after password reset,Solved,high,Account,Chat,Noah Support,Billing,2026-10-30 22:46:53 UTC,45,169,Good
+50190,Production API returning 500 errors,Solved,low,Technical,Chat,Mia Support,Billing,2026-12-07 18:21:14 UTC,232,2537,Good
+50191,Question about data retention,Solved,normal,Other,Email,Noah Support,Tier 1,2026-11-14 04:16:00 UTC,308,414,Good
+50192,Can't log in after password reset,Open,normal,Account,Chat,Adam Admin,Tier 2,2026-11-13 05:16:38 UTC,127,,Good
+50193,Charged twice for subscription,Open,urgent,Billing,Email,Adam Admin,Tier 1,2026-11-02 00:06:42 UTC,11,,Good
+50194,Can't log in after password reset,Pending,normal,Account,Email,Adam Admin,Tier 2,2026-11-09 07:22:13 UTC,158,,Good
+50195,CSV export for weekly review,Solved,high,Feature request,Web form,Ava Agent,Tier 1,2026-10-09 07:10:20 UTC,216,364,Good
+50196,Dashboard loads slowly,Solved,normal,Technical,Chat,Mia Support,Tier 2,2026-12-04 04:58:19 UTC,52,599,
+50197,Charged twice for subscription,Solved,high,Billing,Web form,Ava Agent,Tier 1,2026-10-09 20:44:00 UTC,47,587,Good
+50198,Charged twice for subscription,Solved,high,Billing,Web form,Mia Support,Tier 1,2026-11-12 04:33:27 UTC,47,412,Good
+50199,Production API returning 500 errors,Solved,normal,Technical,Web form,Noah Support,Tier 2,2026-10-25 07:46:04 UTC,279,732,Bad
+50200,Enable SSO for our team,Solved,normal,Account,Chat,Adam Admin,Billing,2026-12-07 23:45:17 UTC,131,3362,Bad
+50201,Invoice shows wrong company name,Solved,urgent,Billing,Chat,Mia Support,Billing,2026-11-05 07:52:12 UTC,9,79,Bad
+50202,CSV export for weekly review,Solved,normal,Feature request,Web form,Noah Support,Tier 2,2026-11-10 18:00:30 UTC,44,1142,Bad
+50203,Webhook deliveries failing,Solved,low,Technical,Email,Ava Agent,Billing,2026-11-20 20:51:34 UTC,393,1069,Good
+50204,Dashboard loads slowly,Solved,high,Technical,Web form,Mia Support,Tier 1,2026-10-23 11:15:43 UTC,45,2461,Good
+50205,Can't log in after password reset,Solved,normal,Account,Web form,Ava Agent,Tier 2,2026-11-23 12:06:23 UTC,125,972,Bad
+50206,Dashboard loads slowly,Solved,urgent,Technical,Web form,Adam Admin,Tier 1,2026-11-25 05:48:33 UTC,2,79,Good
+50207,Dashboard loads slowly,Solved,normal,Technical,Chat,Mia Support,Tier 1,2026-10-09 08:03:37 UTC,250,608,Good
+50208,Charged twice for subscription,Solved,normal,Billing,Email,Mia Support,Billing,2026-11-08 19:49:23 UTC,100,557,Good
+50209,Invoice shows wrong company name,Solved,normal,Billing,Web form,Ava Agent,Tier 1,2026-11-19 22:37:23 UTC,93,1227,Good
+50210,Enable SSO for our team,Solved,normal,Account,Email,Leo Agent,Billing,2026-11-10 14:44:53 UTC,86,585,Good
+50211,Enable SSO for our team,Solved,normal,Account,Chat,Leo Agent,Billing,2026-11-15 09:35:21 UTC,61,1533,Good
+50212,Enable SSO for our team,Open,low,Account,Chat,Adam Admin,Billing,2026-12-01 17:44:47 UTC,104,,Good
+50213,Question about data retention,Solved,low,Other,Chat,Adam Admin,Tier 2,2026-10-30 09:35:25 UTC,343,984,Good
+50214,CSV export for weekly review,Solved,normal,Feature request,Chat,Noah Support,Billing,2026-10-13 17:41:23 UTC,167,1813,Good
+50215,Can't log in after password reset,Pending,urgent,Account,Web form,Mia Support,Tier 1,2026-10-30 13:36:52 UTC,4,,
+50216,Invoice shows wrong company name,Solved,urgent,Billing,Web form,Leo Agent,Billing,2026-10-13 13:54:40 UTC,9,185,
+50217,Dashboard loads slowly,Solved,high,Technical,Web form,Mia Support,Tier 1,2026-11-26 06:34:53 UTC,72,190,
+50218,CSV export for weekly review,Solved,high,Feature request,Web form,Adam Admin,Billing,2026-12-04 04:02:10 UTC,14,106,
+50219,Charged twice for subscription,Solved,normal,Billing,Email,Leo Agent,Tier 2,2026-10-21 21:14:25 UTC,61,1372,Good
+50220,Webhook deliveries failing,Solved,low,Technical,Web form,Ava Agent,Tier 1,2026-11-05 11:07:42 UTC,857,1588,Good
+50221,Invoice shows wrong company name,Solved,high,Billing,Email,Ava Agent,Tier 2,2026-12-01 19:37:34 UTC,29,237,Good
+50222,Can't log in after password reset,Solved,normal,Account,Email,Noah Support,Tier 2,2026-10-21 09:03:11 UTC,115,588,Good
+50223,Charged twice for subscription,Solved,urgent,Billing,Web form,Ava Agent,Tier 2,2026-11-15 19:25:29 UTC,8,59,
+50224,Invoice shows wrong company name,Solved,normal,Billing,Email,Adam Admin,Tier 2,2026-11-25 11:10:42 UTC,116,301,Good
+50225,Can't log in after password reset,Solved,low,Account,Email,Ava Agent,Tier 1,2026-11-16 01:32:16 UTC,123,2668,
+50226,Webhook deliveries failing,Solved,urgent,Technical,Email,Ava Agent,Billing,2026-11-12 22:36:13 UTC,26,75,Good
+50227,Question about data retention,Solved,normal,Other,Web form,Noah Support,Tier 1,2026-10-27 19:49:50 UTC,54,3019,Good
+50228,Webhook deliveries failing,Solved,high,Technical,Email,Adam Admin,Billing,2026-12-03 13:02:05 UTC,35,1327,
+50229,Question about data retention,Solved,normal,Other,Email,Adam Admin,Billing,2026-12-07 15:02:31 UTC,151,2250,Good
+50230,Production API returning 500 errors,Solved,low,Technical,Chat,Noah Support,Tier 2,2026-12-06 23:31:08 UTC,1785,5533,
+50231,Invoice shows wrong company name,Solved,low,Billing,Web form,Noah Support,Tier 1,2026-11-18 20:40:07 UTC,406,2775,
+50232,Charged twice for subscription,Solved,normal,Billing,Chat,Adam Admin,Billing,2026-11-17 21:56:45 UTC,792,2191,Good
+50233,CSV export for weekly review,Solved,normal,Feature request,Email,Adam Admin,Tier 2,2026-11-30 09:00:19 UTC,113,530,
+50234,Production API returning 500 errors,Solved,high,Technical,Chat,Ava Agent,Tier 2,2026-11-19 09:21:05 UTC,86,275,
+50235,Can't log in after password reset,Open,high,Account,Email,Mia Support,Billing,2026-10-23 08:21:09 UTC,11,,Good
+50236,Production API returning 500 errors,Solved,normal,Technical,Web form,Mia Support,Tier 1,2026-12-01 03:15:29 UTC,442,1249,Good
+50237,Production API returning 500 errors,Pending,normal,Technical,Web form,Adam Admin,Billing,2026-11-02 08:18:23 UTC,160,,
+50238,Enable SSO for our team,Solved,normal,Account,Web form,Leo Agent,Tier 1,2026-10-13 21:07:35 UTC,421,628,Good
+50239,Production API returning 500 errors,Pending,normal,Technical,Web form,Adam Admin,Billing,2026-11-17 01:25:11 UTC,25,,
+50240,Charged twice for subscription,Solved,normal,Billing,Chat,Noah Support,Tier 1,2026-11-02 18:31:52 UTC,94,827,Bad
+50241,Can't log in after password reset,Solved,low,Account,Web form,Adam Admin,Tier 2,2026-12-03 18:19:24 UTC,128,861,Good
+50242,CSV export for weekly review,Solved,normal,Feature request,Chat,Mia Support,Tier 1,2026-11-26 03:13:59 UTC,103,390,Good
+50243,Production API returning 500 errors,Solved,low,Technical,Web form,Adam Admin,Tier 1,2026-11-04 12:33:51 UTC,93,1957,
+50244,Enable SSO for our team,Solved,low,Account,Web form,Mia Support,Billing,2026-12-02 03:48:38 UTC,137,4701,
+50245,Dashboard loads slowly,Solved,normal,Technical,Web form,Ava Agent,Billing,2026-11-05 10:22:55 UTC,23,419,Good
+50246,Enable SSO for our team,Solved,high,Account,Email,Leo Agent,Billing,2026-11-17 07:36:27 UTC,150,1303,Good
+50247,Enable SSO for our team,Solved,low,Account,Email,Noah Support,Billing,2026-10-30 01:47:52 UTC,43,2744,
+50248,Production API returning 500 errors,Solved,urgent,Technical,Web form,Leo Agent,Tier 1,2026-10-29 06:57:14 UTC,15,70,Good
+50249,Charged twice for subscription,Solved,low,Billing,Web form,Leo Agent,Tier 2,2026-11-26 14:17:32 UTC,326,577,Bad
+50250,Webhook deliveries failing,Solved,high,Technical,Email,Noah Support,Tier 2,2026-11-03 10:33:36 UTC,58,243,Good
+50251,Invoice shows wrong company name,Open,normal,Billing,Web form,Noah Support,Tier 2,2026-10-14 20:17:46 UTC,90,,Bad
+50252,Dashboard loads slowly,Solved,normal,Technical,Email,Ava Agent,Billing,2026-10-28 20:30:36 UTC,146,879,
+50253,Production API returning 500 errors,Solved,high,Technical,Web form,Ava Agent,Billing,2026-10-10 22:47:12 UTC,9,217,
+50254,Dashboard loads slowly,Solved,normal,Technical,Chat,Mia Support,Tier 1,2026-11-20 08:35:22 UTC,81,1080,Good
+50255,CSV export for weekly review,Solved,normal,Feature request,Web form,Adam Admin,Billing,2026-12-01 11:49:56 UTC,50,686,Good
+50256,Question about data retention,Solved,normal,Other,Email,Ava Agent,Tier 2,2026-12-03 22:17:52 UTC,201,407,
+50257,Can't log in after password reset,Solved,normal,Account,Web form,Mia Support,Tier 1,2026-10-23 02:54:20 UTC,334,1120,Good
+50258,CSV export for weekly review,Solved,normal,Feature request,Chat,Leo Agent,Billing,2026-12-02 06:28:29 UTC,169,1343,Bad
+50259,Invoice shows wrong company name,Solved,low,Billing,Email,Ava Agent,Tier 1,2026-11-23 15:38:09 UTC,277,879,Good
+50260,Enable SSO for our team,Solved,high,Account,Email,Mia Support,Tier 1,2026-12-06 01:29:03 UTC,74,2555,Good
+50261,Dashboard loads slowly,Solved,low,Technical,Chat,Noah Support,Billing,2026-12-06 22:06:11 UTC,92,2037,
+50262,Production API returning 500 errors,Solved,normal,Technical,Web form,Leo Agent,Tier 1,2026-11-15 21:34:39 UTC,204,548,
+50263,Invoice shows wrong company name,Solved,normal,Billing,Email,Ava Agent,Tier 2,2026-11-25 21:27:07 UTC,95,6481,Good
+50264,Can't log in after password reset,Solved,normal,Account,Web form,Noah Support,Billing,2026-10-30 15:38:36 UTC,21,845,Bad
+50265,Invoice shows wrong company name,Open,low,Billing,Chat,Adam Admin,Tier 2,2026-12-04 23:48:50 UTC,1228,,Good
+50266,Charged twice for subscription,Solved,normal,Billing,Web form,Noah Support,Tier 1,2026-10-20 09:54:22 UTC,44,1071,Good
+50267,Webhook deliveries failing,Solved,low,Technical,Chat,Ava Agent,Tier 2,2026-11-13 10:00:49 UTC,569,1123,Good
+50268,Enable SSO for our team,Solved,low,Account,Email,Adam Admin,Tier 2,2026-11-14 17:15:58 UTC,269,2404,
+50269,Dashboard loads slowly,Solved,normal,Technical,Chat,Leo Agent,Billing,2026-12-07 05:39:28 UTC,471,826,Good
+50270,Invoice shows wrong company name,Solved,normal,Billing,Email,Mia Support,Billing,2026-12-06 18:09:41 UTC,176,361,
+50271,CSV export for weekly review,Solved,high,Feature request,Chat,Ava Agent,Tier 2,2026-11-23 08:58:49 UTC,15,126,Good
+50272,Webhook deliveries failing,Solved,high,Technical,Email,Ava Agent,Tier 1,2026-11-30 00:24:53 UTC,18,106,
+50273,Dashboard loads slowly,Solved,normal,Technical,Web form,Leo Agent,Tier 2,2026-11-19 08:11:02 UTC,82,770,Good
+50274,Production API returning 500 errors,Solved,normal,Technical,Web form,Leo Agent,Billing,2026-11-24 04:23:50 UTC,30,4570,
+50275,Enable SSO for our team,Solved,low,Account,Email,Mia Support,Tier 2,2026-10-29 00:03:06 UTC,218,1186,
+50276,Invoice shows wrong company name,Solved,high,Billing,Chat,Leo Agent,Tier 2,2026-12-03 13:28:03 UTC,19,114,
+50277,Enable SSO for our team,Solved,normal,Account,Web form,Mia Support,Tier 2,2026-11-16 12:07:03 UTC,78,1304,
+50278,Invoice shows wrong company name,Solved,high,Billing,Chat,Noah Support,Tier 1,2026-10-19 14:40:20 UTC,49,218,Bad
+50279,CSV export for weekly review,Solved,normal,Feature request,Email,Adam Admin,Billing,2026-11-20 20:14:49 UTC,55,183,
+50280,CSV export for weekly review,Solved,low,Feature request,Email,Adam Admin,Billing,2026-10-23 07:01:38 UTC,115,449,Good
+50281,Charged twice for subscription,Solved,normal,Billing,Chat,Leo Agent,Billing,2026-10-22 00:43:10 UTC,117,275,
+50282,Production API returning 500 errors,Solved,high,Technical,Email,Noah Support,Tier 2,2026-10-22 09:50:29 UTC,89,229,
+50283,Production API returning 500 errors,Solved,normal,Technical,Web form,Mia Support,Tier 1,2026-10-27 00:09:38 UTC,111,584,
+50284,Charged twice for subscription,Solved,high,Billing,Email,Adam Admin,Billing,2026-12-07 04:37:20 UTC,31,103,Good
+50285,Production API returning 500 errors,Solved,urgent,Technical,Chat,Noah Support,Billing,2026-10-13 03:01:57 UTC,12,42,Good
+50286,Can't log in after password reset,Solved,low,Account,Web form,Noah Support,Tier 2,2026-10-27 21:33:37 UTC,270,2057,Bad
+50287,CSV export for weekly review,Solved,high,Feature request,Email,Mia Support,Tier 1,2026-10-15 23:03:39 UTC,31,570,
+50288,Webhook deliveries failing,Open,normal,Technical,Web form,Ava Agent,Tier 1,2026-10-23 04:57:47 UTC,190,,Good
+50289,Invoice shows wrong company name,Solved,normal,Billing,Web form,Leo Agent,Tier 2,2026-12-02 19:26:41 UTC,109,772,Bad
+50290,Production API returning 500 errors,Solved,low,Technical,Web form,Leo Agent,Tier 1,2026-11-22 12:23:07 UTC,409,570,Bad
+50291,Charged twice for subscription,Solved,normal,Billing,Chat,Leo Agent,Tier 1,2026-12-01 18:02:12 UTC,91,466,Good
+50292,CSV export for weekly review,Solved,normal,Feature request,Email,Ava Agent,Tier 2,2026-10-16 02:12:09 UTC,125,594,Good
+50293,Production API returning 500 errors,Solved,high,Technical,Chat,Ava Agent,Tier 1,2026-10-16 19:03:44 UTC,74,249,
+50294,Invoice shows wrong company name,Solved,low,Billing,Email,Noah Support,Tier 1,2026-11-06 00:14:19 UTC,62,296,
+50295,Webhook deliveries failing,Solved,low,Technical,Email,Ava Agent,Tier 1,2026-11-11 13:08:00 UTC,189,1394,
+50296,CSV export for weekly review,Solved,normal,Feature request,Email,Ava Agent,Tier 1,2026-10-26 09:13:40 UTC,240,492,Good
+50297,Production API returning 500 errors,Solved,normal,Technical,Web form,Noah Support,Tier 1,2026-11-03 22:45:43 UTC,125,1239,Good
+50298,Webhook deliveries failing,Solved,normal,Technical,Web form,Ava Agent,Tier 1,2026-12-04 07:29:01 UTC,481,4175,Bad
+50299,Production API returning 500 errors,Solved,low,Technical,Chat,Adam Admin,Billing,2026-11-19 13:30:04 UTC,248,1030,Good
+50300,Production API returning 500 errors,Solved,high,Technical,Chat,Adam Admin,Tier 2,2026-11-27 02:40:59 UTC,38,272,Good
+50301,Charged twice for subscription,Solved,urgent,Billing,Web form,Leo Agent,Tier 1,2026-10-20 22:06:45 UTC,9,17,Good
+50302,Can't log in after password reset,Pending,high,Account,Web form,Mia Support,Billing,2026-11-26 13:45:21 UTC,17,,Good
+50303,Question about data retention,Solved,normal,Other,Web form,Leo Agent,Billing,2026-11-28 15:06:55 UTC,75,504,Good
+50304,Production API returning 500 errors,Solved,normal,Technical,Web form,Noah Support,Tier 2,2026-11-29 18:22:00 UTC,25,1198,Good
+50305,Enable SSO for our team,Open,normal,Account,Email,Adam Admin,Tier 2,2026-10-30 07:00:58 UTC,282,,Good
+50306,Dashboard loads slowly,Solved,high,Technical,Chat,Noah Support,Billing,2026-11-02 13:53:19 UTC,85,168,
+50307,CSV export for weekly review,Solved,normal,Feature request,Web form,Ava Agent,Tier 1,2026-11-28 14:21:30 UTC,228,660,Good
+50308,Charged twice for subscription,Pending,high,Billing,Web form,Adam Admin,Billing,2026-10-15 02:31:47 UTC,32,,
+50309,Invoice shows wrong company name,Solved,normal,Billing,Chat,Ava Agent,Billing,2026-11-25 11:36:58 UTC,41,393,
+50310,Charged twice for subscription,Solved,normal,Billing,Web form,Ava Agent,Tier 1,2026-10-12 18:36:27 UTC,107,842,
+50311,Enable SSO for our team,Open,high,Account,Web form,Noah Support,Billing,2026-11-18 01:14:23 UTC,42,,Good
+50312,Question about data retention,Solved,low,Other,Email,Leo Agent,Billing,2026-12-02 19:24:53 UTC,1303,1602,Good
+50313,Webhook deliveries failing,Solved,normal,Technical,Web form,Leo Agent,Billing,2026-11-13 22:57:45 UTC,462,597,Bad
+50314,Question about data retention,Solved,normal,Other,Email,Noah Support,Billing,2026-11-18 07:26:13 UTC,128,1274,
+50315,Webhook deliveries failing,Solved,high,Technical,Chat,Leo Agent,Billing,2026-11-26 22:38:45 UTC,32,272,Good
+50316,Dashboard loads slowly,Solved,low,Technical,Email,Leo Agent,Billing,2026-11-27 07:12:14 UTC,169,706,Good
+50317,CSV export for weekly review,Solved,normal,Feature request,Chat,Leo Agent,Billing,2026-11-13 05:26:30 UTC,152,445,Good
+50318,Enable SSO for our team,Solved,high,Account,Web form,Noah Support,Billing,2026-10-15 22:24:04 UTC,56,1325,Good
+50319,Question about data retention,Solved,normal,Other,Chat,Ava Agent,Billing,2026-12-01 23:30:22 UTC,314,831,Good
+50320,Webhook deliveries failing,Solved,normal,Technical,Email,Noah Support,Tier 2,2026-11-04 12:50:20 UTC,465,964,
+50321,Charged twice for subscription,Solved,normal,Billing,Web form,Noah Support,Billing,2026-11-09 08:23:33 UTC,223,1127,Good
+50322,Enable SSO for our team,Pending,urgent,Account,Email,Ava Agent,Tier 1,2026-12-01 00:23:51 UTC,25,,Good
+50323,Webhook deliveries failing,Solved,high,Technical,Email,Leo Agent,Tier 2,2026-11-25 04:09:19 UTC,31,117,
+50324,Enable SSO for our team,Solved,normal,Account,Email,Ava Agent,Tier 1,2026-10-12 15:54:46 UTC,221,561,Good
+50325,CSV export for weekly review,Solved,high,Feature request,Email,Mia Support,Tier 1,2026-10-10 20:10:07 UTC,11,159,
+50326,Dashboard loads slowly,Pending,normal,Technical,Chat,Noah Support,Tier 1,2026-11-23 05:10:11 UTC,198,,Good
+50327,Enable SSO for our team,Solved,normal,Account,Chat,Ava Agent,Billing,2026-12-02 19:40:21 UTC,270,860,
+50328,Can't log in after password reset,Open,normal,Account,Web form,Mia Support,Tier 1,2026-11-27 16:00:54 UTC,205,,Good
+50329,Charged twice for subscription,Solved,low,Billing,Email,Noah Support,Billing,2026-12-03 21:50:39 UTC,350,2407,Good
+50330,Charged twice for subscription,Solved,high,Billing,Email,Ava Agent,Billing,2026-10-30 02:31:59 UTC,81,881,
+50331,Enable SSO for our team,Solved,normal,Account,Web form,Adam Admin,Tier 1,2026-10-15 03:38:55 UTC,182,1833,Good
+50332,Question about data retention,Solved,low,Other,Web form,Adam Admin,Tier 2,2026-10-28 11:13:58 UTC,790,2930,Bad
+50333,Dashboard loads slowly,Open,low,Technical,Web form,Noah Support,Tier 1,2026-11-23 03:02:47 UTC,118,,Good
+50334,CSV export for weekly review,Open,low,Feature request,Chat,Leo Agent,Billing,2026-10-09 01:13:29 UTC,106,,Good
+50335,Webhook deliveries failing,Open,high,Technical,Chat,Mia Support,Billing,2026-10-22 07:30:54 UTC,72,,Bad
+50336,Can't log in after password reset,Pending,normal,Account,Email,Noah Support,Billing,2026-12-04 13:58:30 UTC,185,,Good
+50337,CSV export for weekly review,Solved,normal,Feature request,Email,Adam Admin,Tier 1,2026-11-01 04:57:30 UTC,72,923,Good
+50338,Production API returning 500 errors,Solved,low,Technical,Email,Adam Admin,Tier 2,2026-12-06 04:31:37 UTC,169,1061,Bad
+50339,CSV export for weekly review,Solved,low,Feature request,Chat,Leo Agent,Tier 2,2026-11-16 21:44:23 UTC,358,6898,Good
+50340,Enable SSO for our team,Solved,urgent,Account,Chat,Ava Agent,Billing,2026-11-24 22:37:04 UTC,8,48,Good
+50341,Charged twice for subscription,Solved,high,Billing,Email,Ava Agent,Billing,2026-10-15 18:45:42 UTC,60,138,Good
+50342,Invoice shows wrong company name,Solved,high,Billing,Chat,Mia Support,Tier 1,2026-10-23 07:06:13 UTC,102,209,
+50343,Can't log in after password reset,Solved,low,Account,Web form,Noah Support,Tier 1,2026-12-03 16:09:27 UTC,82,1380,Good
+50344,Dashboard loads slowly,Solved,high,Technical,Chat,Ava Agent,Billing,2026-12-03 08:34:09 UTC,10,314,Good
+50345,Webhook deliveries failing,Solved,normal,Technical,Email,Mia Support,Billing,2026-11-10 00:46:03 UTC,27,89,Good
+50346,Charged twice for subscription,Solved,normal,Billing,Email,Adam Admin,Tier 1,2026-11-03 01:14:42 UTC,126,855,Good
+50347,CSV export for weekly review,Solved,high,Feature request,Email,Mia Support,Tier 1,2026-10-15 09:04:32 UTC,17,322,
+50348,Charged twice for subscription,Solved,high,Billing,Email,Mia Support,Tier 2,2026-11-25 23:10:52 UTC,39,117,Bad
+50349,Webhook deliveries failing,Solved,normal,Technical,Email,Adam Admin,Billing,2026-10-16 14:00:44 UTC,47,695,Bad
+50350,Enable SSO for our team,Solved,urgent,Account,Web form,Leo Agent,Tier 1,2026-10-26 12:26:44 UTC,4,59,Bad
+50351,CSV export for weekly review,Solved,high,Feature request,Chat,Ava Agent,Billing,2026-11-12 14:18:04 UTC,12,237,
+50352,Webhook deliveries failing,Solved,normal,Technical,Web form,Leo Agent,Tier 2,2026-10-15 10:15:03 UTC,191,1157,Good
+50353,Enable SSO for our team,Solved,low,Account,Email,Leo Agent,Tier 1,2026-10-09 02:34:46 UTC,299,758,
+50354,Question about data retention,Solved,low,Other,Web form,Adam Admin,Billing,2026-10-16 09:37:20 UTC,268,1537,Good
+50355,Question about data retention,Solved,high,Other,Email,Mia Support,Tier 2,2026-12-07 19:17:42 UTC,11,215,Good
+50356,Question about data retention,Solved,high,Other,Email,Mia Support,Tier 2,2026-10-28 16:34:24 UTC,22,474,
+50357,Webhook deliveries failing,Solved,low,Technical,Email,Adam Admin,Billing,2026-11-10 02:48:23 UTC,771,2725,Good
+50358,Question about data retention,Solved,low,Other,Chat,Leo Agent,Tier 2,2026-11-04 01:27:38 UTC,496,2890,Good
+50359,Can't log in after password reset,Open,low,Account,Chat,Leo Agent,Tier 2,2026-10-24 01:45:08 UTC,590,,Good
+50360,Dashboard loads slowly,Solved,low,Technical,Web form,Mia Support,Billing,2026-12-04 07:21:02 UTC,212,2565,Good
+50361,Enable SSO for our team,Solved,high,Account,Email,Noah Support,Billing,2026-11-18 08:01:25 UTC,151,223,Good
+50362,Invoice shows wrong company name,Solved,high,Billing,Web form,Noah Support,Billing,2026-10-10 19:14:18 UTC,14,221,
+50363,Webhook deliveries failing,Solved,normal,Technical,Email,Mia Support,Billing,2026-10-16 14:07:15 UTC,81,986,Good
+50364,CSV export for weekly review,Solved,normal,Feature request,Web form,Leo Agent,Tier 1,2026-11-28 08:30:49 UTC,105,276,
+50365,Invoice shows wrong company name,Pending,normal,Billing,Chat,Adam Admin,Billing,2026-11-26 23:28:56 UTC,631,,Good
+50366,Production API returning 500 errors,Solved,low,Technical,Email,Noah Support,Billing,2026-11-13 15:07:23 UTC,178,1978,Good
+50367,Dashboard loads slowly,Solved,normal,Technical,Web form,Ava Agent,Tier 1,2026-10-18 17:41:20 UTC,245,276,
+50368,Webhook deliveries failing,Pending,high,Technical,Chat,Mia Support,Billing,2026-10-22 11:25:16 UTC,48,,Good
+50369,Dashboard loads slowly,Solved,normal,Technical,Chat,Adam Admin,Tier 2,2026-11-15 17:11:04 UTC,47,187,Good
+50370,Invoice shows wrong company name,Solved,high,Billing,Chat,Leo Agent,Billing,2026-10-20 15:46:39 UTC,15,225,Good
+50371,Can't log in after password reset,Solved,normal,Account,Chat,Noah Support,Billing,2026-11-30 18:08:48 UTC,130,236,Good
+50372,Webhook deliveries failing,Solved,normal,Technical,Chat,Adam Admin,Billing,2026-11-26 16:01:01 UTC,513,1379,Good
+50373,Charged twice for subscription,Open,normal,Billing,Email,Mia Support,Billing,2026-11-03 02:58:04 UTC,64,,
+50374,Production API returning 500 errors,Solved,high,Technical,Web form,Mia Support,Tier 2,2026-10-30 00:51:03 UTC,42,378,
+50375,Question about data retention,Pending,high,Other,Web form,Noah Support,Tier 2,2026-12-03 08:47:53 UTC,54,,Good
+50376,Can't log in after password reset,Open,normal,Account,Email,Leo Agent,Tier 2,2026-10-11 23:51:56 UTC,47,,Good
+50377,Invoice shows wrong company name,Solved,normal,Billing,Web form,Adam Admin,Tier 1,2026-12-03 08:17:22 UTC,80,356,Good
+50378,Dashboard loads slowly,Open,high,Technical,Email,Leo Agent,Tier 2,2026-11-18 20:57:08 UTC,131,,Good
+50379,Enable SSO for our team,Solved,normal,Account,Chat,Leo Agent,Tier 2,2026-12-03 10:14:41 UTC,66,761,Bad
+50380,Webhook deliveries failing,Pending,normal,Technical,Chat,Noah Support,Tier 1,2026-11-12 03:01:59 UTC,543,,
+50381,CSV export for weekly review,Open,low,Feature request,Email,Leo Agent,Tier 1,2026-10-22 11:23:06 UTC,168,,Good
+50382,Production API returning 500 errors,Open,urgent,Technical,Web form,Ava Agent,Tier 2,2026-11-30 08:31:11 UTC,16,,Bad
+50383,Charged twice for subscription,Solved,normal,Billing,Chat,Noah Support,Billing,2026-11-27 07:13:22 UTC,77,718,Good
+50384,CSV export for weekly review,Pending,high,Feature request,Email,Ava Agent,Tier 2,2026-11-09 16:53:48 UTC,61,,Bad
+50385,Dashboard loads slowly,Solved,low,Technical,Chat,Noah Support,Tier 1,2026-11-20 06:30:52 UTC,187,908,Good
+50386,Charged twice for subscription,Solved,normal,Billing,Email,Adam Admin,Tier 1,2026-10-19 21:05:18 UTC,66,1093,
+50387,Enable SSO for our team,Solved,normal,Account,Email,Mia Support,Tier 1,2026-12-04 22:11:39 UTC,45,623,Good
+50388,Question about data retention,Solved,high,Other,Web form,Adam Admin,Tier 1,2026-11-20 12:25:33 UTC,20,97,Bad
+50389,Webhook deliveries failing,Solved,high,Technical,Email,Mia Support,Tier 2,2026-10-22 04:17:57 UTC,55,173,Good
+50390,CSV export for weekly review,Solved,urgent,Feature request,Chat,Noah Support,Tier 1,2026-11-29 11:08:51 UTC,2,128,Good
+50391,Can't log in after password reset,Solved,low,Account,Web form,Adam Admin,Tier 1,2026-11-27 08:37:15 UTC,175,2123,Good
+50392,Production API returning 500 errors,Solved,normal,Technical,Web form,Noah Support,Billing,2026-10-08 10:19:35 UTC,121,744,Good
+50393,Webhook deliveries failing,Solved,low,Technical,Chat,Leo Agent,Billing,2026-10-30 16:17:38 UTC,544,4734,Good
+50394,Production API returning 500 errors,Solved,normal,Technical,Email,Leo Agent,Tier 2,2026-10-28 22:11:23 UTC,320,462,Bad
+50395,Enable SSO for our team,Solved,high,Account,Web form,Noah Support,Tier 2,2026-11-12 06:25:25 UTC,58,547,Good
+50396,Charged twice for subscription,Solved,low,Billing,Web form,Noah Support,Tier 2,2026-12-05 10:35:29 UTC,60,281,
+50397,Dashboard loads slowly,Solved,high,Technical,Email,Leo Agent,Billing,2026-12-02 05:54:34 UTC,11,100,Good
+50398,Production API returning 500 errors,Solved,urgent,Technical,Email,Ava Agent,Tier 1,2026-12-07 10:54:18 UTC,17,53,Good
+50399,Enable SSO for our team,Solved,normal,Account,Chat,Leo Agent,Tier 2,2026-10-27 18:06:29 UTC,120,3440,Good
+50400,Invoice shows wrong company name,Pending,normal,Billing,Chat,Adam Admin,Tier 1,2026-11-13 12:10:12 UTC,189,,
+50401,Production API returning 500 errors,Solved,normal,Technical,Email,Noah Support,Tier 1,2026-11-05 03:02:21 UTC,238,707,
+50402,Dashboard loads slowly,Solved,high,Technical,Web form,Ava Agent,Billing,2026-10-28 21:43:57 UTC,10,94,
+50403,CSV export for weekly review,Solved,urgent,Feature request,Web form,Leo Agent,Tier 2,2026-11-27 14:04:04 UTC,8,32,Good
+50404,Question about data retention,Solved,urgent,Other,Web form,Ava Agent,Billing,2026-11-12 12:03:41 UTC,7,125,Good
+50405,Invoice shows wrong company name,Solved,normal,Billing,Web form,Noah Support,Billing,2026-11-01 20:16:26 UTC,125,222,Good
+50406,Production API returning 500 errors,Solved,urgent,Technical,Web form,Noah Support,Billing,2026-11-25 15:55:49 UTC,37,52,Good
+50407,Charged twice for subscription,Solved,normal,Billing,Web form,Noah Support,Tier 1,2026-10-30 18:25:58 UTC,505,1198,
+50408,Charged twice for subscription,Solved,normal,Billing,Chat,Noah Support,Billing,2026-12-03 10:45:56 UTC,64,5522,
+50409,Invoice shows wrong company name,Solved,high,Billing,Chat,Adam Admin,Tier 2,2026-11-19 04:51:49 UTC,36,88,Good
+50410,Invoice shows wrong company name,Solved,high,Billing,Web form,Ava Agent,Tier 1,2026-10-29 15:03:59 UTC,76,563,Good
+50411,Invoice shows wrong company name,Solved,low,Billing,Email,Adam Admin,Tier 1,2026-12-04 17:44:02 UTC,192,1254,
+50412,Dashboard loads slowly,Solved,normal,Technical,Email,Adam Admin,Billing,2026-10-13 08:06:57 UTC,358,2185,Bad
+50413,Production API returning 500 errors,Solved,normal,Technical,Email,Ava Agent,Tier 1,2026-11-22 18:28:17 UTC,38,513,
+50414,Production API returning 500 errors,Solved,low,Technical,Web form,Leo Agent,Tier 1,2026-11-26 09:20:06 UTC,849,2191,Good
+50415,Enable SSO for our team,Solved,urgent,Account,Email,Mia Support,Tier 2,2026-12-04 00:05:58 UTC,2,108,Good
+50416,CSV export for weekly review,Solved,normal,Feature request,Chat,Ava Agent,Tier 1,2026-11-17 13:45:22 UTC,164,630,Good
+50417,CSV export for weekly review,Solved,normal,Feature request,Web form,Ava Agent,Tier 1,2026-11-09 06:55:56 UTC,144,659,Good
+50418,Webhook deliveries failing,Solved,low,Technical,Chat,Ava Agent,Tier 2,2026-11-27 05:32:27 UTC,230,1194,Bad
+50419,CSV export for weekly review,Solved,high,Feature request,Chat,Ava Agent,Tier 2,2026-10-30 09:20:28 UTC,48,267,
+50420,Can't log in after password reset,Solved,low,Account,Email,Ava Agent,Billing,2026-11-26 17:52:31 UTC,587,4444,
+50421,Can't log in after password reset,Solved,normal,Account,Web form,Adam Admin,Billing,2026-10-26 12:12:26 UTC,160,803,Good
+50422,Question about data retention,Solved,low,Other,Chat,Ava Agent,Tier 1,2026-10-22 20:37:32 UTC,163,450,Good
+50423,Production API returning 500 errors,Solved,normal,Technical,Chat,Adam Admin,Tier 2,2026-10-29 06:15:31 UTC,133,1511,Good
+50424,Invoice shows wrong company name,Solved,normal,Billing,Email,Leo Agent,Tier 2,2026-11-15 07:07:02 UTC,152,689,
+50425,Enable SSO for our team,Solved,normal,Account,Email,Noah Support,Tier 2,2026-12-03 04:38:45 UTC,50,498,Good
+50426,CSV export for weekly review,Solved,normal,Feature request,Email,Adam Admin,Tier 1,2026-11-19 10:00:00 UTC,92,496,
+50427,Enable SSO for our team,Solved,urgent,Account,Chat,Adam Admin,Tier 2,2026-11-03 15:36:22 UTC,26,129,Good
+50428,Webhook deliveries failing,Solved,normal,Technical,Web form,Noah Support,Billing,2026-11-27 17:38:48 UTC,57,1831,
+50429,Webhook deliveries failing,Solved,low,Technical,Web form,Ava Agent,Tier 2,2026-10-30 15:38:11 UTC,208,896,
+50430,Question about data retention,Open,normal,Other,Email,Adam Admin,Tier 1,2026-10-21 03:19:16 UTC,171,,Good
+50431,Production API returning 500 errors,Solved,high,Technical,Web form,Ava Agent,Billing,2026-10-22 10:01:46 UTC,51,123,Good
+50432,CSV export for weekly review,Pending,normal,Feature request,Chat,Leo Agent,Tier 2,2026-10-28 18:59:28 UTC,140,,Good
+50433,Invoice shows wrong company name,Solved,high,Billing,Chat,Mia Support,Tier 2,2026-12-03 07:56:16 UTC,22,87,
+50434,Webhook deliveries failing,Solved,normal,Technical,Chat,Leo Agent,Billing,2026-11-05 01:12:42 UTC,162,566,Good
+50435,Webhook deliveries failing,Solved,normal,Technical,Web form,Ava Agent,Tier 2,2026-11-19 12:08:19 UTC,93,607,
+50436,CSV export for weekly review,Solved,normal,Feature request,Web form,Ava Agent,Billing,2026-10-22 03:44:54 UTC,282,1276,Good
+50437,CSV export for weekly review,Solved,normal,Feature request,Email,Leo Agent,Tier 2,2026-12-04 12:51:51 UTC,221,865,Bad
+50438,Question about data retention,Solved,normal,Other,Web form,Ava Agent,Tier 2,2026-11-08 02:42:05 UTC,265,739,
+50439,CSV export for weekly review,Solved,low,Feature request,Web form,Adam Admin,Tier 1,2026-10-29 01:17:08 UTC,363,2572,Good
+50440,Charged twice for subscription,Solved,normal,Billing,Email,Leo Agent,Tier 1,2026-11-23 16:06:31 UTC,41,691,Good
+50441,Question about data retention,Solved,normal,Other,Email,Ava Agent,Tier 1,2026-11-20 18:06:56 UTC,48,398,
+50442,Webhook deliveries failing,Solved,normal,Technical,Web form,Leo Agent,Tier 1,2026-11-12 21:44:56 UTC,43,259,Good
+50443,CSV export for weekly review,Solved,high,Feature request,Chat,Leo Agent,Billing,2026-11-29 03:46:13 UTC,116,609,Bad
+50444,Enable SSO for our team,Solved,normal,Account,Web form,Noah Support,Tier 2,2026-11-19 15:36:48 UTC,49,533,Good
+50445,CSV export for weekly review,Solved,urgent,Feature request,Email,Noah Support,Tier 1,2026-10-29 09:38:05 UTC,13,45,Good
+50446,CSV export for weekly review,Pending,normal,Feature request,Web form,Mia Support,Tier 1,2026-10-13 22:18:55 UTC,39,,Good
+50447,CSV export for weekly review,Solved,low,Feature request,Chat,Mia Support,Billing,2026-11-28 11:07:22 UTC,733,976,Good
+50448,Webhook deliveries failing,Solved,normal,Technical,Chat,Noah Support,Tier 2,2026-11-23 00:26:26 UTC,148,265,
+50449,Charged twice for subscription,Solved,high,Billing,Email,Adam Admin,Billing,2026-11-25 02:20:55 UTC,25,267,Good
+50450,Question about data retention,Solved,high,Other,Chat,Leo Agent,Billing,2026-12-01 17:39:09 UTC,26,86,Good
+50451,Dashboard loads slowly,Solved,normal,Technical,Email,Mia Support,Billing,2026-10-19 06:46:21 UTC,218,780,Good
+50452,Production API returning 500 errors,Pending,low,Technical,Email,Mia Support,Tier 1,2026-12-04 21:13:24 UTC,250,,Good
+50453,Production API returning 500 errors,Solved,normal,Technical,Chat,Ava Agent,Billing,2026-10-29 06:06:52 UTC,87,470,
+50454,Charged twice for subscription,Open,urgent,Billing,Email,Mia Support,Billing,2026-11-16 21:07:36 UTC,15,,
+50455,Production API returning 500 errors,Solved,low,Technical,Chat,Ava Agent,Billing,2026-11-03 01:54:19 UTC,440,9173,Good
+50456,Can't log in after password reset,Solved,high,Account,Web form,Adam Admin,Tier 2,2026-11-28 20:45:43 UTC,24,252,Good
+50457,Question about data retention,Solved,high,Other,Chat,Mia Support,Tier 1,2026-10-22 20:42:33 UTC,96,286,Good
+50458,Charged twice for subscription,Open,normal,Billing,Chat,Leo Agent,Tier 2,2026-11-25 18:29:10 UTC,23,,Bad
+50459,Dashboard loads slowly,Solved,normal,Technical,Web form,Ava Agent,Billing,2026-11-13 05:08:28 UTC,63,323,Good
+50460,Question about data retention,Solved,normal,Other,Web form,Adam Admin,Tier 2,2026-12-04 23:58:06 UTC,451,1234,Good
+50461,Production API returning 500 errors,Solved,normal,Technical,Web form,Ava Agent,Tier 2,2026-10-15 13:50:56 UTC,182,632,Good
+50462,Charged twice for subscription,Solved,normal,Billing,Email,Adam Admin,Billing,2026-11-24 03:47:20 UTC,187,872,Good
+50463,Question about data retention,Solved,high,Other,Email,Ava Agent,Billing,2026-10-24 01:02:51 UTC,70,767,Good
+50464,Webhook deliveries failing,Solved,urgent,Technical,Chat,Noah Support,Tier 2,2026-11-22 22:00:59 UTC,12,61,
+50465,Production API returning 500 errors,Solved,normal,Technical,Chat,Noah Support,Tier 2,2026-11-27 07:43:20 UTC,38,167,
+50466,Question about data retention,Solved,low,Other,Email,Mia Support,Tier 1,2026-10-09 22:45:31 UTC,115,7900,
+50467,Can't log in after password reset,Solved,high,Account,Web form,Noah Support,Tier 2,2026-11-11 02:36:25 UTC,63,208,Good
+50468,Enable SSO for our team,Open,urgent,Account,Email,Leo Agent,Tier 1,2026-11-13 23:13:52 UTC,3,,Good
+50469,Enable SSO for our team,Solved,normal,Account,Chat,Leo Agent,Tier 2,2026-10-09 01:00:33 UTC,206,949,Good
+50470,CSV export for weekly review,Solved,low,Feature request,Web form,Leo Agent,Tier 1,2026-12-01 12:02:06 UTC,122,1335,Good
+50471,Charged twice for subscription,Solved,normal,Billing,Web form,Leo Agent,Tier 1,2026-11-25 19:07:21 UTC,304,1758,
+50472,Can't log in after password reset,Solved,low,Account,Web form,Ava Agent,Billing,2026-10-11 02:29:34 UTC,729,3787,Good
+50473,Production API returning 500 errors,Solved,low,Technical,Email,Noah Support,Tier 1,2026-11-24 12:56:36 UTC,412,835,Good
+50474,Can't log in after password reset,Pending,urgent,Account,Chat,Adam Admin,Billing,2026-11-24 20:29:06 UTC,12,,Good
+50475,Question about data retention,Solved,normal,Other,Chat,Ava Agent,Billing,2026-11-27 08:26:39 UTC,83,1366,Good
+50476,Dashboard loads slowly,Solved,normal,Technical,Email,Mia Support,Tier 1,2026-10-19 14:51:37 UTC,241,479,
+50477,Webhook deliveries failing,Solved,urgent,Technical,Web form,Leo Agent,Billing,2026-11-20 07:06:14 UTC,9,46,Good
+50478,CSV export for weekly review,Solved,high,Feature request,Web form,Mia Support,Tier 2,2026-11-19 14:35:58 UTC,97,236,Good
+50479,CSV export for weekly review,Solved,high,Feature request,Chat,Leo Agent,Tier 1,2026-10-20 13:31:11 UTC,8,371,Good
+50480,Question about data retention,Solved,normal,Other,Chat,Mia Support,Billing,2026-11-29 16:31:27 UTC,225,453,
+50481,Invoice shows wrong company name,Solved,normal,Billing,Chat,Noah Support,Tier 1,2026-12-02 14:00:25 UTC,124,543,Good
+50482,Question about data retention,Solved,urgent,Other,Chat,Ava Agent,Tier 1,2026-10-29 00:15:20 UTC,13,82,
+50483,Question about data retention,Pending,normal,Other,Email,Ava Agent,Tier 2,2026-11-22 10:36:17 UTC,41,,Good
+50484,Question about data retention,Solved,low,Other,Chat,Mia Support,Billing,2026-10-16 17:53:40 UTC,199,2696,
+50485,Charged twice for subscription,Open,urgent,Billing,Web form,Mia Support,Billing,2026-11-26 16:49:40 UTC,12,,Good
+50486,Production API returning 500 errors,Solved,normal,Technical,Email,Adam Admin,Tier 1,2026-12-07 15:12:44 UTC,208,563,
+50487,Enable SSO for our team,Solved,urgent,Account,Email,Ava Agent,Billing,2026-11-25 18:14:26 UTC,3,142,Good
+50488,Enable SSO for our team,Open,normal,Account,Web form,Adam Admin,Billing,2026-12-02 16:14:39 UTC,82,,Good
+50489,CSV export for weekly review,Solved,normal,Feature request,Chat,Ava Agent,Billing,2026-12-01 06:34:14 UTC,628,1708,
+50490,Dashboard loads slowly,Solved,low,Technical,Web form,Ava Agent,Tier 2,2026-11-26 03:14:47 UTC,137,1466,Bad
+50491,Can't log in after password reset,Solved,normal,Account,Chat,Leo Agent,Tier 1,2026-12-01 04:26:16 UTC,45,334,
+50492,CSV export for weekly review,Solved,low,Feature request,Chat,Noah Support,Billing,2026-11-10 06:53:52 UTC,84,1419,Good
+50493,Charged twice for subscription,Solved,high,Billing,Chat,Mia Support,Tier 2,2026-11-18 12:33:04 UTC,67,127,
+50494,Enable SSO for our team,Solved,high,Account,Web form,Leo Agent,Billing,2026-10-29 18:07:43 UTC,29,335,Bad
+50495,CSV export for weekly review,Solved,normal,Feature request,Email,Leo Agent,Tier 1,2026-10-20 22:48:13 UTC,65,143,Good
+50496,Invoice shows wrong company name,Open,high,Billing,Chat,Noah Support,Billing,2026-11-12 03:36:36 UTC,18,,
+50497,Webhook deliveries failing,Solved,high,Technical,Chat,Ava Agent,Tier 2,2026-12-04 01:19:48 UTC,41,67,
+50498,Production API returning 500 errors,Solved,normal,Technical,Chat,Mia Support,Tier 1,2026-11-05 09:27:51 UTC,620,767,Good
+50499,Dashboard loads slowly,Solved,normal,Technical,Web form,Ava Agent,Billing,2026-10-30 15:04:04 UTC,413,769,Good
+50500,Can't log in after password reset,Solved,normal,Account,Web form,Leo Agent,Billing,2026-12-04 11:49:20 UTC,114,406,Good
+50501,Webhook deliveries failing,Solved,normal,Technical,Chat,Adam Admin,Tier 1,2026-11-17 01:41:37 UTC,134,481,Good
+50502,Dashboard loads slowly,Solved,normal,Technical,Chat,Adam Admin,Tier 1,2026-12-03 07:31:17 UTC,17,212,Good
+50503,Webhook deliveries failing,Solved,normal,Technical,Email,Leo Agent,Billing,2026-12-02 11:31:52 UTC,335,721,
+50504,CSV export for weekly review,Solved,high,Feature request,Chat,Adam Admin,Tier 1,2026-11-17 19:09:14 UTC,11,626,
+50505,Dashboard loads slowly,Solved,low,Technical,Web form,Ava Agent,Tier 2,2026-11-18 01:16:55 UTC,402,547,
+50506,Dashboard loads slowly,Solved,high,Technical,Chat,Mia Support,Tier 1,2026-10-14 12:16:28 UTC,12,172,Good
+50507,CSV export for weekly review,Open,urgent,Feature request,Email,Ava Agent,Tier 2,2026-10-30 12:00:49 UTC,14,,Good
+50508,Invoice shows wrong company name,Solved,normal,Billing,Web form,Adam Admin,Tier 1,2026-10-15 12:33:22 UTC,32,673,
+50509,Can't log in after password reset,Solved,urgent,Account,Web form,Leo Agent,Billing,2026-11-23 03:25:06 UTC,3,79,Good
+50510,Charged twice for subscription,Open,low,Billing,Email,Noah Support,Tier 1,2026-10-25 00:39:08 UTC,272,,Bad
+50511,Invoice shows wrong company name,Solved,high,Billing,Chat,Mia Support,Tier 2,2026-11-27 16:02:07 UTC,43,120,Good
+50512,Charged twice for subscription,Solved,normal,Billing,Web form,Ava Agent,Billing,2026-10-11 02:36:28 UTC,97,281,Good
+50513,CSV export for weekly review,Solved,low,Feature request,Chat,Leo Agent,Tier 2,2026-12-01 08:20:34 UTC,212,986,
+50514,Dashboard loads slowly,Pending,low,Technical,Web form,Noah Support,Tier 2,2026-11-12 11:21:16 UTC,165,,Good
+50515,CSV export for weekly review,Pending,normal,Feature request,Web form,Ava Agent,Billing,2026-10-29 07:50:05 UTC,59,,Good
+50516,Can't log in after password reset,Open,normal,Account,Email,Mia Support,Tier 1,2026-10-09 15:25:00 UTC,39,,Good
+50517,Question about data retention,Solved,urgent,Other,Email,Leo Agent,Billing,2026-11-05 03:41:39 UTC,5,23,
+50518,Production API returning 500 errors,Pending,normal,Technical,Email,Noah Support,Billing,2026-12-07 20:51:05 UTC,229,,Good
+50519,Charged twice for subscription,Solved,low,Billing,Web form,Mia Support,Tier 1,2026-11-26 04:57:29 UTC,442,3893,Good
+50520,Dashboard loads slowly,Solved,normal,Technical,Web form,Adam Admin,Billing,2026-12-03 17:46:57 UTC,59,1152,Good
+50521,Enable SSO for our team,Solved,urgent,Account,Web form,Ava Agent,Billing,2026-10-22 09:30:23 UTC,1,29,
+50522,Dashboard loads slowly,Solved,urgent,Technical,Chat,Mia Support,Tier 2,2026-11-08 06:33:37 UTC,7,34,Good
+50523,Charged twice for subscription,Solved,high,Billing,Web form,Ava Agent,Billing,2026-12-05 21:22:24 UTC,35,153,Good
+50524,Question about data retention,Solved,low,Other,Chat,Adam Admin,Tier 2,2026-12-07 20:17:18 UTC,441,803,Good
+50525,Can't log in after password reset,Solved,urgent,Account,Email,Ava Agent,Tier 1,2026-11-13 14:04:03 UTC,34,97,Good
+50526,Webhook deliveries failing,Pending,normal,Technical,Email,Ava Agent,Billing,2026-10-15 16:07:29 UTC,92,,Bad
+50527,Can't log in after password reset,Solved,normal,Account,Email,Adam Admin,Tier 1,2026-11-19 02:12:57 UTC,137,474,
+50528,Question about data retention,Pending,high,Other,Web form,Adam Admin,Tier 1,2026-11-24 17:29:52 UTC,25,,Good
+50529,Question about data retention,Solved,high,Other,Web form,Mia Support,Tier 1,2026-11-20 14:35:29 UTC,37,128,Good
+50530,Question about data retention,Solved,high,Other,Web form,Noah Support,Tier 2,2026-12-03 22:02:41 UTC,19,370,Good
+50531,Question about data retention,Solved,low,Other,Web form,Mia Support,Tier 1,2026-11-13 22:08:49 UTC,125,430,Good
+50532,Can't log in after password reset,Solved,high,Account,Email,Adam Admin,Tier 1,2026-11-12 21:31:26 UTC,30,491,Good
+50533,Can't log in after password reset,Solved,high,Account,Email,Ava Agent,Billing,2026-11-03 19:11:56 UTC,82,675,Good
+50534,Invoice shows wrong company name,Pending,low,Billing,Web form,Noah Support,Tier 2,2026-12-01 21:34:28 UTC,145,,Good
+50535,Question about data retention,Solved,high,Other,Web form,Adam Admin,Billing,2026-12-01 02:43:56 UTC,32,117,Good
+50536,Question about data retention,Solved,normal,Other,Chat,Adam Admin,Tier 1,2026-10-30 18:09:42 UTC,67,527,
+50537,Charged twice for subscription,Solved,urgent,Billing,Web form,Leo Agent,Tier 1,2026-10-25 17:49:20 UTC,7,81,Good
+50538,Question about data retention,Solved,normal,Other,Web form,Noah Support,Billing,2026-11-20 01:32:05 UTC,43,1876,Good
+50539,Charged twice for subscription,Solved,high,Billing,Email,Leo Agent,Billing,2026-12-02 18:56:22 UTC,74,323,
+50540,Charged twice for subscription,Solved,low,Billing,Web form,Ava Agent,Tier 1,2026-12-07 16:01:24 UTC,71,1135,
+50541,Invoice shows wrong company name,Solved,normal,Billing,Email,Mia Support,Billing,2026-11-11 06:07:25 UTC,113,648,Good
+50542,Question about data retention,Solved,normal,Other,Web form,Mia Support,Tier 2,2026-11-20 16:52:37 UTC,34,3396,
+50543,Webhook deliveries failing,Solved,normal,Technical,Chat,Ava Agent,Billing,2026-11-19 06:02:00 UTC,77,2099,Good
+50544,CSV export for weekly review,Solved,high,Feature request,Email,Noah Support,Tier 2,2026-11-25 03:34:26 UTC,7,386,Good
+50545,Dashboard loads slowly,Solved,normal,Technical,Chat,Noah Support,Billing,2026-10-15 17:48:56 UTC,113,326,Good
+50546,Enable SSO for our team,Solved,normal,Account,Email,Leo Agent,Tier 2,2026-11-07 15:25:00 UTC,299,734,Good
+50547,Invoice shows wrong company name,Solved,high,Billing,Web form,Leo Agent,Tier 2,2026-11-15 06:59:04 UTC,35,120,Good
+50548,Question about data retention,Open,urgent,Other,Chat,Noah Support,Tier 1,2026-11-30 03:07:42 UTC,16,,Good
+50549,Invoice shows wrong company name,Solved,normal,Billing,Web form,Mia Support,Tier 1,2026-10-16 23:51:09 UTC,252,880,Good
+50550,Can't log in after password reset,Solved,low,Account,Web form,Ava Agent,Billing,2026-11-19 05:00:20 UTC,367,2022,Good
+50551,Dashboard loads slowly,Solved,normal,Technical,Email,Leo Agent,Tier 2,2026-11-04 02:32:30 UTC,228,2664,Good
+50552,Can't log in after password reset,Pending,urgent,Account,Chat,Noah Support,Tier 2,2026-11-24 10:39:01 UTC,5,,Good
+50553,Question about data retention,Solved,high,Other,Web form,Noah Support,Tier 2,2026-10-31 00:09:40 UTC,36,355,
+50554,Charged twice for subscription,Solved,low,Billing,Chat,Noah Support,Tier 2,2026-10-09 08:17:35 UTC,1678,2666,Good
+50555,Invoice shows wrong company name,Solved,low,Billing,Web form,Noah Support,Tier 1,2026-11-29 09:16:45 UTC,443,5752,
+50556,Question about data retention,Solved,high,Other,Chat,Noah Support,Tier 1,2026-11-20 15:33:32 UTC,4,1027,Bad
+50557,Webhook deliveries failing,Solved,normal,Technical,Chat,Mia Support,Tier 1,2026-10-09 14:18:27 UTC,51,603,Good
+50558,Question about data retention,Solved,normal,Other,Chat,Adam Admin,Billing,2026-12-04 11:33:28 UTC,203,977,
+50559,Webhook deliveries failing,Solved,normal,Technical,Email,Ava Agent,Tier 1,2026-11-24 01:50:05 UTC,93,305,
+50560,CSV export for weekly review,Open,normal,Feature request,Chat,Noah Support,Tier 2,2026-10-15 17:02:07 UTC,33,,Good
+50561,Enable SSO for our team,Solved,low,Account,Chat,Adam Admin,Billing,2026-11-18 09:19:42 UTC,359,2949,
+50562,Can't log in after password reset,Solved,normal,Account,Email,Ava Agent,Billing,2026-10-17 18:38:25 UTC,136,1525,
+50563,Charged twice for subscription,Solved,low,Billing,Web form,Noah Support,Billing,2026-12-04 04:45:23 UTC,108,1312,
+50564,Invoice shows wrong company name,Solved,low,Billing,Chat,Adam Admin,Tier 1,2026-11-27 02:08:07 UTC,900,2514,
+50565,Webhook deliveries failing,Solved,high,Technical,Chat,Adam Admin,Billing,2026-10-15 01:07:23 UTC,146,365,Good
+50566,Dashboard loads slowly,Solved,urgent,Technical,Web form,Leo Agent,Billing,2026-11-07 12:55:40 UTC,8,46,
+50567,Dashboard loads slowly,Solved,high,Technical,Chat,Mia Support,Tier 1,2026-11-10 12:33:42 UTC,35,254,Good
+50568,Production API returning 500 errors,Solved,normal,Technical,Web form,Adam Admin,Billing,2026-11-27 21:27:07 UTC,82,2340,Bad
+50569,Production API returning 500 errors,Solved,low,Technical,Chat,Mia Support,Tier 2,2026-12-04 05:49:40 UTC,59,2450,Good
+50570,Enable SSO for our team,Solved,low,Account,Web form,Mia Support,Tier 1,2026-11-10 23:26:57 UTC,373,968,
+50571,Can't log in after password reset,Open,high,Account,Chat,Mia Support,Tier 1,2026-11-19 10:43:00 UTC,62,,Good
+50572,Charged twice for subscription,Solved,urgent,Billing,Email,Leo Agent,Tier 1,2026-12-02 00:35:14 UTC,31,135,Good
+50573,Webhook deliveries failing,Solved,high,Technical,Email,Ava Agent,Billing,2026-10-15 17:46:05 UTC,61,132,Good
+50574,Invoice shows wrong company name,Solved,normal,Billing,Email,Leo Agent,Tier 1,2026-12-02 23:02:02 UTC,337,2967,
+50575,Dashboard loads slowly,Solved,normal,Technical,Chat,Adam Admin,Billing,2026-10-12 14:46:16 UTC,310,1527,Good
+50576,CSV export for weekly review,Solved,low,Feature request,Email,Noah Support,Tier 1,2026-11-08 23:33:29 UTC,102,2258,Good
+50577,Enable SSO for our team,Solved,normal,Account,Chat,Noah Support,Tier 1,2026-10-26 03:49:57 UTC,119,540,
+50578,Webhook deliveries failing,Pending,low,Technical,Chat,Mia Support,Tier 1,2026-10-20 18:38:08 UTC,56,,Good
+50579,Invoice shows wrong company name,Solved,high,Billing,Chat,Adam Admin,Billing,2026-10-13 20:20:34 UTC,48,855,Good
+50580,Dashboard loads slowly,Solved,normal,Technical,Email,Ava Agent,Tier 2,2026-10-20 07:55:26 UTC,466,2499,Good
+50581,Question about data retention,Solved,normal,Other,Chat,Mia Support,Billing,2026-10-18 05:07:19 UTC,57,389,Good
+50582,Invoice shows wrong company name,Solved,urgent,Billing,Web form,Adam Admin,Billing,2026-12-07 01:38:11 UTC,47,111,Good
+50583,Question about data retention,Solved,normal,Other,Chat,Noah Support,Tier 2,2026-11-11 22:27:19 UTC,43,1113,
+50584,Webhook deliveries failing,Open,high,Technical,Email,Ava Agent,Tier 1,2026-11-25 12:03:45 UTC,14,,
+50585,Charged twice for subscription,Solved,urgent,Billing,Chat,Mia Support,Billing,2026-12-05 02:38:28 UTC,23,89,Good
+50586,Dashboard loads slowly,Solved,low,Technical,Web form,Leo Agent,Tier 2,2026-11-08 11:13:16 UTC,208,1341,Good
+50587,CSV export for weekly review,Solved,normal,Feature request,Email,Noah Support,Billing,2026-12-02 18:45:57 UTC,34,679,Good
+50588,Enable SSO for our team,Solved,normal,Account,Email,Mia Support,Billing,2026-12-05 10:48:48 UTC,217,426,Good
+50589,Production API returning 500 errors,Solved,high,Technical,Web form,Adam Admin,Tier 1,2026-11-09 01:52:38 UTC,12,399,Bad
+50590,Dashboard loads slowly,Solved,low,Technical,Email,Ava Agent,Billing,2026-11-05 06:56:21 UTC,531,1723,Good
+50591,Enable SSO for our team,Solved,normal,Account,Web form,Mia Support,Tier 2,2026-11-10 19:59:47 UTC,72,9020,
+50592,Can't log in after password reset,Open,normal,Account,Web form,Mia Support,Tier 1,2026-10-20 08:49:50 UTC,71,,Good
+50593,Dashboard loads slowly,Pending,urgent,Technical,Chat,Mia Support,Billing,2026-11-09 13:47:54 UTC,1,,
+50594,Can't log in after password reset,Pending,low,Account,Web form,Adam Admin,Tier 1,2026-12-01 06:33:03 UTC,292,,Good
+50595,Charged twice for subscription,Solved,normal,Billing,Web form,Mia Support,Tier 1,2026-11-03 17:59:45 UTC,276,652,Good
+50596,Question about data retention,Pending,normal,Other,Chat,Leo Agent,Tier 1,2026-10-16 10:56:22 UTC,106,,Good
+50597,Can't log in after password reset,Solved,normal,Account,Email,Ava Agent,Billing,2026-11-22 10:29:04 UTC,118,916,Good
+50598,CSV export for weekly review,Solved,urgent,Feature request,Email,Mia Support,Billing,2026-12-04 02:25:56 UTC,9,25,
+50599,Can't log in after password reset,Pending,normal,Account,Email,Noah Support,Tier 1,2026-10-14 20:35:32 UTC,441,,
+50600,Charged twice for subscription,Solved,normal,Billing,Email,Adam Admin,Tier 1,2026-10-14 17:46:36 UTC,69,1150,Good
+50601,Enable SSO for our team,Solved,normal,Account,Web form,Ava Agent,Tier 2,2026-11-11 08:48:18 UTC,153,2805,Good
+50602,CSV export for weekly review,Solved,normal,Feature request,Email,Adam Admin,Billing,2026-11-16 02:18:13 UTC,77,1633,Bad
+50603,Enable SSO for our team,Solved,normal,Account,Web form,Adam Admin,Tier 1,2026-11-08 17:48:19 UTC,223,1707,Good
+50604,Production API returning 500 errors,Solved,high,Technical,Email,Mia Support,Tier 1,2026-11-23 20:21:03 UTC,79,161,Good
+50605,Production API returning 500 errors,Solved,normal,Technical,Chat,Ava Agent,Tier 2,2026-11-05 16:28:53 UTC,101,393,Bad
+50606,Production API returning 500 errors,Solved,high,Technical,Chat,Adam Admin,Tier 2,2026-12-03 04:56:01 UTC,109,139,Good
+50607,Can't log in after password reset,Solved,normal,Account,Chat,Mia Support,Billing,2026-10-29 22:39:18 UTC,16,287,Good
+50608,Invoice shows wrong company name,Pending,normal,Billing,Email,Ava Agent,Tier 2,2026-11-01 15:14:54 UTC,69,,Good
+50609,Production API returning 500 errors,Solved,normal,Technical,Email,Noah Support,Billing,2026-11-04 00:09:02 UTC,44,1237,Good
+50610,CSV export for weekly review,Solved,normal,Feature request,Chat,Mia Support,Tier 1,2026-11-16 13:31:20 UTC,1231,1785,
+50611,Enable SSO for our team,Open,low,Account,Web form,Mia Support,Billing,2026-12-05 12:22:54 UTC,356,,Good
+50612,Question about data retention,Solved,low,Other,Web form,Mia Support,Tier 2,2026-11-09 19:07:12 UTC,353,1550,
+50613,Dashboard loads slowly,Solved,high,Technical,Web form,Noah Support,Billing,2026-11-19 23:58:55 UTC,98,187,
+50614,Question about data retention,Solved,urgent,Other,Web form,Leo Agent,Tier 2,2026-10-15 09:57:01 UTC,1,66,
+50615,Webhook deliveries failing,Solved,low,Technical,Web form,Mia Support,Tier 1,2026-10-30 10:09:26 UTC,593,2234,
+50616,CSV export for weekly review,Solved,normal,Feature request,Chat,Adam Admin,Billing,2026-10-19 16:41:32 UTC,395,815,
+50617,Enable SSO for our team,Solved,high,Account,Chat,Mia Support,Tier 1,2026-11-04 23:12:47 UTC,39,333,Good
+50618,Enable SSO for our team,Solved,normal,Account,Web form,Leo Agent,Tier 2,2026-11-06 11:58:15 UTC,90,1169,Good
+50619,Dashboard loads slowly,Solved,normal,Technical,Web form,Ava Agent,Tier 1,2026-11-26 10:33:55 UTC,36,683,
+50620,Dashboard loads slowly,Pending,normal,Technical,Chat,Adam Admin,Billing,2026-11-02 10:04:17 UTC,54,,Good
+50621,Question about data retention,Solved,low,Other,Chat,Leo Agent,Billing,2026-12-05 09:57:25 UTC,164,1154,Good
+50622,Webhook deliveries failing,Solved,high,Technical,Email,Noah Support,Tier 2,2026-10-30 18:38:49 UTC,34,387,
+50623,CSV export for weekly review,Solved,normal,Feature request,Chat,Adam Admin,Billing,2026-12-06 08:25:59 UTC,276,835,Good
+50624,Enable SSO for our team,Solved,low,Account,Email,Leo Agent,Tier 2,2026-10-13 22:40:32 UTC,787,1522,
+50625,Invoice shows wrong company name,Solved,high,Billing,Chat,Ava Agent,Tier 2,2026-12-04 17:56:49 UTC,28,436,
+50626,Production API returning 500 errors,Solved,normal,Technical,Chat,Noah Support,Tier 1,2026-12-04 03:52:42 UTC,224,940,Good
+50627,Webhook deliveries failing,Pending,normal,Technical,Web form,Ava Agent,Tier 1,2026-12-04 21:40:24 UTC,311,,Good
+50628,Dashboard loads slowly,Open,high,Technical,Chat,Mia Support,Tier 1,2026-11-30 05:29:51 UTC,716,,Bad
+50629,Enable SSO for our team,Open,urgent,Account,Web form,Leo Agent,Tier 2,2026-11-13 10:54:54 UTC,7,,Bad
+50630,Invoice shows wrong company name,Solved,normal,Billing,Web form,Ava Agent,Billing,2026-10-26 02:27:33 UTC,35,642,
+50631,Enable SSO for our team,Solved,high,Account,Email,Mia Support,Tier 1,2026-11-18 09:23:53 UTC,24,216,Good
+50632,Can't log in after password reset,Solved,low,Account,Web form,Noah Support,Tier 2,2026-10-15 17:53:06 UTC,420,930,Good
+50633,Dashboard loads slowly,Solved,normal,Technical,Web form,Noah Support,Tier 2,2026-12-04 01:41:41 UTC,198,480,Good
+50634,CSV export for weekly review,Solved,normal,Feature request,Web form,Leo Agent,Tier 2,2026-11-18 14:03:19 UTC,254,1034,Good
+50635,Question about data retention,Solved,normal,Other,Web form,Ava Agent,Tier 1,2026-11-06 23:04:28 UTC,140,246,Good
+50636,Production API returning 500 errors,Solved,normal,Technical,Email,Mia Support,Tier 1,2026-12-06 23:54:51 UTC,160,468,Good
+50637,Invoice shows wrong company name,Solved,high,Billing,Email,Noah Support,Tier 2,2026-11-13 01:13:27 UTC,36,442,Good
+50638,Can't log in after password reset,Open,normal,Account,Chat,Mia Support,Billing,2026-12-01 21:15:51 UTC,400,,Good
+50639,Enable SSO for our team,Solved,normal,Account,Chat,Noah Support,Tier 1,2026-11-10 01:27:05 UTC,65,295,
+50640,Dashboard loads slowly,Solved,normal,Technical,Web form,Mia Support,Tier 1,2026-12-07 18:50:02 UTC,116,1757,Good
+50641,Invoice shows wrong company name,Solved,normal,Billing,Web form,Leo Agent,Tier 1,2026-11-18 03:00:21 UTC,537,1402,Good
+50642,CSV export for weekly review,Solved,high,Feature request,Email,Noah Support,Tier 1,2026-11-19 22:01:23 UTC,85,216,
+50643,Production API returning 500 errors,Solved,normal,Technical,Web form,Mia Support,Tier 2,2026-12-03 22:09:51 UTC,371,2030,Good
+50644,Question about data retention,Solved,low,Other,Email,Mia Support,Tier 2,2026-11-26 05:13:27 UTC,590,2922,
+50645,Dashboard loads slowly,Solved,high,Technical,Chat,Leo Agent,Tier 2,2026-11-27 17:54:22 UTC,16,155,Good
+50646,Can't log in after password reset,Solved,low,Account,Email,Mia Support,Billing,2026-11-12 12:17:49 UTC,258,723,Good
+50647,Invoice shows wrong company name,Open,low,Billing,Email,Noah Support,Tier 2,2026-11-07 14:06:45 UTC,174,,Good
+50648,Dashboard loads slowly,Solved,normal,Technical,Web form,Adam Admin,Billing,2026-12-03 08:29:25 UTC,179,561,
+50649,Charged twice for subscription,Open,high,Billing,Web form,Leo Agent,Tier 1,2026-10-23 05:22:58 UTC,24,,
+50650,Can't log in after password reset,Solved,low,Account,Chat,Noah Support,Tier 1,2026-12-04 20:12:56 UTC,182,959,
+50651,CSV export for weekly review,Solved,normal,Feature request,Web form,Leo Agent,Tier 2,2026-10-22 10:42:44 UTC,83,1280,Good
+50652,Enable SSO for our team,Solved,normal,Account,Email,Ava Agent,Billing,2026-11-24 22:30:58 UTC,36,617,Good
+50653,Charged twice for subscription,Solved,normal,Billing,Web form,Leo Agent,Tier 2,2026-11-01 17:32:35 UTC,141,810,Bad
+50654,Invoice shows wrong company name,Solved,low,Billing,Chat,Ava Agent,Tier 2,2026-11-19 02:00:27 UTC,189,1473,Good
+50655,Enable SSO for our team,Solved,normal,Account,Chat,Noah Support,Tier 2,2026-10-23 09:27:48 UTC,36,489,Good
+50656,CSV export for weekly review,Solved,normal,Feature request,Email,Mia Support,Billing,2026-11-03 19:44:55 UTC,111,1579,Good
+50657,Enable SSO for our team,Solved,normal,Account,Chat,Leo Agent,Tier 1,2026-12-07 11:32:10 UTC,330,3614,Good
+50658,Production API returning 500 errors,Open,normal,Technical,Chat,Ava Agent,Tier 2,2026-11-20 20:41:02 UTC,34,,Good
+50659,Question about data retention,Solved,high,Other,Email,Ava Agent,Tier 2,2026-10-08 21:27:38 UTC,27,118,Good
+50660,Production API returning 500 errors,Solved,normal,Technical,Email,Ava Agent,Billing,2026-10-28 19:39:22 UTC,302,1891,Good
+50661,CSV export for weekly review,Solved,urgent,Feature request,Web form,Ava Agent,Tier 2,2026-12-03 01:31:20 UTC,8,34,Good
+50662,CSV export for weekly review,Solved,low,Feature request,Email,Noah Support,Tier 1,2026-10-23 08:17:47 UTC,533,2542,Good
+50663,Invoice shows wrong company name,Solved,low,Billing,Chat,Mia Support,Tier 2,2026-11-12 15:38:11 UTC,137,516,Good
+50664,Charged twice for subscription,Solved,normal,Billing,Web form,Leo Agent,Billing,2026-12-01 05:10:56 UTC,169,1383,Good
+50665,Invoice shows wrong company name,Solved,normal,Billing,Email,Leo Agent,Tier 2,2026-10-26 14:07:29 UTC,15,335,Good
+50666,Invoice shows wrong company name,Solved,high,Billing,Chat,Noah Support,Tier 1,2026-11-23 22:47:48 UTC,7,520,Good
+50667,Question about data retention,Solved,high,Other,Web form,Adam Admin,Tier 2,2026-10-14 22:48:42 UTC,19,206,Good
+50668,Webhook deliveries failing,Solved,normal,Technical,Web form,Leo Agent,Tier 2,2026-12-03 06:18:26 UTC,396,644,Good
+50669,Question about data retention,Solved,low,Other,Web form,Adam Admin,Tier 1,2026-11-09 23:35:51 UTC,337,1357,
+50670,Enable SSO for our team,Solved,high,Account,Web form,Ava Agent,Tier 2,2026-11-11 20:07:38 UTC,13,208,Good
+50671,Can't log in after password reset,Solved,normal,Account,Web form,Leo Agent,Tier 1,2026-10-12 23:21:08 UTC,334,1696,Good
+50672,CSV export for weekly review,Pending,normal,Feature request,Web form,Leo Agent,Tier 2,2026-11-09 22:00:29 UTC,109,,Good
+50673,Question about data retention,Solved,low,Other,Web form,Mia Support,Billing,2026-11-12 06:29:40 UTC,484,2996,Bad
+50674,Webhook deliveries failing,Solved,normal,Technical,Email,Ava Agent,Tier 1,2026-11-14 21:59:56 UTC,41,1377,Good
+50675,Dashboard loads slowly,Solved,normal,Technical,Web form,Noah Support,Tier 1,2026-10-28 09:52:35 UTC,43,362,Good
+50676,Webhook deliveries failing,Solved,high,Technical,Chat,Leo Agent,Billing,2026-11-18 20:19:15 UTC,8,240,
+50677,Webhook deliveries failing,Solved,low,Technical,Email,Ava Agent,Billing,2026-12-03 13:06:59 UTC,184,737,Bad
+50678,Enable SSO for our team,Solved,normal,Account,Web form,Adam Admin,Tier 2,2026-11-06 22:25:16 UTC,264,651,
+50679,Enable SSO for our team,Solved,normal,Account,Web form,Ava Agent,Tier 1,2026-10-27 01:14:08 UTC,132,1045,Bad
+50680,Question about data retention,Solved,normal,Other,Chat,Ava Agent,Tier 2,2026-10-22 21:51:10 UTC,110,205,
+50681,Dashboard loads slowly,Solved,urgent,Technical,Chat,Noah Support,Tier 2,2026-11-05 13:27:41 UTC,16,53,Good
+50682,Webhook deliveries failing,Solved,high,Technical,Chat,Noah Support,Tier 1,2026-11-09 03:10:16 UTC,18,136,Good
+50683,Charged twice for subscription,Solved,normal,Billing,Email,Ava Agent,Billing,2026-10-29 20:16:11 UTC,289,447,Bad
+50684,Enable SSO for our team,Solved,low,Account,Web form,Noah Support,Tier 1,2026-11-06 14:15:41 UTC,146,681,Good
+50685,Dashboard loads slowly,Solved,normal,Technical,Web form,Ava Agent,Tier 1,2026-10-12 03:24:26 UTC,112,485,
+50686,Production API returning 500 errors,Solved,normal,Technical,Chat,Noah Support,Tier 2,2026-12-04 18:25:52 UTC,107,647,Good
+50687,Webhook deliveries failing,Solved,normal,Technical,Web form,Noah Support,Billing,2026-10-08 17:26:49 UTC,94,941,
+50688,Dashboard loads slowly,Solved,high,Technical,Chat,Mia Support,Billing,2026-10-26 13:03:26 UTC,61,353,Good
+50689,Can't log in after password reset,Solved,high,Account,Chat,Ava Agent,Tier 2,2026-12-02 09:37:44 UTC,74,193,Bad
+50690,Question about data retention,Solved,urgent,Other,Chat,Leo Agent,Billing,2026-10-16 16:21:46 UTC,11,39,Good
+50691,Invoice shows wrong company name,Solved,low,Billing,Chat,Ava Agent,Tier 2,2026-11-30 09:54:29 UTC,372,1649,Good
+50692,Can't log in after password reset,Pending,low,Account,Email,Ava Agent,Billing,2026-11-19 06:25:29 UTC,203,,Good
+50693,CSV export for weekly review,Solved,low,Feature request,Web form,Adam Admin,Tier 2,2026-11-02 17:07:38 UTC,579,4581,
+50694,Webhook deliveries failing,Solved,low,Technical,Email,Leo Agent,Billing,2026-11-03 03:16:45 UTC,33,1715,Good
+50695,Webhook deliveries failing,Solved,normal,Technical,Email,Leo Agent,Billing,2026-10-22 00:34:30 UTC,111,682,Good
+50696,Can't log in after password reset,Solved,normal,Account,Email,Noah Support,Tier 2,2026-11-10 17:12:55 UTC,401,678,Good
+50697,Webhook deliveries failing,Solved,normal,Technical,Email,Adam Admin,Tier 2,2026-11-21 21:27:43 UTC,189,568,Good
+50698,CSV export for weekly review,Solved,normal,Feature request,Chat,Noah Support,Tier 2,2026-10-14 17:26:49 UTC,134,1025,Good
+50699,Production API returning 500 errors,Solved,urgent,Technical,Web form,Noah Support,Tier 1,2026-11-23 04:05:04 UTC,8,102,Good
+50700,Production API returning 500 errors,Solved,high,Technical,Web form,Mia Support,Tier 1,2026-11-28 03:56:35 UTC,7,100,
+50701,CSV export for weekly review,Solved,normal,Feature request,Web form,Adam Admin,Billing,2026-10-30 22:50:15 UTC,58,3531,Good
+50702,Webhook deliveries failing,Solved,low,Technical,Email,Mia Support,Billing,2026-11-16 05:03:46 UTC,454,2174,Bad
+50703,Webhook deliveries failing,Solved,normal,Technical,Chat,Adam Admin,Tier 2,2026-11-25 21:31:27 UTC,165,2615,
+50704,Production API returning 500 errors,Open,normal,Technical,Web form,Leo Agent,Tier 2,2026-12-01 19:15:56 UTC,384,,
+50705,Webhook deliveries failing,Solved,normal,Technical,Chat,Mia Support,Billing,2026-11-16 02:06:42 UTC,33,1808,Good
+50706,Enable SSO for our team,Solved,normal,Account,Web form,Mia Support,Tier 1,2026-10-19 20:44:48 UTC,89,620,Good
+50707,Enable SSO for our team,Solved,high,Account,Chat,Noah Support,Billing,2026-10-25 22:14:05 UTC,26,212,Bad
+50708,Enable SSO for our team,Solved,normal,Account,Chat,Leo Agent,Tier 1,2026-10-13 09:15:37 UTC,94,385,Bad
+50709,Question about data retention,Solved,high,Other,Chat,Mia Support,Tier 1,2026-10-27 03:19:24 UTC,15,196,
+50710,Dashboard loads slowly,Solved,high,Technical,Web form,Noah Support,Tier 1,2026-11-26 11:59:44 UTC,52,294,
+50711,Can't log in after password reset,Solved,high,Account,Chat,Ava Agent,Tier 1,2026-11-20 16:32:08 UTC,25,266,
+50712,Webhook deliveries failing,Solved,low,Technical,Email,Noah Support,Tier 2,2026-10-22 03:51:04 UTC,244,2111,Good
+50713,Enable SSO for our team,Open,normal,Account,Web form,Noah Support,Billing,2026-10-12 13:49:19 UTC,45,,
+50714,Can't log in after password reset,Solved,normal,Account,Chat,Leo Agent,Billing,2026-12-01 02:47:46 UTC,95,2365,Bad
+50715,Question about data retention,Solved,normal,Other,Email,Adam Admin,Billing,2026-11-26 19:18:29 UTC,159,531,Good
+50716,Webhook deliveries failing,Solved,low,Technical,Web form,Ava Agent,Tier 2,2026-11-06 22:49:41 UTC,416,1254,Good
+50717,Can't log in after password reset,Solved,normal,Account,Chat,Mia Support,Tier 2,2026-11-14 00:17:06 UTC,206,388,Good
+50718,Dashboard loads slowly,Pending,high,Technical,Chat,Leo Agent,Tier 2,2026-10-16 03:41:26 UTC,150,,Good
+50719,Enable SSO for our team,Solved,normal,Account,Web form,Mia Support,Tier 2,2026-11-23 09:14:06 UTC,68,1035,Good
+50720,Invoice shows wrong company name,Solved,low,Billing,Chat,Mia Support,Tier 2,2026-11-20 07:40:32 UTC,72,1280,Good
+50721,Can't log in after password reset,Solved,low,Account,Web form,Mia Support,Tier 2,2026-10-15 06:59:39 UTC,588,2031,Bad
+50722,Production API returning 500 errors,Solved,normal,Technical,Email,Leo Agent,Tier 1,2026-11-05 00:30:25 UTC,1305,1852,
+50723,Can't log in after password reset,Solved,high,Account,Email,Leo Agent,Billing,2026-12-04 11:25:29 UTC,14,67,
+50724,Production API returning 500 errors,Solved,normal,Technical,Web form,Ava Agent,Billing,2026-11-14 12:57:59 UTC,92,1805,Good
+50725,Webhook deliveries failing,Pending,high,Technical,Web form,Mia Support,Billing,2026-12-01 16:13:28 UTC,39,,Good
+50726,CSV export for weekly review,Solved,normal,Feature request,Chat,Ava Agent,Tier 1,2026-11-29 05:33:59 UTC,425,612,
+50727,Dashboard loads slowly,Solved,urgent,Technical,Chat,Mia Support,Tier 1,2026-11-03 18:00:55 UTC,7,77,
+50728,Production API returning 500 errors,Solved,normal,Technical,Email,Noah Support,Billing,2026-10-27 08:08:18 UTC,74,423,Good
+50729,Production API returning 500 errors,Solved,normal,Technical,Web form,Ava Agent,Billing,2026-10-13 02:15:05 UTC,77,1313,
+50730,Webhook deliveries failing,Solved,normal,Technical,Web form,Adam Admin,Billing,2026-11-28 12:35:16 UTC,78,757,Good
+50731,Enable SSO for our team,Solved,normal,Account,Web form,Ava Agent,Tier 1,2026-11-13 01:33:47 UTC,144,1317,Good
+50732,Charged twice for subscription,Solved,urgent,Billing,Chat,Leo Agent,Tier 1,2026-10-27 12:59:42 UTC,16,157,
+50733,Dashboard loads slowly,Solved,high,Technical,Chat,Noah Support,Billing,2026-12-07 10:50:45 UTC,6,91,Good
+50734,Webhook deliveries failing,Solved,normal,Technical,Chat,Mia Support,Tier 2,2026-12-02 02:24:06 UTC,152,1285,Good
+50735,Webhook deliveries failing,Solved,high,Technical,Web form,Adam Admin,Tier 2,2026-11-24 14:46:14 UTC,27,100,Good
+50736,Enable SSO for our team,Solved,high,Account,Web form,Adam Admin,Tier 1,2026-11-09 07:15:14 UTC,26,247,Good
+50737,Production API returning 500 errors,Open,normal,Technical,Web form,Adam Admin,Billing,2026-11-14 03:38:16 UTC,64,,Bad
+50738,Question about data retention,Pending,normal,Other,Chat,Adam Admin,Tier 2,2026-12-04 04:57:57 UTC,292,,Good
+50739,Invoice shows wrong company name,Solved,normal,Billing,Chat,Leo Agent,Tier 2,2026-11-25 19:54:56 UTC,91,420,Bad
+50740,Enable SSO for our team,Solved,normal,Account,Chat,Mia Support,Tier 1,2026-10-14 13:31:15 UTC,159,471,Good
+50741,Invoice shows wrong company name,Solved,normal,Billing,Email,Ava Agent,Tier 1,2026-10-26 14:11:32 UTC,51,434,Good
+50742,CSV export for weekly review,Open,urgent,Feature request,Email,Leo Agent,Tier 2,2026-11-30 18:44:08 UTC,8,,Good
+50743,Invoice shows wrong company name,Solved,urgent,Billing,Chat,Adam Admin,Tier 1,2026-10-14 03:52:22 UTC,60,73,Good
+50744,Enable SSO for our team,Solved,normal,Account,Chat,Adam Admin,Tier 1,2026-11-10 08:35:39 UTC,196,366,Good
+50745,Enable SSO for our team,Open,normal,Account,Chat,Noah Support,Tier 2,2026-11-12 16:17:48 UTC,35,,Good
+50746,Dashboard loads slowly,Solved,urgent,Technical,Web form,Leo Agent,Billing,2026-12-04 11:48:16 UTC,11,34,Good
+50747,Enable SSO for our team,Solved,high,Account,Email,Leo Agent,Billing,2026-10-20 18:01:35 UTC,18,291,
+50748,Charged twice for subscription,Solved,normal,Billing,Email,Leo Agent,Tier 2,2026-11-16 16:54:45 UTC,71,419,Bad
+50749,Can't log in after password reset,Solved,low,Account,Chat,Adam Admin,Tier 2,2026-12-04 09:11:42 UTC,1310,3215,
+50750,Dashboard loads slowly,Solved,normal,Technical,Web form,Leo Agent,Tier 2,2026-10-12 09:03:15 UTC,76,1179,Good
+50751,Charged twice for subscription,Solved,high,Billing,Web form,Mia Support,Billing,2026-11-20 10:35:42 UTC,39,974,Good
+50752,Dashboard loads slowly,Solved,urgent,Technical,Web form,Adam Admin,Tier 2,2026-12-02 21:00:22 UTC,9,14,
+50753,Can't log in after password reset,Pending,high,Account,Chat,Adam Admin,Billing,2026-11-25 20:31:38 UTC,36,,
+50754,Production API returning 500 errors,Solved,normal,Technical,Email,Ava Agent,Tier 1,2026-11-24 22:49:21 UTC,98,1100,
+50755,Charged twice for subscription,Solved,urgent,Billing,Web form,Ava Agent,Billing,2026-11-23 05:21:56 UTC,1,9,
+50756,Invoice shows wrong company name,Solved,normal,Billing,Chat,Ava Agent,Tier 1,2026-10-22 04:21:56 UTC,151,1121,
+50757,Invoice shows wrong company name,Solved,high,Billing,Web form,Leo Agent,Tier 2,2026-12-03 18:49:38 UTC,34,132,Good
+50758,Charged twice for subscription,Open,normal,Billing,Web form,Leo Agent,Billing,2026-11-20 21:37:25 UTC,68,,Good
+50759,Production API returning 500 errors,Solved,high,Technical,Email,Noah Support,Tier 2,2026-10-16 09:36:27 UTC,12,113,
+50760,Charged twice for subscription,Solved,low,Billing,Email,Adam Admin,Tier 1,2026-12-01 02:03:01 UTC,184,2506,
+50761,Question about data retention,Solved,normal,Other,Email,Leo Agent,Billing,2026-10-28 01:11:14 UTC,47,528,Good
+50762,Production API returning 500 errors,Solved,normal,Technical,Chat,Leo Agent,Billing,2026-11-27 11:02:59 UTC,115,2505,Good
+50763,Invoice shows wrong company name,Solved,normal,Billing,Chat,Mia Support,Tier 1,2026-10-19 05:15:45 UTC,96,229,
+50764,Enable SSO for our team,Open,normal,Account,Chat,Adam Admin,Tier 1,2026-12-01 00:30:52 UTC,147,,Bad
+50765,Charged twice for subscription,Solved,normal,Billing,Email,Leo Agent,Tier 1,2026-10-29 05:49:05 UTC,48,925,Good
+50766,Production API returning 500 errors,Solved,low,Technical,Email,Ava Agent,Billing,2026-10-22 22:46:44 UTC,539,1310,Good
+50767,Webhook deliveries failing,Solved,high,Technical,Email,Mia Support,Tier 1,2026-10-23 11:58:18 UTC,22,88,Good
+50768,Dashboard loads slowly,Solved,normal,Technical,Chat,Mia Support,Tier 2,2026-12-03 14:58:23 UTC,466,1134,Good
+50769,Charged twice for subscription,Solved,high,Billing,Chat,Mia Support,Tier 2,2026-11-05 17:25:28 UTC,42,139,Good
+50770,Enable SSO for our team,Solved,low,Account,Web form,Leo Agent,Billing,2026-12-02 00:54:40 UTC,278,7905,Bad
+50771,Can't log in after password reset,Solved,low,Account,Email,Leo Agent,Tier 1,2026-10-12 09:30:56 UTC,617,712,Good
+50772,Can't log in after password reset,Pending,normal,Account,Web form,Noah Support,Tier 1,2026-11-05 14:02:52 UTC,47,,
+50773,CSV export for weekly review,Solved,normal,Feature request,Chat,Ava Agent,Billing,2026-11-20 10:18:08 UTC,132,297,Good
+50774,Can't log in after password reset,Solved,low,Account,Chat,Ava Agent,Billing,2026-11-30 10:54:26 UTC,135,2037,Good
+50775,Question about data retention,Solved,normal,Other,Email,Leo Agent,Billing,2026-11-10 00:52:08 UTC,148,423,Bad
+50776,Webhook deliveries failing,Solved,high,Technical,Email,Leo Agent,Tier 2,2026-10-29 20:23:59 UTC,68,893,Good
+50777,Production API returning 500 errors,Solved,normal,Technical,Web form,Ava Agent,Tier 2,2026-11-09 04:15:30 UTC,66,421,Good
+50778,Enable SSO for our team,Solved,normal,Account,Web form,Adam Admin,Tier 2,2026-12-02 19:47:19 UTC,156,605,Good
+50779,CSV export for weekly review,Solved,normal,Feature request,Email,Leo Agent,Billing,2026-11-19 06:05:32 UTC,118,1430,Good
+50780,Dashboard loads slowly,Solved,normal,Technical,Email,Leo Agent,Tier 1,2026-11-24 08:05:12 UTC,76,245,Good
+50781,Production API returning 500 errors,Solved,high,Technical,Chat,Adam Admin,Tier 2,2026-12-03 13:05:26 UTC,124,238,Good
+50782,Can't log in after password reset,Solved,normal,Account,Chat,Noah Support,Tier 1,2026-10-23 15:57:34 UTC,250,488,
+50783,CSV export for weekly review,Solved,normal,Feature request,Web form,Adam Admin,Tier 2,2026-11-16 11:51:19 UTC,87,698,
+50784,CSV export for weekly review,Solved,normal,Feature request,Chat,Adam Admin,Tier 2,2026-11-29 22:15:24 UTC,68,723,Good
+50785,Enable SSO for our team,Solved,normal,Account,Chat,Noah Support,Tier 1,2026-11-05 12:39:04 UTC,258,2076,Good
+50786,Dashboard loads slowly,Solved,normal,Technical,Web form,Leo Agent,Tier 2,2026-12-07 00:55:28 UTC,86,2284,Good
+50787,Enable SSO for our team,Solved,normal,Account,Chat,Adam Admin,Tier 2,2026-11-27 05:42:17 UTC,37,1066,
+50788,Question about data retention,Solved,low,Other,Web form,Adam Admin,Tier 1,2026-11-07 23:25:36 UTC,84,805,Good
+50789,Can't log in after password reset,Solved,high,Account,Web form,Noah Support,Tier 2,2026-12-04 03:48:38 UTC,117,165,Good
+50790,CSV export for weekly review,Solved,urgent,Feature request,Email,Leo Agent,Tier 1,2026-10-22 09:03:05 UTC,28,173,
+50791,Charged twice for subscription,Solved,normal,Billing,Chat,Mia Support,Billing,2026-12-03 07:45:35 UTC,47,780,Good
+50792,Production API returning 500 errors,Solved,low,Technical,Web form,Mia Support,Billing,2026-10-16 15:24:34 UTC,83,357,
+50793,Can't log in after password reset,Solved,low,Account,Email,Ava Agent,Billing,2026-11-27 17:12:48 UTC,183,6173,
+50794,Enable SSO for our team,Pending,high,Account,Email,Leo Agent,Billing,2026-10-30 20:01:36 UTC,26,,
+50795,Invoice shows wrong company name,Solved,high,Billing,Web form,Leo Agent,Billing,2026-11-18 04:32:50 UTC,19,140,Good
+50796,Enable SSO for our team,Solved,high,Account,Email,Leo Agent,Billing,2026-12-01 08:15:00 UTC,160,452,
+50797,Dashboard loads slowly,Pending,normal,Technical,Web form,Adam Admin,Tier 1,2026-11-17 12:24:34 UTC,73,,Bad
+50798,Charged twice for subscription,Solved,normal,Billing,Chat,Adam Admin,Tier 1,2026-12-04 15:30:36 UTC,416,768,Good
+50799,Dashboard loads slowly,Open,normal,Technical,Chat,Leo Agent,Billing,2026-11-02 11:56:06 UTC,52,,
+50800,Charged twice for subscription,Open,low,Billing,Email,Ava Agent,Tier 1,2026-11-26 15:51:59 UTC,70,,
+50801,Question about data retention,Solved,normal,Other,Chat,Adam Admin,Billing,2026-10-26 13:38:07 UTC,65,1086,
+50802,Webhook deliveries failing,Solved,normal,Technical,Web form,Adam Admin,Tier 2,2026-10-08 21:29:02 UTC,215,538,Good
+50803,Enable SSO for our team,Solved,normal,Account,Email,Mia Support,Billing,2026-11-20 20:41:19 UTC,143,575,Good
+50804,Charged twice for subscription,Solved,high,Billing,Email,Ava Agent,Tier 1,2026-12-01 08:36:26 UTC,17,190,
+50805,Dashboard loads slowly,Solved,normal,Technical,Web form,Leo Agent,Tier 2,2026-11-22 08:13:21 UTC,371,562,Good
+50806,Charged twice for subscription,Open,normal,Billing,Chat,Leo Agent,Tier 2,2026-12-06 10:57:18 UTC,18,,
+50807,Invoice shows wrong company name,Solved,high,Billing,Email,Leo Agent,Tier 2,2026-11-26 23:45:18 UTC,62,243,Good
+50808,Enable SSO for our team,Solved,high,Account,Chat,Adam Admin,Tier 1,2026-11-25 18:11:00 UTC,62,333,
+50809,CSV export for weekly review,Solved,low,Feature request,Web form,Noah Support,Tier 2,2026-11-23 03:07:15 UTC,457,14777,Good
+50810,Enable SSO for our team,Solved,normal,Account,Chat,Leo Agent,Billing,2026-11-03 22:41:25 UTC,43,624,
+50811,Invoice shows wrong company name,Solved,normal,Billing,Email,Ava Agent,Tier 1,2026-11-10 08:07:45 UTC,91,1144,Good
+50812,Production API returning 500 errors,Solved,high,Technical,Chat,Noah Support,Tier 1,2026-11-01 13:59:03 UTC,30,189,Bad
+50813,Question about data retention,Solved,normal,Other,Chat,Noah Support,Tier 2,2026-11-23 09:46:06 UTC,164,230,Good
+50814,Production API returning 500 errors,Open,high,Technical,Chat,Adam Admin,Tier 2,2026-12-07 19:06:03 UTC,36,,
+50815,Question about data retention,Solved,high,Other,Chat,Noah Support,Tier 2,2026-10-09 00:30:07 UTC,126,210,
+50816,Production API returning 500 errors,Solved,normal,Technical,Web form,Ava Agent,Tier 1,2026-11-27 11:31:46 UTC,152,692,Bad
+50817,Webhook deliveries failing,Solved,high,Technical,Web form,Ava Agent,Billing,2026-11-12 02:56:02 UTC,3,221,Good
+50818,Dashboard loads slowly,Solved,urgent,Technical,Web form,Leo Agent,Billing,2026-12-05 10:00:51 UTC,8,78,
+50819,Charged twice for subscription,Solved,normal,Billing,Chat,Mia Support,Billing,2026-11-19 23:22:40 UTC,61,237,
+50820,Webhook deliveries failing,Solved,normal,Technical,Chat,Mia Support,Billing,2026-10-27 09:58:33 UTC,368,1076,Good
+50821,Webhook deliveries failing,Solved,normal,Technical,Web form,Noah Support,Tier 1,2026-12-04 14:50:01 UTC,117,656,Good
+50822,Production API returning 500 errors,Solved,normal,Technical,Web form,Ava Agent,Billing,2026-12-02 23:03:21 UTC,20,329,
+50823,Can't log in after password reset,Solved,high,Account,Chat,Mia Support,Tier 2,2026-11-08 03:45:44 UTC,113,454,Good
+50824,Can't log in after password reset,Solved,normal,Account,Chat,Ava Agent,Billing,2026-12-04 06:07:41 UTC,209,722,Good
+50825,Can't log in after password reset,Solved,urgent,Account,Email,Ava Agent,Tier 2,2026-12-07 07:41:51 UTC,8,47,Good
+50826,Question about data retention,Solved,high,Other,Email,Adam Admin,Tier 1,2026-10-26 07:57:31 UTC,32,111,Good
+50827,Question about data retention,Solved,high,Other,Chat,Leo Agent,Tier 1,2026-12-06 03:23:55 UTC,9,145,
+50828,Dashboard loads slowly,Solved,normal,Technical,Chat,Ava Agent,Tier 1,2026-11-02 19:45:47 UTC,78,328,Good
+50829,Webhook deliveries failing,Solved,normal,Technical,Web form,Mia Support,Billing,2026-11-13 05:20:44 UTC,39,881,
+50830,Can't log in after password reset,Solved,normal,Account,Web form,Mia Support,Billing,2026-10-15 02:07:55 UTC,136,620,Good
+50831,Charged twice for subscription,Solved,urgent,Billing,Email,Adam Admin,Tier 1,2026-10-30 08:43:50 UTC,4,70,
+50832,Invoice shows wrong company name,Solved,high,Billing,Email,Noah Support,Billing,2026-10-10 06:04:09 UTC,130,389,Good
+50833,Question about data retention,Solved,low,Other,Web form,Noah Support,Tier 2,2026-12-03 20:05:14 UTC,114,3671,Good
+50834,Production API returning 500 errors,Solved,normal,Technical,Web form,Adam Admin,Billing,2026-12-05 08:54:51 UTC,54,799,Good
+50835,Enable SSO for our team,Solved,low,Account,Chat,Noah Support,Tier 1,2026-11-11 10:49:55 UTC,302,2790,
+50836,Webhook deliveries failing,Solved,high,Technical,Email,Adam Admin,Tier 1,2026-10-21 17:48:20 UTC,81,285,
+50837,CSV export for weekly review,Solved,low,Feature request,Email,Noah Support,Tier 1,2026-11-30 08:31:45 UTC,491,1260,
+50838,CSV export for weekly review,Solved,urgent,Feature request,Web form,Noah Support,Tier 2,2026-11-24 04:13:15 UTC,12,35,
+50839,Invoice shows wrong company name,Solved,low,Billing,Chat,Noah Support,Billing,2026-10-23 23:44:42 UTC,177,793,
+50840,Charged twice for subscription,Pending,normal,Billing,Web form,Leo Agent,Billing,2026-12-05 04:54:45 UTC,51,,
+50841,CSV export for weekly review,Solved,high,Feature request,Email,Mia Support,Billing,2026-10-18 09:09:03 UTC,61,357,Good
+50842,CSV export for weekly review,Solved,normal,Feature request,Email,Leo Agent,Tier 1,2026-11-10 01:25:46 UTC,78,491,
+50843,Invoice shows wrong company name,Solved,high,Billing,Email,Mia Support,Tier 1,2026-11-24 03:34:04 UTC,6,683,Good
+50844,Question about data retention,Solved,normal,Other,Email,Adam Admin,Tier 1,2026-11-27 19:47:09 UTC,67,385,
+50845,Question about data retention,Solved,low,Other,Email,Adam Admin,Tier 1,2026-12-01 12:51:39 UTC,210,1343,
+50846,Production API returning 500 errors,Solved,low,Technical,Web form,Mia Support,Billing,2026-11-18 00:56:32 UTC,936,1283,Good
+50847,Question about data retention,Solved,high,Other,Email,Leo Agent,Billing,2026-11-06 19:14:21 UTC,60,97,
+50848,Dashboard loads slowly,Solved,normal,Technical,Chat,Noah Support,Tier 2,2026-12-05 23:45:36 UTC,281,2433,Bad
+50849,Invoice shows wrong company name,Solved,high,Billing,Chat,Noah Support,Tier 2,2026-10-28 01:39:54 UTC,10,122,Good
+50850,Enable SSO for our team,Solved,normal,Account,Email,Noah Support,Tier 2,2026-11-03 15:25:02 UTC,212,425,Good
+50851,CSV export for weekly review,Solved,normal,Feature request,Chat,Leo Agent,Tier 2,2026-10-29 17:40:42 UTC,51,763,
+50852,Invoice shows wrong company name,Solved,high,Billing,Email,Ava Agent,Tier 1,2026-11-29 18:28:15 UTC,69,234,Good
+50853,CSV export for weekly review,Solved,low,Feature request,Chat,Ava Agent,Billing,2026-11-19 02:23:10 UTC,606,2405,
+50854,Can't log in after password reset,Solved,normal,Account,Chat,Noah Support,Tier 2,2026-10-29 16:20:35 UTC,124,726,Good
+50855,Webhook deliveries failing,Solved,high,Technical,Email,Leo Agent,Billing,2026-10-30 20:14:11 UTC,18,71,Good
+50856,Charged twice for subscription,Solved,high,Billing,Chat,Mia Support,Billing,2026-11-20 04:45:41 UTC,19,209,
+50857,Question about data retention,Solved,normal,Other,Web form,Mia Support,Tier 2,2026-11-06 02:19:34 UTC,361,954,Good
+50858,Charged twice for subscription,Solved,high,Billing,Chat,Ava Agent,Tier 1,2026-10-21 00:43:58 UTC,169,650,Good
+50859,Production API returning 500 errors,Solved,low,Technical,Web form,Noah Support,Tier 1,2026-10-23 16:38:12 UTC,101,1156,
+50860,Question about data retention,Solved,normal,Other,Email,Mia Support,Tier 2,2026-10-11 15:36:58 UTC,171,761,Good
+50861,Can't log in after password reset,Solved,normal,Account,Web form,Leo Agent,Billing,2026-12-03 09:04:23 UTC,492,1376,Good
+50862,CSV export for weekly review,Solved,normal,Feature request,Web form,Noah Support,Tier 1,2026-11-26 05:13:40 UTC,21,415,Good
+50863,Dashboard loads slowly,Solved,high,Technical,Email,Leo Agent,Tier 2,2026-11-07 05:14:51 UTC,12,26,Good
+50864,CSV export for weekly review,Solved,normal,Feature request,Email,Ava Agent,Billing,2026-11-10 14:31:16 UTC,246,981,
+50865,Enable SSO for our team,Solved,high,Account,Chat,Ava Agent,Tier 2,2026-11-08 01:30:30 UTC,39,143,Good
+50866,Production API returning 500 errors,Solved,normal,Technical,Chat,Adam Admin,Tier 2,2026-11-01 04:13:23 UTC,212,968,Good
+50867,Production API returning 500 errors,Solved,high,Technical,Email,Mia Support,Tier 1,2026-12-03 01:43:38 UTC,103,915,
+50868,Charged twice for subscription,Solved,normal,Billing,Email,Mia Support,Tier 2,2026-11-10 17:53:38 UTC,84,517,Good
+50869,Dashboard loads slowly,Solved,normal,Technical,Email,Adam Admin,Tier 1,2026-11-13 04:12:59 UTC,377,594,Bad
+50870,Webhook deliveries failing,Pending,urgent,Technical,Chat,Leo Agent,Billing,2026-10-16 05:01:49 UTC,6,,Good
+50871,Webhook deliveries failing,Solved,normal,Technical,Email,Adam Admin,Billing,2026-11-28 10:25:57 UTC,667,2037,Good
+50872,Charged twice for subscription,Solved,normal,Billing,Email,Ava Agent,Tier 2,2026-12-07 19:50:28 UTC,72,1434,Good
+50873,Can't log in after password reset,Solved,normal,Account,Email,Mia Support,Billing,2026-10-22 09:44:23 UTC,161,2247,
+50874,Charged twice for subscription,Solved,normal,Billing,Email,Noah Support,Billing,2026-11-16 05:18:03 UTC,91,1819,
+50875,Enable SSO for our team,Open,normal,Account,Chat,Leo Agent,Tier 1,2026-11-10 18:10:14 UTC,98,,Bad
+50876,Dashboard loads slowly,Open,normal,Technical,Chat,Leo Agent,Tier 2,2026-11-30 18:15:14 UTC,53,,Good
+50877,Invoice shows wrong company name,Solved,low,Billing,Email,Leo Agent,Tier 2,2026-11-05 06:27:58 UTC,230,975,
+50878,Question about data retention,Solved,urgent,Other,Email,Ava Agent,Tier 1,2026-11-27 12:15:40 UTC,13,79,Good
+50879,Webhook deliveries failing,Solved,high,Technical,Email,Mia Support,Billing,2026-11-20 14:40:55 UTC,92,237,Bad
+50880,Invoice shows wrong company name,Solved,low,Billing,Web form,Noah Support,Billing,2026-11-19 23:34:36 UTC,218,667,Good
+50881,Webhook deliveries failing,Solved,normal,Technical,Email,Ava Agent,Billing,2026-11-23 01:25:16 UTC,45,3599,Good
+50882,Charged twice for subscription,Solved,low,Billing,Web form,Ava Agent,Billing,2026-11-06 22:13:12 UTC,504,2249,Bad
+50883,Can't log in after password reset,Solved,high,Account,Chat,Noah Support,Tier 1,2026-12-02 16:49:41 UTC,54,467,
+50884,Charged twice for subscription,Solved,normal,Billing,Email,Ava Agent,Tier 2,2026-11-22 01:56:08 UTC,158,377,Good
+50885,Question about data retention,Solved,normal,Other,Chat,Leo Agent,Billing,2026-12-02 06:33:18 UTC,290,805,Good
+50886,CSV export for weekly review,Solved,high,Feature request,Email,Adam Admin,Tier 2,2026-10-21 10:20:06 UTC,37,91,Good
+50887,Charged twice for subscription,Solved,normal,Billing,Email,Noah Support,Tier 1,2026-10-22 07:24:20 UTC,109,522,Bad
+50888,Invoice shows wrong company name,Solved,low,Billing,Chat,Mia Support,Tier 2,2026-12-04 19:53:20 UTC,125,1396,Good
+50889,Production API returning 500 errors,Solved,low,Technical,Chat,Adam Admin,Tier 2,2026-10-14 04:36:19 UTC,57,1687,Good
+50890,Enable SSO for our team,Solved,high,Account,Chat,Adam Admin,Billing,2026-11-28 23:11:23 UTC,49,463,Bad
+50891,Dashboard loads slowly,Open,low,Technical,Chat,Leo Agent,Tier 2,2026-11-08 14:09:28 UTC,316,,Good
+50892,CSV export for weekly review,Pending,high,Feature request,Email,Noah Support,Tier 2,2026-12-01 18:36:58 UTC,27,,
+50893,Production API returning 500 errors,Solved,normal,Technical,Email,Mia Support,Tier 1,2026-11-06 04:02:47 UTC,256,630,Good
+50894,Production API returning 500 errors,Pending,high,Technical,Email,Mia Support,Tier 2,2026-11-23 13:39:45 UTC,23,,Good
+50895,Dashboard loads slowly,Solved,low,Technical,Email,Leo Agent,Tier 2,2026-10-19 09:23:38 UTC,286,895,
+50896,Charged twice for subscription,Solved,urgent,Billing,Web form,Noah Support,Tier 1,2026-11-24 18:03:15 UTC,4,21,Bad
+50897,Dashboard loads slowly,Open,normal,Technical,Chat,Ava Agent,Tier 1,2026-11-09 12:11:59 UTC,212,,
+50898,Dashboard loads slowly,Solved,normal,Technical,Web form,Mia Support,Tier 1,2026-10-30 11:42:40 UTC,226,1269,Good
+50899,Charged twice for subscription,Solved,normal,Billing,Web form,Leo Agent,Tier 1,2026-11-02 17:27:06 UTC,125,561,Bad
+50003,CSV export for weekly review,Solved,low,Feature request,Web form,Mia Support,Tier 1,2026-10-27 18:19:33 UTC,373,1086,
+50010,CSV export for weekly review,Solved,normal,Feature request,Chat,Adam Admin,Tier 1,2026-10-19 15:29:30 UTC,225,1332,Bad
+,Missing id row,Solved,normal,Billing,Chat,Adam Admin,Tier 1,2026-10-23 07:42:14 UTC,141,301,Bad
+59999,Charged twice for subscription,Solved,normal,Billing,Web form,Ava Agent,Tier 1,not a date,210,672,Good

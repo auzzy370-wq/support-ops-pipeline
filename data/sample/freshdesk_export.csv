@@ -1,0 +1,603 @@
+ticket_id,subject,status,priority,type,source,agent,group,created_time,first_response_mins,resolution_mins,csat_score
+FD-70000,Webhook deliveries failing,Resolved,4,Technical,Portal,Adam Admin,Tier 2,12/04/2026 03:43 PM,14,30,1
+FD-70001,Invoice shows wrong company name,Resolved,1,Billing,Portal,Noah Support,Billing,10/20/2026 09:34 AM,358,952,
+FD-70002,Production API returning 500 errors,Resolved,2,Technical,Email,Leo Agent,Billing,10/31/2026 04:36 AM,160,711,4
+FD-70003,Question about data retention,Resolved,3,Other,Chat,Mia Support,Tier 1,11/04/2026 12:25 AM,17,67,2
+FD-70004,CSV export for weekly review,Resolved,3,Feature request,Chat,Noah Support,Tier 1,10/15/2026 08:00 PM,38,113,3
+FD-70005,Charged twice for subscription,Waiting on Customer,4,Billing,Portal,Mia Support,Billing,11/27/2026 02:56 AM,23,,3
+FD-70006,Webhook deliveries failing,Resolved,3,Technical,Portal,Ava Agent,Billing,11/19/2026 08:35 AM,10,221,4
+FD-70007,Invoice shows wrong company name,Resolved,3,Billing,Chat,Adam Admin,Tier 1,11/16/2026 04:18 PM,19,56,
+FD-70008,Charged twice for subscription,Resolved,3,Billing,Chat,Ava Agent,Billing,10/28/2026 07:46 PM,21,161,
+FD-70009,Enable SSO for our team,Resolved,3,Account,Phone,Mia Support,Tier 2,10/29/2026 10:13 AM,25,156,5
+FD-70010,Invoice shows wrong company name,Resolved,3,Billing,Phone,Adam Admin,Tier 1,10/14/2026 05:27 AM,51,96,4
+FD-70011,Question about data retention,Resolved,4,Other,Phone,Mia Support,Billing,11/27/2026 02:51 PM,3,39,3
+FD-70012,Charged twice for subscription,Resolved,1,Billing,Email,Leo Agent,Billing,11/07/2026 02:00 PM,165,811,4
+FD-70013,Invoice shows wrong company name,Resolved,3,Billing,Email,Ava Agent,Tier 1,10/16/2026 07:34 AM,54,243,3
+FD-70014,Question about data retention,Open,3,Other,Phone,Leo Agent,Tier 1,10/22/2026 02:20 AM,145,,4
+FD-70015,Invoice shows wrong company name,Resolved,2,Billing,Portal,Mia Support,Tier 1,10/15/2026 11:09 PM,47,556,3
+FD-70016,Can't log in after password reset,Open,3,Account,Chat,Ava Agent,Billing,11/30/2026 05:10 PM,55,,
+FD-70017,Invoice shows wrong company name,Resolved,1,Billing,Portal,Mia Support,Billing,10/21/2026 04:56 PM,93,2691,2
+FD-70018,Webhook deliveries failing,Resolved,3,Technical,Portal,Adam Admin,Tier 1,11/05/2026 03:35 PM,12,227,5
+FD-70019,Charged twice for subscription,Resolved,3,Billing,Email,Noah Support,Tier 1,12/03/2026 01:07 PM,84,148,5
+FD-70020,Can't log in after password reset,Waiting on Customer,3,Account,Phone,Ava Agent,Tier 1,11/07/2026 08:02 AM,18,,4
+FD-70021,Enable SSO for our team,Resolved,3,Account,Chat,Mia Support,Billing,11/23/2026 11:28 AM,38,1180,5
+FD-70022,Webhook deliveries failing,Waiting on Customer,3,Technical,Portal,Mia Support,Tier 2,12/04/2026 07:18 AM,29,,1
+FD-70023,Invoice shows wrong company name,Open,3,Billing,Phone,Mia Support,Tier 2,11/30/2026 09:35 AM,30,,5
+FD-70024,Invoice shows wrong company name,Resolved,4,Billing,Portal,Mia Support,Billing,12/04/2026 01:49 PM,6,338,1
+FD-70025,Webhook deliveries failing,Open,2,Technical,Portal,Leo Agent,Tier 1,10/17/2026 12:31 AM,465,,5
+FD-70026,Question about data retention,Resolved,3,Other,Phone,Mia Support,Tier 1,10/30/2026 02:02 AM,18,108,1
+FD-70027,CSV export for weekly review,Resolved,1,Feature request,Email,Ava Agent,Billing,10/22/2026 05:25 AM,58,355,3
+FD-70028,Dashboard loads slowly,Resolved,4,Technical,Chat,Noah Support,Tier 2,12/01/2026 09:40 PM,13,61,3
+FD-70029,Production API returning 500 errors,Resolved,2,Technical,Portal,Adam Admin,Tier 1,10/12/2026 06:38 AM,104,2489,4
+FD-70030,Enable SSO for our team,Resolved,1,Account,Phone,Ava Agent,Tier 1,10/19/2026 09:27 PM,526,1262,5
+FD-70031,Webhook deliveries failing,Resolved,3,Technical,Phone,Mia Support,Tier 2,11/14/2026 11:20 PM,55,197,4
+FD-70032,Production API returning 500 errors,Resolved,3,Technical,Portal,Ava Agent,Tier 2,10/15/2026 11:44 PM,20,167,
+FD-70033,Webhook deliveries failing,Open,3,Technical,Email,Mia Support,Billing,12/06/2026 07:06 AM,36,,
+FD-70034,Dashboard loads slowly,Resolved,3,Technical,Phone,Mia Support,Tier 1,11/09/2026 04:46 AM,103,1374,4
+FD-70035,Question about data retention,Open,2,Other,Phone,Leo Agent,Tier 2,11/05/2026 02:38 PM,276,,5
+FD-70036,CSV export for weekly review,Resolved,2,Feature request,Phone,Ava Agent,Tier 1,10/30/2026 03:02 AM,192,1529,5
+FD-70037,Dashboard loads slowly,Resolved,3,Technical,Chat,Ava Agent,Tier 2,11/11/2026 07:04 PM,72,282,3
+FD-70038,Question about data retention,Resolved,2,Other,Portal,Adam Admin,Tier 2,10/09/2026 03:29 AM,76,951,4
+FD-70039,Production API returning 500 errors,Resolved,3,Technical,Chat,Mia Support,Tier 2,11/10/2026 06:32 PM,199,386,
+FD-70040,Question about data retention,Pending,3,Other,Portal,Adam Admin,Tier 2,10/15/2026 09:37 PM,22,,5
+FD-70041,Production API returning 500 errors,Resolved,1,Technical,Email,Noah Support,Tier 1,11/20/2026 04:30 AM,780,3149,1
+FD-70042,Production API returning 500 errors,Pending,2,Technical,Phone,Mia Support,Tier 2,11/19/2026 10:59 AM,53,,5
+FD-70043,CSV export for weekly review,Resolved,3,Feature request,Phone,Leo Agent,Billing,11/17/2026 03:24 AM,34,294,4
+FD-70044,Enable SSO for our team,Resolved,2,Account,Phone,Adam Admin,Billing,11/10/2026 03:17 AM,113,1417,5
+FD-70045,Enable SSO for our team,Resolved,3,Account,Portal,Mia Support,Tier 2,11/13/2026 07:36 AM,12,143,
+FD-70046,Charged twice for subscription,Resolved,3,Billing,Portal,Noah Support,Tier 2,12/01/2026 03:33 PM,28,70,4
+FD-70047,Question about data retention,Resolved,2,Other,Phone,Leo Agent,Billing,11/23/2026 10:31 AM,771,1507,3
+FD-70048,Dashboard loads slowly,Resolved,3,Technical,Email,Adam Admin,Tier 2,11/24/2026 01:55 PM,49,685,4
+FD-70049,Invoice shows wrong company name,Resolved,1,Billing,Portal,Adam Admin,Tier 2,10/22/2026 05:33 PM,144,1343,
+FD-70050,CSV export for weekly review,Resolved,3,Feature request,Phone,Mia Support,Billing,10/10/2026 01:34 AM,84,270,
+FD-70051,Charged twice for subscription,Resolved,1,Billing,Portal,Mia Support,Tier 2,11/13/2026 06:35 AM,416,1638,2
+FD-70052,Enable SSO for our team,Resolved,3,Account,Phone,Noah Support,Tier 2,10/16/2026 02:50 AM,44,164,1
+FD-70053,Webhook deliveries failing,Resolved,2,Technical,Phone,Mia Support,Tier 1,10/27/2026 03:33 AM,186,535,1
+FD-70054,Webhook deliveries failing,Resolved,4,Technical,Chat,Ava Agent,Billing,11/26/2026 07:33 PM,3,30,
+FD-70055,Dashboard loads slowly,Resolved,2,Technical,Chat,Ava Agent,Billing,11/18/2026 05:29 PM,59,385,3
+FD-70056,Can't log in after password reset,Open,2,Account,Chat,Mia Support,Billing,11/30/2026 07:54 AM,248,,
+FD-70057,Invoice shows wrong company name,Open,2,Billing,Chat,Noah Support,Tier 1,12/06/2026 10:37 PM,58,,
+FD-70058,Enable SSO for our team,Resolved,1,Account,Email,Adam Admin,Billing,10/08/2026 10:02 PM,446,1245,3
+FD-70059,Production API returning 500 errors,Resolved,3,Technical,Phone,Ava Agent,Billing,10/27/2026 05:22 AM,44,271,
+FD-70060,Question about data retention,Resolved,3,Other,Email,Leo Agent,Tier 2,11/26/2026 02:13 PM,53,154,
+FD-70061,Production API returning 500 errors,Resolved,2,Technical,Phone,Mia Support,Billing,11/17/2026 11:02 AM,68,412,
+FD-70062,Charged twice for subscription,Resolved,4,Billing,Phone,Adam Admin,Tier 2,11/16/2026 06:17 AM,12,109,
+FD-70063,Invoice shows wrong company name,Resolved,3,Billing,Portal,Mia Support,Tier 2,10/12/2026 07:05 PM,50,276,1
+FD-70064,Charged twice for subscription,Open,2,Billing,Portal,Mia Support,Tier 2,11/27/2026 05:15 AM,268,,4
+FD-70065,CSV export for weekly review,Resolved,2,Feature request,Portal,Noah Support,Tier 1,12/03/2026 09:54 PM,227,1194,5
+FD-70066,Question about data retention,Resolved,3,Other,Email,Adam Admin,Tier 1,11/13/2026 04:15 PM,8,1789,
+FD-70067,CSV export for weekly review,Resolved,1,Feature request,Phone,Adam Admin,Billing,11/12/2026 02:59 PM,335,1761,5
+FD-70068,Webhook deliveries failing,Pending,1,Technical,Phone,Ava Agent,Billing,10/30/2026 06:46 AM,435,,4
+FD-70069,Enable SSO for our team,Resolved,3,Account,Chat,Leo Agent,Billing,10/26/2026 03:38 AM,82,317,4
+FD-70070,Enable SSO for our team,Resolved,4,Account,Chat,Ava Agent,Tier 2,12/07/2026 05:42 PM,19,157,4
+FD-70071,Charged twice for subscription,Resolved,4,Billing,Email,Adam Admin,Tier 2,10/15/2026 06:55 PM,5,49,
+FD-70072,Can't log in after password reset,Resolved,3,Account,Portal,Leo Agent,Tier 1,11/02/2026 11:48 AM,193,486,4
+FD-70073,CSV export for weekly review,Resolved,4,Feature request,Chat,Noah Support,Tier 2,10/09/2026 02:55 PM,4,24,4
+FD-70074,Can't log in after password reset,Resolved,2,Account,Phone,Noah Support,Tier 2,11/21/2026 01:26 AM,69,597,3
+FD-70075,Dashboard loads slowly,Resolved,3,Technical,Phone,Noah Support,Tier 1,11/24/2026 03:31 AM,10,405,5
+FD-70076,Invoice shows wrong company name,Resolved,3,Billing,Portal,Leo Agent,Billing,10/09/2026 06:46 AM,41,141,5
+FD-70077,Webhook deliveries failing,Resolved,3,Technical,Phone,Adam Admin,Tier 2,11/05/2026 02:09 AM,8,279,3
+FD-70078,CSV export for weekly review,Resolved,3,Feature request,Email,Adam Admin,Tier 1,11/19/2026 06:31 PM,31,116,5
+FD-70079,Can't log in after password reset,Resolved,3,Account,Phone,Adam Admin,Tier 1,11/12/2026 08:04 AM,22,155,5
+FD-70080,Dashboard loads slowly,Resolved,1,Technical,Portal,Leo Agent,Billing,11/28/2026 07:14 PM,68,2420,
+FD-70081,Webhook deliveries failing,Resolved,4,Technical,Chat,Mia Support,Tier 2,11/02/2026 04:08 PM,15,86,5
+FD-70082,Dashboard loads slowly,Resolved,4,Technical,Portal,Mia Support,Tier 2,11/25/2026 08:02 PM,9,41,4
+FD-70083,Enable SSO for our team,Resolved,3,Account,Chat,Mia Support,Tier 1,10/14/2026 03:50 PM,15,139,4
+FD-70084,Question about data retention,Resolved,3,Other,Chat,Leo Agent,Tier 1,11/15/2026 12:32 AM,27,310,5
+FD-70085,Production API returning 500 errors,Resolved,3,Technical,Phone,Adam Admin,Tier 1,11/27/2026 07:23 AM,15,192,5
+FD-70086,Invoice shows wrong company name,Resolved,4,Billing,Chat,Mia Support,Tier 1,11/13/2026 07:02 AM,6,58,5
+FD-70087,Question about data retention,Open,4,Other,Portal,Ava Agent,Tier 1,10/09/2026 05:37 PM,6,,4
+FD-70088,Production API returning 500 errors,Resolved,3,Technical,Portal,Adam Admin,Tier 1,12/03/2026 02:16 PM,15,429,5
+FD-70089,Enable SSO for our team,Resolved,3,Account,Portal,Noah Support,Billing,11/22/2026 06:10 AM,49,203,
+FD-70090,Webhook deliveries failing,Resolved,4,Technical,Portal,Mia Support,Tier 2,11/05/2026 11:56 AM,5,17,
+FD-70091,Webhook deliveries failing,Waiting on Customer,3,Technical,Phone,Noah Support,Tier 2,11/03/2026 05:44 AM,207,,4
+FD-70092,Dashboard loads slowly,Resolved,4,Technical,Chat,Adam Admin,Billing,12/03/2026 09:43 PM,32,62,
+FD-70093,Webhook deliveries failing,Resolved,3,Technical,Portal,Adam Admin,Tier 1,10/26/2026 04:18 AM,64,539,4
+FD-70094,Production API returning 500 errors,Resolved,3,Technical,Portal,Mia Support,Billing,12/03/2026 06:23 PM,29,249,1
+FD-70095,Webhook deliveries failing,Resolved,3,Technical,Email,Mia Support,Billing,12/04/2026 08:34 AM,104,367,
+FD-70096,Can't log in after password reset,Resolved,4,Account,Phone,Noah Support,Billing,11/23/2026 12:30 PM,45,87,
+FD-70097,Question about data retention,Pending,1,Other,Chat,Noah Support,Billing,10/14/2026 09:52 AM,538,,4
+FD-70098,Charged twice for subscription,Resolved,4,Billing,Email,Leo Agent,Tier 2,11/19/2026 12:16 PM,12,61,4
+FD-70099,Invoice shows wrong company name,Resolved,3,Billing,Email,Adam Admin,Tier 1,11/20/2026 05:53 PM,21,97,3
+FD-70100,Production API returning 500 errors,Resolved,3,Technical,Chat,Adam Admin,Billing,11/20/2026 04:22 AM,53,241,5
+FD-70101,Can't log in after password reset,Resolved,3,Account,Chat,Noah Support,Tier 2,10/22/2026 02:43 AM,11,81,3
+FD-70102,Webhook deliveries failing,Resolved,3,Technical,Chat,Ava Agent,Billing,10/28/2026 08:18 PM,31,44,1
+FD-70103,Dashboard loads slowly,Resolved,2,Technical,Portal,Mia Support,Billing,11/18/2026 03:44 AM,172,478,2
+FD-70104,Invoice shows wrong company name,Resolved,4,Billing,Email,Mia Support,Tier 1,12/02/2026 04:07 AM,6,123,3
+FD-70105,Webhook deliveries failing,Open,3,Technical,Email,Noah Support,Billing,11/02/2026 07:51 AM,10,,3
+FD-70106,Charged twice for subscription,Resolved,2,Billing,Portal,Mia Support,Tier 1,11/19/2026 02:52 AM,329,1566,4
+FD-70107,CSV export for weekly review,Resolved,4,Feature request,Chat,Noah Support,Tier 1,11/17/2026 06:33 PM,29,55,
+FD-70108,Invoice shows wrong company name,Resolved,3,Billing,Portal,Ava Agent,Tier 1,10/09/2026 03:17 PM,33,65,
+FD-70109,Question about data retention,Resolved,1,Other,Phone,Leo Agent,Billing,12/02/2026 07:48 PM,221,2423,4
+FD-70110,Webhook deliveries failing,Open,3,Technical,Portal,Noah Support,Billing,11/24/2026 05:00 AM,13,,4
+FD-70111,Invoice shows wrong company name,Pending,3,Billing,Portal,Adam Admin,Tier 2,12/03/2026 02:34 AM,15,,4
+FD-70112,Question about data retention,Resolved,3,Other,Email,Adam Admin,Tier 2,11/03/2026 03:08 PM,46,80,5
+FD-70113,Production API returning 500 errors,Waiting on Customer,2,Technical,Phone,Noah Support,Billing,11/19/2026 03:43 PM,101,,3
+FD-70114,Enable SSO for our team,Resolved,2,Account,Email,Leo Agent,Tier 2,10/18/2026 09:40 PM,257,1003,4
+FD-70115,CSV export for weekly review,Resolved,4,Feature request,Portal,Ava Agent,Tier 2,10/27/2026 05:35 PM,11,20,4
+FD-70116,Invoice shows wrong company name,Resolved,3,Billing,Phone,Leo Agent,Billing,12/04/2026 12:53 AM,10,231,5
+FD-70117,CSV export for weekly review,Waiting on Customer,3,Feature request,Chat,Mia Support,Tier 2,10/08/2026 08:10 PM,22,,
+FD-70118,Enable SSO for our team,Resolved,1,Account,Portal,Mia Support,Tier 2,11/25/2026 04:47 AM,321,828,4
+FD-70119,Dashboard loads slowly,Resolved,3,Technical,Phone,Leo Agent,Tier 2,11/08/2026 10:38 AM,13,73,
+FD-70120,Dashboard loads slowly,Resolved,1,Technical,Chat,Adam Admin,Billing,11/17/2026 01:41 AM,262,3526,1
+FD-70121,Can't log in after password reset,Resolved,1,Account,Phone,Noah Support,Billing,11/25/2026 08:10 AM,172,8419,3
+FD-70122,Can't log in after password reset,Resolved,3,Account,Chat,Noah Support,Tier 1,11/06/2026 12:43 PM,10,342,5
+FD-70123,Production API returning 500 errors,Resolved,1,Technical,Phone,Ava Agent,Tier 2,11/16/2026 02:47 AM,102,6106,2
+FD-70124,CSV export for weekly review,Resolved,3,Feature request,Chat,Mia Support,Tier 2,11/15/2026 08:08 PM,57,254,1
+FD-70125,Dashboard loads slowly,Pending,1,Technical,Chat,Noah Support,Billing,11/04/2026 08:29 AM,266,,2
+FD-70126,Production API returning 500 errors,Resolved,4,Technical,Phone,Leo Agent,Tier 2,11/25/2026 07:33 AM,20,83,5
+FD-70127,Webhook deliveries failing,Resolved,1,Technical,Chat,Ava Agent,Tier 1,11/06/2026 06:51 PM,836,3993,
+FD-70128,Dashboard loads slowly,Resolved,3,Technical,Chat,Ava Agent,Tier 2,12/03/2026 01:24 PM,80,1325,
+FD-70129,Can't log in after password reset,Resolved,3,Account,Portal,Noah Support,Billing,10/27/2026 07:29 AM,36,239,4
+FD-70130,Can't log in after password reset,Resolved,4,Account,Email,Noah Support,Tier 1,10/26/2026 03:10 PM,13,66,5
+FD-70131,Webhook deliveries failing,Resolved,4,Technical,Phone,Leo Agent,Billing,10/09/2026 01:50 PM,3,49,
+FD-70132,Webhook deliveries failing,Resolved,2,Technical,Portal,Ava Agent,Tier 2,11/11/2026 04:56 PM,193,311,4
+FD-70133,Charged twice for subscription,Resolved,3,Billing,Email,Leo Agent,Tier 1,10/13/2026 11:23 AM,18,193,5
+FD-70134,Webhook deliveries failing,Resolved,4,Technical,Chat,Leo Agent,Tier 1,12/01/2026 01:42 PM,13,57,4
+FD-70135,Invoice shows wrong company name,Resolved,3,Billing,Portal,Ava Agent,Billing,11/03/2026 07:05 AM,81,1076,5
+FD-70136,Can't log in after password reset,Resolved,2,Account,Phone,Mia Support,Billing,10/23/2026 03:48 AM,86,1346,3
+FD-70137,Production API returning 500 errors,Resolved,2,Technical,Portal,Mia Support,Tier 1,11/11/2026 07:59 PM,135,1420,5
+FD-70138,Enable SSO for our team,Resolved,3,Account,Email,Ava Agent,Tier 1,12/03/2026 12:59 PM,24,203,4
+FD-70139,CSV export for weekly review,Resolved,3,Feature request,Portal,Noah Support,Tier 2,11/20/2026 08:54 AM,13,107,
+FD-70140,Charged twice for subscription,Resolved,1,Billing,Portal,Adam Admin,Tier 1,12/07/2026 03:21 AM,267,1799,5
+FD-70141,Question about data retention,Resolved,3,Other,Chat,Noah Support,Billing,11/03/2026 04:26 AM,10,550,1
+FD-70142,Can't log in after password reset,Resolved,3,Account,Email,Leo Agent,Billing,12/03/2026 10:26 AM,39,70,
+FD-70143,Can't log in after password reset,Resolved,3,Account,Chat,Ava Agent,Tier 1,11/09/2026 04:39 AM,23,1117,3
+FD-70144,Question about data retention,Resolved,3,Other,Portal,Noah Support,Tier 2,11/18/2026 08:54 PM,55,74,4
+FD-70145,Invoice shows wrong company name,Resolved,2,Billing,Phone,Noah Support,Tier 2,11/13/2026 03:48 AM,307,610,3
+FD-70146,Production API returning 500 errors,Resolved,3,Technical,Portal,Leo Agent,Tier 1,11/12/2026 05:50 AM,34,379,
+FD-70147,Can't log in after password reset,Resolved,2,Account,Portal,Leo Agent,Tier 2,11/12/2026 10:20 PM,206,3557,5
+FD-70148,Invoice shows wrong company name,Resolved,3,Billing,Portal,Mia Support,Billing,11/12/2026 01:48 AM,38,212,5
+FD-70149,Production API returning 500 errors,Resolved,1,Technical,Email,Mia Support,Billing,12/03/2026 10:49 AM,1108,1763,3
+FD-70150,CSV export for weekly review,Resolved,2,Feature request,Chat,Ava Agent,Tier 2,11/16/2026 06:31 AM,99,1793,
+FD-70151,Dashboard loads slowly,Pending,3,Technical,Email,Ava Agent,Billing,10/21/2026 04:35 AM,24,,4
+FD-70152,Charged twice for subscription,Resolved,3,Billing,Email,Mia Support,Tier 2,10/29/2026 04:49 PM,40,639,
+FD-70153,Charged twice for subscription,Resolved,4,Billing,Chat,Leo Agent,Tier 2,10/26/2026 04:52 PM,2,32,5
+FD-70154,Charged twice for subscription,Resolved,3,Billing,Email,Mia Support,Billing,11/29/2026 07:53 PM,49,293,5
+FD-70155,Enable SSO for our team,Resolved,2,Account,Phone,Ava Agent,Tier 1,10/09/2026 04:49 AM,274,379,5
+FD-70156,Charged twice for subscription,Waiting on Customer,4,Billing,Chat,Adam Admin,Billing,11/30/2026 11:43 AM,7,,2
+FD-70157,CSV export for weekly review,Resolved,3,Feature request,Chat,Mia Support,Billing,10/20/2026 08:11 PM,25,309,4
+FD-70158,Enable SSO for our team,Resolved,2,Account,Email,Noah Support,Tier 1,11/06/2026 11:58 PM,175,1418,5
+FD-70159,Invoice shows wrong company name,Resolved,3,Billing,Portal,Leo Agent,Tier 1,10/27/2026 03:52 PM,64,440,3
+FD-70160,Charged twice for subscription,Resolved,3,Billing,Email,Ava Agent,Billing,12/03/2026 04:53 AM,50,277,2
+FD-70161,Webhook deliveries failing,Resolved,4,Technical,Email,Adam Admin,Billing,11/26/2026 08:12 AM,12,23,5
+FD-70162,Can't log in after password reset,Resolved,1,Account,Portal,Adam Admin,Billing,11/22/2026 08:12 PM,689,2895,
+FD-70163,Charged twice for subscription,Resolved,4,Billing,Email,Adam Admin,Tier 2,10/27/2026 10:43 PM,10,77,4
+FD-70164,Invoice shows wrong company name,Resolved,3,Billing,Chat,Adam Admin,Billing,10/15/2026 03:11 PM,81,132,
+FD-70165,Question about data retention,Resolved,2,Other,Portal,Mia Support,Tier 2,11/22/2026 03:58 PM,36,707,5
+FD-70166,Webhook deliveries failing,Resolved,3,Technical,Email,Ava Agent,Billing,10/14/2026 02:46 AM,2,87,4
+FD-70167,Can't log in after password reset,Resolved,3,Account,Chat,Adam Admin,Tier 1,10/19/2026 04:14 PM,24,154,
+FD-70168,Can't log in after password reset,Resolved,3,Account,Email,Noah Support,Tier 2,11/18/2026 06:55 AM,4,250,
+FD-70169,Dashboard loads slowly,Resolved,1,Technical,Phone,Noah Support,Tier 2,11/11/2026 02:16 PM,106,2000,
+FD-70170,CSV export for weekly review,Resolved,2,Feature request,Chat,Adam Admin,Tier 2,10/15/2026 03:36 PM,119,461,
+FD-70171,Production API returning 500 errors,Resolved,3,Technical,Portal,Adam Admin,Billing,10/18/2026 12:02 AM,125,609,4
+FD-70172,Enable SSO for our team,Resolved,3,Account,Phone,Mia Support,Tier 1,10/23/2026 02:29 AM,67,271,5
+FD-70173,Production API returning 500 errors,Open,3,Technical,Email,Adam Admin,Tier 2,11/25/2026 09:01 PM,9,,
+FD-70174,Enable SSO for our team,Resolved,3,Account,Chat,Ava Agent,Billing,11/19/2026 03:32 AM,26,223,4
+FD-70175,Enable SSO for our team,Resolved,4,Account,Email,Noah Support,Tier 1,11/11/2026 01:06 AM,5,29,5
+FD-70176,Charged twice for subscription,Open,3,Billing,Portal,Adam Admin,Tier 2,11/13/2026 09:36 AM,34,,4
+FD-70177,CSV export for weekly review,Resolved,2,Feature request,Chat,Ava Agent,Billing,12/02/2026 07:02 PM,51,1342,
+FD-70178,Question about data retention,Resolved,4,Other,Portal,Ava Agent,Billing,12/05/2026 04:14 PM,7,99,4
+FD-70179,Charged twice for subscription,Resolved,4,Billing,Chat,Leo Agent,Billing,12/01/2026 02:40 PM,7,45,3
+FD-70180,Production API returning 500 errors,Resolved,1,Technical,Phone,Mia Support,Tier 2,10/30/2026 08:44 AM,385,1858,5
+FD-70181,Production API returning 500 errors,Open,2,Technical,Email,Mia Support,Tier 1,11/25/2026 07:50 AM,330,,
+FD-70182,Dashboard loads slowly,Waiting on Customer,3,Technical,Phone,Leo Agent,Tier 1,11/17/2026 06:20 AM,17,,5
+FD-70183,Can't log in after password reset,Pending,4,Account,Chat,Mia Support,Tier 2,11/05/2026 11:00 PM,11,,1
+FD-70184,Can't log in after password reset,Resolved,4,Account,Portal,Adam Admin,Billing,12/07/2026 06:28 PM,14,24,2
+FD-70185,Webhook deliveries failing,Resolved,3,Technical,Chat,Adam Admin,Tier 1,11/11/2026 03:06 AM,128,458,3
+FD-70186,Webhook deliveries failing,Resolved,1,Technical,Phone,Adam Admin,Billing,12/04/2026 01:24 AM,157,7150,4
+FD-70187,CSV export for weekly review,Resolved,2,Feature request,Phone,Adam Admin,Billing,10/20/2026 03:43 PM,33,231,3
+FD-70188,Enable SSO for our team,Resolved,2,Account,Phone,Ava Agent,Tier 2,10/28/2026 03:22 PM,95,388,5
+FD-70189,Question about data retention,Resolved,4,Other,Portal,Ava Agent,Billing,10/30/2026 04:24 AM,3,19,4
+FD-70190,Charged twice for subscription,Resolved,3,Billing,Phone,Adam Admin,Billing,11/12/2026 02:18 AM,6,35,4
+FD-70191,Can't log in after password reset,Resolved,3,Account,Chat,Mia Support,Tier 1,12/02/2026 12:03 AM,27,632,5
+FD-70192,CSV export for weekly review,Resolved,3,Feature request,Email,Adam Admin,Billing,11/02/2026 06:41 AM,241,330,
+FD-70193,Question about data retention,Resolved,1,Other,Portal,Noah Support,Tier 2,12/04/2026 05:03 AM,346,688,4
+FD-70194,Webhook deliveries failing,Resolved,4,Technical,Phone,Ava Agent,Billing,11/09/2026 01:20 PM,5,46,4
+FD-70195,Dashboard loads slowly,Resolved,3,Technical,Chat,Adam Admin,Billing,11/13/2026 08:46 AM,113,198,1
+FD-70196,Webhook deliveries failing,Resolved,3,Technical,Email,Adam Admin,Tier 2,11/03/2026 04:54 PM,71,190,5
+FD-70197,Webhook deliveries failing,Resolved,3,Technical,Email,Adam Admin,Billing,12/02/2026 01:33 PM,59,109,
+FD-70198,Production API returning 500 errors,Resolved,2,Technical,Email,Noah Support,Tier 2,10/17/2026 07:16 AM,123,559,
+FD-70199,Question about data retention,Resolved,3,Other,Phone,Mia Support,Tier 2,11/10/2026 04:02 AM,20,198,4
+FD-70200,Enable SSO for our team,Resolved,4,Account,Chat,Noah Support,Billing,11/06/2026 07:12 AM,15,30,3
+FD-70201,Dashboard loads slowly,Resolved,3,Technical,Chat,Noah Support,Billing,11/25/2026 11:28 AM,12,191,4
+FD-70202,Dashboard loads slowly,Resolved,3,Technical,Chat,Mia Support,Billing,10/30/2026 06:52 PM,92,170,3
+FD-70203,Enable SSO for our team,Resolved,2,Account,Email,Leo Agent,Billing,10/13/2026 11:25 AM,37,826,4
+FD-70204,Question about data retention,Resolved,3,Other,Portal,Leo Agent,Tier 1,10/29/2026 04:39 PM,131,267,5
+FD-70205,Charged twice for subscription,Resolved,2,Billing,Chat,Ava Agent,Tier 2,12/02/2026 04:32 PM,311,1977,4
+FD-70206,Invoice shows wrong company name,Resolved,3,Billing,Chat,Mia Support,Tier 1,10/23/2026 08:28 AM,25,143,1
+FD-70207,CSV export for weekly review,Waiting on Customer,2,Feature request,Phone,Ava Agent,Billing,11/22/2026 12:20 PM,386,,5
+FD-70208,Invoice shows wrong company name,Resolved,1,Billing,Email,Mia Support,Tier 1,10/08/2026 03:36 AM,510,1841,3
+FD-70209,Charged twice for subscription,Resolved,2,Billing,Chat,Mia Support,Tier 2,11/22/2026 09:37 PM,39,3904,3
+FD-70210,Charged twice for subscription,Resolved,3,Billing,Portal,Mia Support,Tier 1,12/01/2026 10:18 PM,8,136,3
+FD-70211,Production API returning 500 errors,Resolved,4,Technical,Portal,Leo Agent,Tier 2,11/09/2026 10:07 AM,12,28,5
+FD-70212,CSV export for weekly review,Resolved,3,Feature request,Portal,Noah Support,Tier 2,11/25/2026 05:46 AM,95,188,5
+FD-70213,Invoice shows wrong company name,Resolved,4,Billing,Portal,Leo Agent,Tier 1,10/19/2026 02:05 AM,12,62,
+FD-70214,Charged twice for subscription,Resolved,3,Billing,Chat,Mia Support,Tier 2,12/04/2026 05:59 PM,56,738,
+FD-70215,Charged twice for subscription,Pending,2,Billing,Phone,Adam Admin,Billing,12/03/2026 12:56 AM,95,,4
+FD-70216,Invoice shows wrong company name,Resolved,4,Billing,Portal,Leo Agent,Billing,10/29/2026 02:52 AM,9,34,4
+FD-70217,Invoice shows wrong company name,Pending,3,Billing,Chat,Ava Agent,Tier 1,11/06/2026 01:32 PM,109,,3
+FD-70218,Dashboard loads slowly,Resolved,3,Technical,Chat,Adam Admin,Billing,11/13/2026 11:44 AM,26,89,4
+FD-70219,Charged twice for subscription,Pending,2,Billing,Email,Adam Admin,Tier 2,11/30/2026 01:49 AM,112,,5
+FD-70220,Webhook deliveries failing,Resolved,3,Technical,Email,Noah Support,Billing,11/26/2026 10:43 PM,19,129,
+FD-70221,Enable SSO for our team,Pending,3,Account,Chat,Mia Support,Tier 1,11/06/2026 07:34 AM,35,,5
+FD-70222,Question about data retention,Resolved,3,Other,Email,Ava Agent,Tier 1,11/30/2026 02:27 PM,7,80,4
+FD-70223,Production API returning 500 errors,Resolved,2,Technical,Chat,Adam Admin,Tier 2,11/21/2026 01:50 PM,38,904,4
+FD-70224,Dashboard loads slowly,Resolved,3,Technical,Portal,Mia Support,Tier 2,11/06/2026 05:54 PM,59,156,3
+FD-70225,Production API returning 500 errors,Resolved,3,Technical,Chat,Adam Admin,Tier 1,12/07/2026 12:00 PM,31,89,4
+FD-70226,Invoice shows wrong company name,Resolved,3,Billing,Email,Leo Agent,Tier 2,10/27/2026 02:29 PM,9,169,5
+FD-70227,Invoice shows wrong company name,Resolved,3,Billing,Chat,Adam Admin,Billing,12/01/2026 03:03 AM,39,371,
+FD-70228,Question about data retention,Resolved,3,Other,Phone,Mia Support,Billing,10/28/2026 12:00 AM,32,539,4
+FD-70229,Invoice shows wrong company name,Resolved,2,Billing,Phone,Noah Support,Tier 2,11/07/2026 02:26 AM,85,1358,5
+FD-70230,Charged twice for subscription,Resolved,3,Billing,Phone,Mia Support,Tier 2,11/15/2026 12:42 PM,33,194,3
+FD-70231,Can't log in after password reset,Resolved,4,Account,Phone,Ava Agent,Billing,10/22/2026 12:09 PM,4,31,4
+FD-70232,Question about data retention,Resolved,2,Other,Email,Ava Agent,Tier 2,11/24/2026 03:50 PM,192,307,4
+FD-70233,CSV export for weekly review,Resolved,2,Feature request,Portal,Adam Admin,Tier 2,10/08/2026 11:02 AM,141,520,5
+FD-70234,Can't log in after password reset,Resolved,3,Account,Chat,Adam Admin,Billing,10/23/2026 11:29 AM,47,81,5
+FD-70235,Production API returning 500 errors,Pending,3,Technical,Chat,Adam Admin,Tier 1,11/24/2026 07:49 AM,17,,5
+FD-70236,Enable SSO for our team,Resolved,3,Account,Email,Leo Agent,Tier 1,10/21/2026 12:22 AM,134,160,
+FD-70237,Webhook deliveries failing,Resolved,2,Technical,Portal,Adam Admin,Tier 2,10/21/2026 06:53 PM,210,2682,3
+FD-70238,Enable SSO for our team,Resolved,3,Account,Phone,Mia Support,Tier 2,11/07/2026 01:08 AM,14,681,
+FD-70239,Invoice shows wrong company name,Resolved,3,Billing,Chat,Leo Agent,Tier 1,11/27/2026 04:38 AM,111,468,5
+FD-70240,Webhook deliveries failing,Resolved,2,Technical,Portal,Noah Support,Tier 1,12/03/2026 01:02 AM,224,877,
+FD-70241,Can't log in after password reset,Resolved,2,Account,Email,Mia Support,Tier 1,12/03/2026 07:29 PM,48,1925,5
+FD-70242,Question about data retention,Waiting on Customer,3,Other,Portal,Ava Agent,Billing,11/14/2026 05:44 AM,57,,1
+FD-70243,CSV export for weekly review,Resolved,3,Feature request,Phone,Mia Support,Tier 2,11/01/2026 03:28 AM,69,168,5
+FD-70244,Can't log in after password reset,Resolved,2,Account,Chat,Noah Support,Billing,11/04/2026 07:26 AM,62,1530,1
+FD-70245,Question about data retention,Resolved,2,Other,Email,Adam Admin,Tier 2,10/22/2026 08:18 AM,172,1090,
+FD-70246,Enable SSO for our team,Resolved,3,Account,Phone,Leo Agent,Billing,10/29/2026 09:16 AM,36,691,
+FD-70247,Invoice shows wrong company name,Resolved,3,Billing,Phone,Adam Admin,Tier 1,10/15/2026 02:53 AM,72,544,3
+FD-70248,CSV export for weekly review,Resolved,1,Feature request,Portal,Adam Admin,Tier 1,11/11/2026 07:17 AM,597,7258,5
+FD-70249,Dashboard loads slowly,Resolved,3,Technical,Portal,Noah Support,Tier 1,10/17/2026 10:00 AM,158,312,
+FD-70250,Dashboard loads slowly,Resolved,2,Technical,Email,Noah Support,Tier 2,12/02/2026 02:22 AM,364,712,
+FD-70251,Webhook deliveries failing,Resolved,3,Technical,Chat,Leo Agent,Billing,10/30/2026 08:16 AM,61,94,5
+FD-70252,Invoice shows wrong company name,Resolved,2,Billing,Phone,Adam Admin,Tier 2,11/19/2026 02:25 AM,205,1780,1
+FD-70253,Question about data retention,Resolved,4,Other,Chat,Mia Support,Billing,11/05/2026 12:14 AM,6,104,5
+FD-70254,Dashboard loads slowly,Resolved,3,Technical,Chat,Leo Agent,Tier 1,11/06/2026 12:58 PM,17,116,
+FD-70255,Dashboard loads slowly,Resolved,3,Technical,Chat,Adam Admin,Tier 1,10/24/2026 08:19 PM,46,220,5
+FD-70256,Question about data retention,Open,4,Other,Chat,Leo Agent,Tier 2,11/12/2026 06:37 PM,5,,
+FD-70257,CSV export for weekly review,Resolved,4,Feature request,Email,Leo Agent,Billing,10/12/2026 06:11 PM,21,52,4
+FD-70258,Webhook deliveries failing,Resolved,3,Technical,Email,Ava Agent,Tier 2,12/04/2026 09:07 AM,51,241,1
+FD-70259,CSV export for weekly review,Resolved,4,Feature request,Phone,Leo Agent,Billing,10/23/2026 01:37 PM,5,39,2
+FD-70260,CSV export for weekly review,Pending,4,Feature request,Portal,Mia Support,Tier 1,11/10/2026 12:42 AM,12,,
+FD-70261,Dashboard loads slowly,Resolved,3,Technical,Email,Adam Admin,Tier 1,10/23/2026 11:20 AM,103,230,3
+FD-70262,Production API returning 500 errors,Resolved,4,Technical,Portal,Noah Support,Tier 1,11/03/2026 07:48 AM,11,24,5
+FD-70263,Invoice shows wrong company name,Resolved,4,Billing,Portal,Adam Admin,Tier 1,11/17/2026 08:44 PM,16,23,
+FD-70264,CSV export for weekly review,Waiting on Customer,3,Feature request,Email,Leo Agent,Tier 2,12/04/2026 08:56 PM,37,,4
+FD-70265,CSV export for weekly review,Resolved,1,Feature request,Phone,Mia Support,Tier 1,10/29/2026 03:07 AM,337,960,1
+FD-70266,Question about data retention,Resolved,3,Other,Email,Noah Support,Tier 2,10/27/2026 08:08 PM,43,100,
+FD-70267,Invoice shows wrong company name,Resolved,2,Billing,Email,Adam Admin,Tier 2,11/06/2026 09:23 PM,122,786,3
+FD-70268,Enable SSO for our team,Waiting on Customer,2,Account,Portal,Adam Admin,Billing,11/27/2026 04:12 PM,99,,5
+FD-70269,Question about data retention,Resolved,4,Other,Phone,Adam Admin,Billing,11/02/2026 08:39 AM,3,176,4
+FD-70270,Production API returning 500 errors,Open,3,Technical,Chat,Noah Support,Billing,10/16/2026 12:49 PM,30,,1
+FD-70271,Can't log in after password reset,Resolved,3,Account,Phone,Noah Support,Billing,11/27/2026 04:44 PM,21,148,3
+FD-70272,Question about data retention,Resolved,1,Other,Chat,Adam Admin,Tier 1,10/16/2026 02:39 PM,416,1088,4
+FD-70273,Can't log in after password reset,Waiting on Customer,1,Account,Phone,Mia Support,Tier 1,11/04/2026 02:02 PM,132,,
+FD-70274,Can't log in after password reset,Resolved,3,Account,Chat,Leo Agent,Billing,11/17/2026 03:45 PM,63,326,
+FD-70275,CSV export for weekly review,Resolved,3,Feature request,Email,Leo Agent,Tier 2,11/12/2026 12:10 PM,22,124,5
+FD-70276,Question about data retention,Waiting on Customer,3,Other,Phone,Adam Admin,Billing,11/25/2026 10:45 PM,30,,5
+FD-70277,CSV export for weekly review,Resolved,4,Feature request,Portal,Noah Support,Tier 2,11/03/2026 10:11 AM,24,133,4
+FD-70278,Question about data retention,Open,3,Other,Phone,Mia Support,Billing,11/23/2026 08:09 AM,43,,5
+FD-70279,Question about data retention,Resolved,4,Other,Email,Noah Support,Tier 1,10/30/2026 11:32 AM,19,51,
+FD-70280,Question about data retention,Resolved,2,Other,Email,Ava Agent,Billing,11/05/2026 03:28 PM,208,478,
+FD-70281,CSV export for weekly review,Pending,3,Feature request,Email,Noah Support,Tier 2,11/20/2026 09:29 AM,37,,5
+FD-70282,Dashboard loads slowly,Pending,3,Technical,Portal,Ava Agent,Tier 2,11/30/2026 12:50 PM,39,,
+FD-70283,CSV export for weekly review,Waiting on Customer,4,Feature request,Portal,Leo Agent,Billing,11/10/2026 01:27 PM,12,,
+FD-70284,Charged twice for subscription,Resolved,3,Billing,Chat,Adam Admin,Tier 1,11/13/2026 09:18 AM,27,65,4
+FD-70285,Enable SSO for our team,Resolved,3,Account,Portal,Mia Support,Billing,10/28/2026 07:02 PM,45,1094,4
+FD-70286,Charged twice for subscription,Pending,2,Billing,Phone,Leo Agent,Tier 2,11/02/2026 12:01 AM,134,,4
+FD-70287,Charged twice for subscription,Resolved,3,Billing,Email,Mia Support,Billing,11/09/2026 08:37 AM,90,400,1
+FD-70288,Production API returning 500 errors,Resolved,3,Technical,Email,Ava Agent,Tier 2,10/15/2026 09:40 PM,108,653,4
+FD-70289,CSV export for weekly review,Resolved,4,Feature request,Portal,Ava Agent,Tier 2,12/06/2026 08:32 PM,14,44,3
+FD-70290,Can't log in after password reset,Resolved,1,Account,Chat,Mia Support,Tier 1,11/26/2026 10:51 PM,245,3980,5
+FD-70291,Charged twice for subscription,Resolved,4,Billing,Portal,Leo Agent,Tier 2,11/06/2026 01:06 AM,8,42,4
+FD-70292,Webhook deliveries failing,Resolved,3,Technical,Email,Leo Agent,Tier 1,11/11/2026 04:58 PM,27,56,
+FD-70293,Invoice shows wrong company name,Resolved,3,Billing,Chat,Mia Support,Tier 2,10/23/2026 02:43 PM,65,175,4
+FD-70294,Dashboard loads slowly,Resolved,2,Technical,Phone,Noah Support,Tier 1,10/30/2026 01:31 AM,1203,2017,5
+FD-70295,Dashboard loads slowly,Resolved,3,Technical,Chat,Noah Support,Billing,11/24/2026 07:41 PM,90,225,5
+FD-70296,CSV export for weekly review,Resolved,4,Feature request,Portal,Ava Agent,Tier 1,11/24/2026 04:29 PM,2,83,5
+FD-70297,Enable SSO for our team,Resolved,3,Account,Chat,Adam Admin,Tier 1,12/01/2026 08:11 AM,227,254,5
+FD-70298,Enable SSO for our team,Resolved,2,Account,Email,Adam Admin,Tier 1,11/21/2026 06:54 PM,209,751,3
+FD-70299,Production API returning 500 errors,Resolved,3,Technical,Email,Noah Support,Tier 2,12/02/2026 12:10 AM,29,692,5
+FD-70300,Enable SSO for our team,Resolved,3,Account,Chat,Mia Support,Tier 2,11/12/2026 12:58 AM,39,163,5
+FD-70301,Production API returning 500 errors,Open,1,Technical,Portal,Ava Agent,Tier 1,11/22/2026 04:42 AM,125,,5
+FD-70302,Invoice shows wrong company name,Resolved,3,Billing,Phone,Noah Support,Billing,10/23/2026 06:58 AM,31,135,5
+FD-70303,Production API returning 500 errors,Resolved,1,Technical,Portal,Ava Agent,Tier 1,11/16/2026 10:59 AM,98,4377,4
+FD-70304,Production API returning 500 errors,Resolved,4,Technical,Phone,Adam Admin,Tier 2,11/04/2026 01:02 AM,3,184,5
+FD-70305,Production API returning 500 errors,Open,4,Technical,Phone,Noah Support,Billing,10/30/2026 11:36 AM,6,,2
+FD-70306,CSV export for weekly review,Resolved,2,Feature request,Chat,Ava Agent,Billing,10/21/2026 04:47 AM,161,1276,5
+FD-70307,Enable SSO for our team,Resolved,3,Account,Email,Ava Agent,Tier 1,11/26/2026 01:28 PM,27,121,4
+FD-70308,Charged twice for subscription,Resolved,3,Billing,Chat,Ava Agent,Tier 1,11/12/2026 05:16 AM,52,668,4
+FD-70309,Charged twice for subscription,Resolved,4,Billing,Chat,Adam Admin,Billing,10/16/2026 05:37 PM,1,64,1
+FD-70310,Enable SSO for our team,Resolved,2,Account,Email,Adam Admin,Tier 2,12/04/2026 03:04 AM,115,1018,4
+FD-70311,Charged twice for subscription,Resolved,3,Billing,Phone,Mia Support,Tier 1,12/07/2026 09:10 AM,36,223,2
+FD-70312,Charged twice for subscription,Resolved,2,Billing,Email,Leo Agent,Billing,10/31/2026 05:49 AM,339,1217,3
+FD-70313,Production API returning 500 errors,Resolved,3,Technical,Portal,Ava Agent,Tier 1,11/06/2026 08:33 AM,31,346,5
+FD-70314,Enable SSO for our team,Resolved,3,Account,Chat,Ava Agent,Billing,12/03/2026 11:29 PM,22,678,4
+FD-70315,Can't log in after password reset,Resolved,4,Account,Email,Noah Support,Tier 2,11/26/2026 04:48 PM,19,119,5
+FD-70316,Dashboard loads slowly,Resolved,3,Technical,Email,Mia Support,Billing,10/09/2026 05:29 PM,58,341,4
+FD-70317,Question about data retention,Pending,3,Other,Portal,Ava Agent,Tier 2,11/03/2026 11:59 PM,38,,2
+FD-70318,Webhook deliveries failing,Pending,3,Technical,Email,Leo Agent,Tier 1,10/13/2026 04:08 PM,330,,1
+FD-70319,Can't log in after password reset,Resolved,4,Account,Portal,Leo Agent,Billing,10/17/2026 07:54 PM,32,179,4
+FD-70320,Question about data retention,Resolved,3,Other,Chat,Adam Admin,Tier 1,11/27/2026 12:06 AM,70,202,4
+FD-70321,Invoice shows wrong company name,Resolved,4,Billing,Portal,Mia Support,Billing,12/07/2026 06:04 AM,14,78,
+FD-70322,Question about data retention,Resolved,3,Other,Portal,Mia Support,Tier 1,10/20/2026 05:29 PM,251,514,
+FD-70323,Invoice shows wrong company name,Resolved,3,Billing,Email,Leo Agent,Billing,12/04/2026 02:55 AM,29,79,
+FD-70324,CSV export for weekly review,Resolved,4,Feature request,Email,Leo Agent,Tier 2,11/25/2026 06:47 AM,25,84,4
+FD-70325,CSV export for weekly review,Resolved,3,Feature request,Portal,Noah Support,Tier 1,11/18/2026 07:46 PM,38,442,2
+FD-70326,Webhook deliveries failing,Resolved,2,Technical,Chat,Adam Admin,Billing,10/30/2026 06:52 PM,149,1304,3
+FD-70327,Dashboard loads slowly,Resolved,4,Technical,Email,Adam Admin,Tier 1,10/12/2026 11:54 AM,1,29,5
+FD-70328,Can't log in after password reset,Resolved,4,Account,Chat,Mia Support,Billing,10/30/2026 04:20 AM,10,88,
+FD-70329,Webhook deliveries failing,Resolved,4,Technical,Chat,Ava Agent,Tier 1,11/23/2026 04:11 AM,4,83,4
+FD-70330,CSV export for weekly review,Resolved,1,Feature request,Chat,Adam Admin,Tier 1,11/29/2026 09:38 PM,135,746,
+FD-70331,Question about data retention,Resolved,2,Other,Chat,Leo Agent,Tier 2,12/01/2026 01:50 PM,184,462,
+FD-70332,Charged twice for subscription,Resolved,3,Billing,Chat,Noah Support,Tier 2,12/01/2026 10:36 AM,31,206,5
+FD-70333,CSV export for weekly review,Resolved,3,Feature request,Email,Noah Support,Billing,11/12/2026 02:06 PM,23,475,5
+FD-70334,Invoice shows wrong company name,Resolved,2,Billing,Phone,Ava Agent,Tier 2,11/05/2026 04:42 AM,75,230,
+FD-70335,Webhook deliveries failing,Resolved,2,Technical,Email,Leo Agent,Tier 2,11/18/2026 04:12 AM,473,566,5
+FD-70336,Invoice shows wrong company name,Resolved,3,Billing,Phone,Leo Agent,Billing,12/07/2026 04:21 PM,43,158,
+FD-70337,Invoice shows wrong company name,Resolved,3,Billing,Portal,Noah Support,Tier 1,12/02/2026 05:50 AM,22,151,
+FD-70338,Dashboard loads slowly,Resolved,3,Technical,Chat,Mia Support,Tier 1,11/09/2026 05:19 AM,33,479,
+FD-70339,Charged twice for subscription,Resolved,4,Billing,Phone,Adam Admin,Billing,10/18/2026 09:38 PM,3,144,5
+FD-70340,Invoice shows wrong company name,Resolved,4,Billing,Email,Noah Support,Billing,12/07/2026 05:58 AM,6,35,3
+FD-70341,Webhook deliveries failing,Resolved,3,Technical,Portal,Mia Support,Billing,11/04/2026 09:52 AM,32,310,3
+FD-70342,Dashboard loads slowly,Pending,4,Technical,Phone,Mia Support,Billing,10/11/2026 05:18 AM,6,,
+FD-70343,Production API returning 500 errors,Resolved,4,Technical,Chat,Mia Support,Billing,10/26/2026 07:40 AM,2,29,
+FD-70344,Webhook deliveries failing,Resolved,2,Technical,Chat,Ava Agent,Tier 2,11/15/2026 01:39 AM,115,685,5
+FD-70345,Charged twice for subscription,Pending,2,Billing,Chat,Mia Support,Tier 1,10/12/2026 03:49 AM,65,,1
+FD-70346,Production API returning 500 errors,Resolved,3,Technical,Email,Leo Agent,Tier 2,11/24/2026 10:18 PM,60,333,4
+FD-70347,Webhook deliveries failing,Resolved,4,Technical,Chat,Noah Support,Tier 2,10/22/2026 06:49 PM,6,46,5
+FD-70348,Invoice shows wrong company name,Open,3,Billing,Email,Mia Support,Billing,11/03/2026 10:21 PM,37,,
+FD-70349,CSV export for weekly review,Resolved,2,Feature request,Phone,Noah Support,Billing,12/01/2026 02:57 AM,45,1629,1
+FD-70350,Charged twice for subscription,Resolved,3,Billing,Portal,Mia Support,Billing,12/05/2026 09:18 PM,23,94,5
+FD-70351,Question about data retention,Waiting on Customer,1,Other,Phone,Leo Agent,Billing,11/29/2026 01:36 PM,270,,
+FD-70352,Can't log in after password reset,Resolved,2,Account,Chat,Mia Support,Tier 2,11/08/2026 02:07 PM,35,161,3
+FD-70353,Invoice shows wrong company name,Resolved,4,Billing,Portal,Mia Support,Tier 1,10/24/2026 08:34 PM,9,69,2
+FD-70354,Enable SSO for our team,Resolved,3,Account,Portal,Adam Admin,Tier 1,11/12/2026 04:07 AM,40,196,3
+FD-70355,Question about data retention,Resolved,1,Other,Chat,Leo Agent,Tier 2,11/26/2026 05:23 PM,1493,2230,1
+FD-70356,Can't log in after password reset,Resolved,2,Account,Portal,Leo Agent,Billing,10/22/2026 08:18 PM,42,740,5
+FD-70357,Can't log in after password reset,Resolved,4,Account,Phone,Ava Agent,Tier 2,10/23/2026 04:20 AM,7,98,
+FD-70358,Can't log in after password reset,Pending,3,Account,Phone,Ava Agent,Tier 1,11/21/2026 01:55 PM,3,,4
+FD-70359,CSV export for weekly review,Resolved,2,Feature request,Chat,Adam Admin,Tier 1,12/01/2026 02:09 PM,1062,2018,
+FD-70360,Dashboard loads slowly,Resolved,3,Technical,Phone,Leo Agent,Tier 1,11/18/2026 09:11 PM,19,211,1
+FD-70361,Dashboard loads slowly,Resolved,3,Technical,Phone,Leo Agent,Billing,11/26/2026 04:25 AM,38,421,3
+FD-70362,Webhook deliveries failing,Resolved,3,Technical,Phone,Noah Support,Tier 2,11/09/2026 08:11 PM,49,214,
+FD-70363,Production API returning 500 errors,Open,3,Technical,Phone,Adam Admin,Tier 2,11/27/2026 03:45 AM,66,,4
+FD-70364,Can't log in after password reset,Resolved,4,Account,Email,Ava Agent,Billing,11/08/2026 09:30 PM,7,31,
+FD-70365,Question about data retention,Resolved,2,Other,Portal,Noah Support,Tier 2,12/04/2026 03:51 AM,203,2341,
+FD-70366,Charged twice for subscription,Resolved,3,Billing,Chat,Ava Agent,Billing,12/05/2026 11:08 AM,38,436,1
+FD-70367,Dashboard loads slowly,Resolved,1,Technical,Email,Adam Admin,Tier 2,10/27/2026 07:08 PM,374,5814,2
+FD-70368,Can't log in after password reset,Resolved,3,Account,Chat,Leo Agent,Tier 1,10/26/2026 06:34 AM,27,178,5
+FD-70369,CSV export for weekly review,Resolved,4,Feature request,Phone,Mia Support,Tier 1,10/21/2026 08:31 PM,6,18,4
+FD-70370,Can't log in after password reset,Resolved,2,Account,Portal,Noah Support,Billing,10/21/2026 01:26 PM,28,407,5
+FD-70371,Production API returning 500 errors,Resolved,3,Technical,Portal,Noah Support,Tier 2,10/30/2026 12:15 PM,41,224,5
+FD-70372,Invoice shows wrong company name,Pending,3,Billing,Portal,Noah Support,Billing,11/16/2026 10:21 PM,24,,2
+FD-70373,Dashboard loads slowly,Resolved,3,Technical,Chat,Mia Support,Tier 1,12/02/2026 12:07 PM,34,321,3
+FD-70374,Dashboard loads slowly,Pending,4,Technical,Chat,Adam Admin,Tier 2,12/06/2026 08:37 PM,5,,
+FD-70375,CSV export for weekly review,Resolved,4,Feature request,Portal,Ava Agent,Tier 2,11/08/2026 05:13 AM,5,109,4
+FD-70376,Charged twice for subscription,Resolved,2,Billing,Email,Ava Agent,Tier 1,11/12/2026 09:33 PM,194,894,5
+FD-70377,Webhook deliveries failing,Resolved,3,Technical,Chat,Noah Support,Tier 2,11/12/2026 09:03 AM,48,182,5
+FD-70378,Dashboard loads slowly,Open,3,Technical,Portal,Ava Agent,Tier 1,11/17/2026 03:30 AM,19,,5
+FD-70379,Question about data retention,Resolved,3,Other,Portal,Adam Admin,Tier 1,10/23/2026 12:12 PM,23,227,2
+FD-70380,Question about data retention,Resolved,3,Other,Portal,Leo Agent,Billing,11/30/2026 02:59 AM,13,423,4
+FD-70381,CSV export for weekly review,Resolved,2,Feature request,Phone,Ava Agent,Tier 2,11/17/2026 08:45 AM,79,2438,4
+FD-70382,CSV export for weekly review,Open,3,Feature request,Email,Noah Support,Billing,10/28/2026 04:36 PM,30,,4
+FD-70383,Enable SSO for our team,Resolved,1,Account,Portal,Ava Agent,Tier 1,10/13/2026 12:08 PM,308,2863,3
+FD-70384,CSV export for weekly review,Resolved,3,Feature request,Portal,Mia Support,Tier 2,11/07/2026 04:26 AM,97,293,5
+FD-70385,Dashboard loads slowly,Resolved,3,Technical,Chat,Leo Agent,Tier 2,11/20/2026 12:23 AM,72,246,4
+FD-70386,Invoice shows wrong company name,Resolved,3,Billing,Chat,Leo Agent,Billing,10/29/2026 04:09 PM,37,579,5
+FD-70387,Enable SSO for our team,Pending,3,Account,Portal,Ava Agent,Tier 1,12/02/2026 09:43 AM,17,,
+FD-70388,Question about data retention,Resolved,4,Other,Email,Leo Agent,Tier 2,10/07/2026 08:51 PM,2,24,1
+FD-70389,Can't log in after password reset,Resolved,2,Account,Portal,Ava Agent,Tier 2,11/26/2026 07:57 AM,125,670,4
+FD-70390,Enable SSO for our team,Resolved,3,Account,Portal,Leo Agent,Tier 1,10/29/2026 02:41 AM,27,51,2
+FD-70391,Webhook deliveries failing,Resolved,3,Technical,Email,Noah Support,Tier 2,11/10/2026 03:21 PM,98,213,5
+FD-70392,Invoice shows wrong company name,Resolved,3,Billing,Email,Noah Support,Billing,10/22/2026 12:19 AM,46,88,5
+FD-70393,Dashboard loads slowly,Resolved,3,Technical,Portal,Leo Agent,Billing,12/07/2026 05:32 PM,20,106,
+FD-70394,CSV export for weekly review,Resolved,1,Feature request,Portal,Mia Support,Billing,11/16/2026 10:50 AM,189,1083,3
+FD-70395,Enable SSO for our team,Resolved,3,Account,Phone,Leo Agent,Tier 1,10/13/2026 01:06 PM,93,161,1
+FD-70396,Enable SSO for our team,Resolved,4,Account,Phone,Noah Support,Billing,11/26/2026 11:57 AM,19,65,4
+FD-70397,Enable SSO for our team,Resolved,3,Account,Email,Noah Support,Tier 1,10/12/2026 01:22 AM,9,283,5
+FD-70398,CSV export for weekly review,Resolved,3,Feature request,Chat,Noah Support,Tier 2,10/14/2026 09:29 PM,15,225,3
+FD-70399,Dashboard loads slowly,Resolved,2,Technical,Portal,Noah Support,Tier 2,11/03/2026 01:02 PM,170,745,4
+FD-70400,Invoice shows wrong company name,Open,3,Billing,Portal,Leo Agent,Tier 1,10/22/2026 10:15 AM,13,,4
+FD-70401,Question about data retention,Resolved,4,Other,Email,Leo Agent,Tier 2,11/16/2026 06:18 PM,3,75,4
+FD-70402,Question about data retention,Resolved,2,Other,Email,Adam Admin,Billing,10/25/2026 10:41 PM,51,236,4
+FD-70403,Production API returning 500 errors,Open,4,Technical,Chat,Ava Agent,Billing,11/12/2026 09:13 PM,11,,
+FD-70404,Enable SSO for our team,Resolved,3,Account,Portal,Ava Agent,Tier 2,11/18/2026 07:35 PM,124,176,4
+FD-70405,Webhook deliveries failing,Open,2,Technical,Email,Leo Agent,Billing,12/01/2026 02:11 AM,31,,
+FD-70406,Charged twice for subscription,Resolved,4,Billing,Chat,Mia Support,Billing,11/26/2026 08:01 PM,6,27,3
+FD-70407,Production API returning 500 errors,Resolved,2,Technical,Chat,Adam Admin,Tier 1,11/03/2026 02:47 PM,109,320,
+FD-70408,CSV export for weekly review,Resolved,2,Feature request,Portal,Noah Support,Tier 2,12/01/2026 04:04 PM,51,2894,
+FD-70409,Production API returning 500 errors,Resolved,1,Technical,Email,Ava Agent,Tier 2,12/03/2026 07:47 PM,266,1805,3
+FD-70410,CSV export for weekly review,Resolved,4,Feature request,Email,Noah Support,Billing,10/20/2026 07:42 PM,7,123,5
+FD-70411,Question about data retention,Resolved,3,Other,Chat,Mia Support,Tier 2,10/29/2026 06:47 PM,59,209,4
+FD-70412,Invoice shows wrong company name,Resolved,3,Billing,Email,Noah Support,Billing,10/16/2026 10:18 AM,35,378,3
+FD-70413,Webhook deliveries failing,Resolved,1,Technical,Portal,Leo Agent,Tier 2,11/25/2026 04:33 PM,109,763,5
+FD-70414,Invoice shows wrong company name,Resolved,3,Billing,Phone,Adam Admin,Tier 1,12/07/2026 06:12 AM,22,93,4
+FD-70415,Can't log in after password reset,Resolved,3,Account,Portal,Ava Agent,Billing,10/12/2026 02:33 AM,95,161,
+FD-70416,Invoice shows wrong company name,Resolved,3,Billing,Chat,Adam Admin,Billing,11/12/2026 06:28 AM,23,177,4
+FD-70417,Charged twice for subscription,Resolved,4,Billing,Email,Ava Agent,Tier 2,12/03/2026 10:42 AM,7,44,
+FD-70418,Question about data retention,Open,4,Other,Portal,Adam Admin,Tier 2,12/02/2026 05:22 AM,15,,
+FD-70419,Production API returning 500 errors,Resolved,2,Technical,Portal,Noah Support,Tier 1,11/27/2026 08:44 AM,269,1558,5
+FD-70420,CSV export for weekly review,Resolved,3,Feature request,Email,Mia Support,Billing,11/17/2026 04:31 AM,62,149,5
+FD-70421,Webhook deliveries failing,Resolved,1,Technical,Chat,Noah Support,Billing,11/06/2026 08:00 AM,195,2451,1
+FD-70422,Invoice shows wrong company name,Resolved,2,Billing,Email,Leo Agent,Billing,12/07/2026 07:20 AM,95,1155,4
+FD-70423,Enable SSO for our team,Resolved,3,Account,Portal,Mia Support,Tier 1,12/01/2026 07:51 PM,68,639,4
+FD-70424,Enable SSO for our team,Resolved,1,Account,Portal,Ava Agent,Tier 1,11/25/2026 03:49 PM,141,813,5
+FD-70425,Charged twice for subscription,Resolved,2,Billing,Email,Adam Admin,Tier 2,11/13/2026 11:09 AM,58,894,4
+FD-70426,Dashboard loads slowly,Resolved,3,Technical,Email,Ava Agent,Tier 1,11/08/2026 12:47 AM,84,398,
+FD-70427,CSV export for weekly review,Resolved,3,Feature request,Phone,Ava Agent,Tier 2,11/10/2026 07:40 AM,14,100,5
+FD-70428,Charged twice for subscription,Resolved,3,Billing,Chat,Ava Agent,Tier 2,11/20/2026 04:54 AM,19,221,
+FD-70429,Invoice shows wrong company name,Waiting on Customer,4,Billing,Chat,Leo Agent,Tier 1,11/13/2026 06:30 PM,9,,4
+FD-70430,Production API returning 500 errors,Resolved,2,Technical,Portal,Noah Support,Billing,11/17/2026 11:34 PM,157,676,2
+FD-70431,Enable SSO for our team,Resolved,3,Account,Chat,Leo Agent,Tier 1,11/20/2026 07:05 AM,73,345,
+FD-70432,Webhook deliveries failing,Resolved,2,Technical,Portal,Ava Agent,Tier 1,11/13/2026 05:52 PM,152,558,5
+FD-70433,Can't log in after password reset,Resolved,3,Account,Chat,Mia Support,Tier 1,11/16/2026 03:52 AM,71,149,5
+FD-70434,Question about data retention,Resolved,2,Other,Portal,Adam Admin,Billing,10/21/2026 01:06 PM,122,506,5
+FD-70435,Charged twice for subscription,Resolved,3,Billing,Portal,Ava Agent,Billing,11/23/2026 06:51 PM,26,85,
+FD-70436,Can't log in after password reset,Resolved,2,Account,Portal,Mia Support,Billing,10/26/2026 09:00 AM,175,1017,5
+FD-70437,Dashboard loads slowly,Resolved,2,Technical,Email,Adam Admin,Tier 1,11/10/2026 03:31 PM,36,536,
+FD-70438,Webhook deliveries failing,Resolved,1,Technical,Email,Adam Admin,Billing,10/11/2026 11:09 PM,74,4731,4
+FD-70439,Enable SSO for our team,Resolved,3,Account,Chat,Ava Agent,Tier 2,10/08/2026 08:32 AM,15,180,5
+FD-70440,Charged twice for subscription,Resolved,1,Billing,Portal,Noah Support,Tier 1,12/03/2026 09:39 AM,224,3496,5
+FD-70441,Enable SSO for our team,Resolved,3,Account,Phone,Ava Agent,Tier 1,11/02/2026 06:18 PM,51,222,4
+FD-70442,Charged twice for subscription,Resolved,3,Billing,Portal,Adam Admin,Tier 2,10/15/2026 05:47 PM,13,77,
+FD-70443,Enable SSO for our team,Resolved,3,Account,Email,Noah Support,Billing,10/13/2026 01:17 AM,51,712,
+FD-70444,CSV export for weekly review,Resolved,3,Feature request,Chat,Mia Support,Billing,11/11/2026 07:45 AM,14,44,
+FD-70445,Dashboard loads slowly,Resolved,3,Technical,Email,Mia Support,Billing,11/04/2026 07:50 PM,21,126,3
+FD-70446,Webhook deliveries failing,Resolved,4,Technical,Chat,Leo Agent,Billing,11/22/2026 12:07 AM,4,58,
+FD-70447,Webhook deliveries failing,Resolved,1,Technical,Portal,Noah Support,Tier 1,11/20/2026 01:37 PM,381,1542,5
+FD-70448,Can't log in after password reset,Resolved,4,Account,Chat,Ava Agent,Billing,10/20/2026 06:14 PM,5,68,
+FD-70449,Question about data retention,Resolved,4,Other,Email,Leo Agent,Billing,10/30/2026 03:00 PM,3,51,5
+FD-70450,Invoice shows wrong company name,Resolved,3,Billing,Email,Noah Support,Tier 1,12/04/2026 03:02 PM,6,340,
+FD-70451,Can't log in after password reset,Resolved,3,Account,Email,Leo Agent,Tier 1,10/18/2026 10:44 PM,65,180,5
+FD-70452,Webhook deliveries failing,Resolved,4,Technical,Phone,Ava Agent,Tier 1,11/02/2026 10:41 AM,14,91,
+FD-70453,Webhook deliveries failing,Resolved,4,Technical,Email,Noah Support,Billing,11/04/2026 04:00 PM,35,92,3
+FD-70454,Invoice shows wrong company name,Resolved,3,Billing,Chat,Ava Agent,Tier 2,10/19/2026 11:39 AM,31,245,
+FD-70455,Webhook deliveries failing,Resolved,3,Technical,Phone,Noah Support,Tier 1,10/30/2026 06:19 AM,40,360,5
+FD-70456,Question about data retention,Resolved,2,Other,Chat,Mia Support,Tier 1,11/09/2026 05:42 AM,121,618,5
+FD-70457,Charged twice for subscription,Resolved,3,Billing,Chat,Adam Admin,Tier 1,11/27/2026 06:40 PM,34,179,5
+FD-70458,Invoice shows wrong company name,Resolved,2,Billing,Phone,Ava Agent,Tier 2,10/27/2026 04:34 PM,100,326,5
+FD-70459,Enable SSO for our team,Resolved,2,Account,Portal,Mia Support,Billing,10/15/2026 10:01 PM,203,1036,5
+FD-70460,Can't log in after password reset,Resolved,2,Account,Portal,Mia Support,Tier 1,10/17/2026 11:16 PM,96,928,5
+FD-70461,Invoice shows wrong company name,Open,3,Billing,Phone,Noah Support,Tier 1,10/16/2026 01:31 AM,42,,1
+FD-70462,Enable SSO for our team,Resolved,1,Account,Chat,Ava Agent,Billing,10/30/2026 06:20 PM,185,2543,5
+FD-70463,Question about data retention,Resolved,4,Other,Chat,Noah Support,Tier 1,11/16/2026 11:34 PM,11,126,4
+FD-70464,Dashboard loads slowly,Resolved,3,Technical,Portal,Noah Support,Tier 2,11/06/2026 11:56 AM,90,1224,1
+FD-70465,CSV export for weekly review,Resolved,3,Feature request,Chat,Ava Agent,Tier 1,10/09/2026 04:19 PM,53,440,4
+FD-70466,Can't log in after password reset,Open,3,Account,Email,Mia Support,Billing,11/27/2026 08:13 PM,52,,1
+FD-70467,Question about data retention,Resolved,3,Other,Portal,Noah Support,Tier 1,11/16/2026 07:03 PM,24,84,4
+FD-70468,CSV export for weekly review,Resolved,3,Feature request,Phone,Ava Agent,Tier 2,10/14/2026 07:43 PM,56,565,5
+FD-70469,Can't log in after password reset,Waiting on Customer,2,Account,Email,Noah Support,Tier 2,10/17/2026 02:27 PM,65,,
+FD-70470,CSV export for weekly review,Resolved,4,Feature request,Chat,Leo Agent,Tier 2,11/25/2026 11:35 AM,9,77,5
+FD-70471,Enable SSO for our team,Resolved,3,Account,Email,Leo Agent,Tier 2,10/26/2026 08:05 PM,15,143,5
+FD-70472,Charged twice for subscription,Resolved,1,Billing,Phone,Adam Admin,Tier 2,11/15/2026 06:35 AM,195,448,4
+FD-70473,Invoice shows wrong company name,Resolved,3,Billing,Email,Ava Agent,Billing,11/20/2026 07:44 AM,68,149,5
+FD-70474,CSV export for weekly review,Pending,3,Feature request,Chat,Leo Agent,Tier 2,10/27/2026 01:37 PM,44,,5
+FD-70475,Enable SSO for our team,Waiting on Customer,4,Account,Email,Adam Admin,Tier 1,11/27/2026 12:14 PM,4,,5
+FD-70476,Charged twice for subscription,Resolved,1,Billing,Chat,Ava Agent,Billing,12/07/2026 04:37 PM,726,1300,
+FD-70477,Invoice shows wrong company name,Resolved,3,Billing,Email,Ava Agent,Billing,11/28/2026 11:33 AM,21,58,
+FD-70478,Can't log in after password reset,Resolved,2,Account,Chat,Leo Agent,Tier 1,11/28/2026 06:09 AM,1080,1261,
+FD-70479,Dashboard loads slowly,Resolved,3,Technical,Portal,Noah Support,Tier 2,11/20/2026 08:36 AM,73,620,5
+FD-70480,Invoice shows wrong company name,Pending,3,Billing,Portal,Ava Agent,Tier 2,10/30/2026 04:56 AM,37,,1
+FD-70481,Production API returning 500 errors,Pending,2,Technical,Chat,Leo Agent,Tier 2,10/17/2026 02:42 AM,306,,4
+FD-70482,Enable SSO for our team,Resolved,3,Account,Portal,Adam Admin,Billing,10/26/2026 05:47 PM,32,242,4
+FD-70483,Question about data retention,Waiting on Customer,3,Other,Phone,Noah Support,Tier 1,11/30/2026 03:10 AM,27,,3
+FD-70484,Invoice shows wrong company name,Resolved,1,Billing,Chat,Mia Support,Tier 1,10/30/2026 09:33 AM,509,5586,5
+FD-70485,Enable SSO for our team,Resolved,1,Account,Chat,Mia Support,Billing,11/14/2026 11:14 AM,995,2049,5
+FD-70486,Invoice shows wrong company name,Resolved,2,Billing,Chat,Leo Agent,Billing,11/19/2026 01:12 PM,254,886,5
+FD-70487,Can't log in after password reset,Resolved,3,Account,Email,Noah Support,Tier 2,11/13/2026 05:05 PM,39,653,4
+FD-70488,Charged twice for subscription,Resolved,3,Billing,Email,Adam Admin,Tier 1,11/27/2026 06:25 PM,65,229,
+FD-70489,Question about data retention,Resolved,3,Other,Portal,Ava Agent,Tier 2,11/08/2026 06:22 PM,49,412,4
+FD-70490,Question about data retention,Resolved,3,Other,Phone,Adam Admin,Billing,11/27/2026 06:35 AM,124,152,5
+FD-70491,Dashboard loads slowly,Resolved,2,Technical,Chat,Adam Admin,Billing,11/07/2026 04:54 PM,242,2081,
+FD-70492,Can't log in after password reset,Resolved,3,Account,Chat,Adam Admin,Tier 2,11/17/2026 08:47 PM,55,173,3
+FD-70493,Charged twice for subscription,Resolved,4,Billing,Chat,Adam Admin,Tier 1,11/18/2026 05:15 PM,10,94,5
+FD-70494,Question about data retention,Resolved,3,Other,Email,Adam Admin,Billing,10/29/2026 05:14 AM,30,981,
+FD-70495,Can't log in after password reset,Resolved,1,Account,Phone,Mia Support,Billing,10/26/2026 04:00 PM,292,2839,2
+FD-70496,Can't log in after password reset,Resolved,4,Account,Phone,Adam Admin,Billing,11/20/2026 05:17 AM,25,96,
+FD-70497,Enable SSO for our team,Resolved,4,Account,Chat,Leo Agent,Billing,11/26/2026 01:01 PM,5,53,3
+FD-70498,CSV export for weekly review,Resolved,2,Feature request,Email,Adam Admin,Tier 1,12/02/2026 01:13 AM,151,512,5
+FD-70499,Production API returning 500 errors,Resolved,1,Technical,Chat,Noah Support,Tier 2,10/30/2026 09:01 PM,56,2639,4
+FD-70500,Invoice shows wrong company name,Waiting on Customer,1,Billing,Email,Ava Agent,Billing,10/16/2026 01:00 PM,169,,
+FD-70501,Dashboard loads slowly,Resolved,3,Technical,Chat,Ava Agent,Tier 1,11/10/2026 07:47 AM,39,107,2
+FD-70502,CSV export for weekly review,Resolved,1,Feature request,Portal,Mia Support,Tier 2,11/14/2026 04:03 AM,187,3104,
+FD-70503,Invoice shows wrong company name,Waiting on Customer,3,Billing,Email,Ava Agent,Billing,11/24/2026 04:19 PM,48,,
+FD-70504,Charged twice for subscription,Open,3,Billing,Phone,Adam Admin,Tier 2,10/28/2026 11:43 PM,11,,2
+FD-70505,Can't log in after password reset,Resolved,3,Account,Phone,Mia Support,Billing,11/06/2026 04:27 PM,88,158,3
+FD-70506,Enable SSO for our team,Resolved,3,Account,Chat,Adam Admin,Tier 1,11/05/2026 09:49 PM,44,273,3
+FD-70507,Production API returning 500 errors,Resolved,1,Technical,Portal,Noah Support,Tier 1,11/16/2026 11:17 AM,140,4340,
+FD-70508,Dashboard loads slowly,Resolved,1,Technical,Phone,Mia Support,Billing,11/28/2026 01:09 AM,86,1560,
+FD-70509,Webhook deliveries failing,Resolved,3,Technical,Portal,Ava Agent,Tier 2,11/06/2026 12:10 PM,41,197,5
+FD-70510,Charged twice for subscription,Resolved,3,Billing,Chat,Ava Agent,Tier 2,11/10/2026 03:28 PM,49,514,
+FD-70511,Dashboard loads slowly,Resolved,3,Technical,Email,Ava Agent,Billing,10/14/2026 11:46 PM,12,321,5
+FD-70512,CSV export for weekly review,Resolved,3,Feature request,Phone,Ava Agent,Tier 2,11/08/2026 06:25 PM,43,725,5
+FD-70513,Production API returning 500 errors,Open,3,Technical,Phone,Noah Support,Tier 1,11/27/2026 06:49 PM,14,,
+FD-70514,Charged twice for subscription,Resolved,3,Billing,Email,Leo Agent,Tier 1,10/15/2026 07:23 PM,18,343,
+FD-70515,Enable SSO for our team,Resolved,3,Account,Email,Mia Support,Tier 2,11/12/2026 04:26 AM,85,179,2
+FD-70516,Charged twice for subscription,Resolved,4,Billing,Portal,Ava Agent,Tier 1,11/25/2026 06:51 PM,9,23,
+FD-70517,Question about data retention,Resolved,2,Other,Chat,Adam Admin,Billing,11/18/2026 12:18 PM,195,1052,2
+FD-70518,Invoice shows wrong company name,Pending,3,Billing,Chat,Mia Support,Tier 1,12/07/2026 06:09 PM,19,,4
+FD-70519,Question about data retention,Resolved,3,Other,Phone,Noah Support,Billing,11/18/2026 01:04 AM,35,120,5
+FD-70520,Question about data retention,Open,4,Other,Chat,Leo Agent,Tier 1,10/16/2026 05:07 AM,1,,5
+FD-70521,Charged twice for subscription,Open,4,Billing,Phone,Adam Admin,Tier 2,12/05/2026 06:46 PM,10,,3
+FD-70522,Webhook deliveries failing,Open,3,Technical,Chat,Adam Admin,Tier 2,10/08/2026 09:21 AM,13,,
+FD-70523,Production API returning 500 errors,Resolved,3,Technical,Email,Adam Admin,Billing,10/09/2026 08:37 PM,18,106,5
+FD-70524,Webhook deliveries failing,Resolved,3,Technical,Chat,Leo Agent,Tier 2,11/25/2026 03:54 AM,5,702,3
+FD-70525,CSV export for weekly review,Resolved,2,Feature request,Email,Adam Admin,Tier 1,11/11/2026 11:00 AM,199,328,4
+FD-70526,Question about data retention,Resolved,2,Other,Chat,Ava Agent,Tier 1,11/05/2026 09:36 AM,184,600,1
+FD-70527,Charged twice for subscription,Open,1,Billing,Portal,Adam Admin,Billing,10/23/2026 11:07 AM,331,,
+FD-70528,CSV export for weekly review,Resolved,3,Feature request,Phone,Mia Support,Billing,11/27/2026 03:33 PM,34,519,
+FD-70529,Question about data retention,Resolved,4,Other,Phone,Mia Support,Tier 2,12/04/2026 06:50 AM,9,40,
+FD-70530,Invoice shows wrong company name,Resolved,3,Billing,Portal,Leo Agent,Billing,11/30/2026 11:49 AM,20,562,
+FD-70531,Enable SSO for our team,Resolved,4,Account,Phone,Leo Agent,Billing,11/22/2026 03:02 AM,3,129,1
+FD-70532,Invoice shows wrong company name,Resolved,3,Billing,Chat,Noah Support,Billing,11/02/2026 10:42 AM,25,167,
+FD-70533,Can't log in after password reset,Open,2,Account,Email,Ava Agent,Tier 2,10/15/2026 05:40 AM,156,,4
+FD-70534,Question about data retention,Resolved,4,Other,Chat,Noah Support,Billing,11/06/2026 12:54 AM,26,45,4
+FD-70535,Can't log in after password reset,Resolved,3,Account,Portal,Leo Agent,Tier 2,11/17/2026 07:57 PM,22,809,5
+FD-70536,Charged twice for subscription,Resolved,2,Billing,Chat,Mia Support,Billing,10/13/2026 10:45 PM,156,847,
+FD-70537,CSV export for weekly review,Resolved,3,Feature request,Phone,Ava Agent,Tier 1,11/17/2026 09:27 AM,19,99,5
+FD-70538,Production API returning 500 errors,Resolved,3,Technical,Chat,Adam Admin,Tier 1,11/03/2026 02:42 AM,43,441,
+FD-70539,Dashboard loads slowly,Resolved,3,Technical,Portal,Mia Support,Billing,11/19/2026 09:27 PM,26,244,
+FD-70540,Charged twice for subscription,Resolved,2,Billing,Phone,Ava Agent,Tier 2,10/27/2026 03:14 PM,40,9343,
+FD-70541,Webhook deliveries failing,Waiting on Customer,2,Technical,Portal,Noah Support,Billing,10/07/2026 09:25 PM,324,,4
+FD-70542,CSV export for weekly review,Resolved,3,Feature request,Portal,Ava Agent,Tier 1,10/09/2026 07:40 AM,33,593,4
+FD-70543,Invoice shows wrong company name,Resolved,4,Billing,Phone,Adam Admin,Billing,11/12/2026 11:12 PM,31,88,3
+FD-70544,Webhook deliveries failing,Resolved,3,Technical,Portal,Adam Admin,Tier 1,10/15/2026 09:29 AM,12,173,
+FD-70545,Production API returning 500 errors,Resolved,3,Technical,Portal,Mia Support,Tier 1,12/02/2026 07:42 AM,97,113,5
+FD-70546,Question about data retention,Resolved,2,Other,Portal,Mia Support,Tier 2,11/16/2026 05:40 PM,134,999,5
+FD-70547,Enable SSO for our team,Resolved,4,Account,Phone,Ava Agent,Tier 2,11/17/2026 03:32 PM,4,88,5
+FD-70548,Dashboard loads slowly,Resolved,4,Technical,Phone,Ava Agent,Tier 2,10/29/2026 04:57 PM,11,60,5
+FD-70549,Dashboard loads slowly,Resolved,3,Technical,Phone,Ava Agent,Tier 1,11/09/2026 03:08 AM,140,931,2
+FD-70550,Question about data retention,Resolved,4,Other,Email,Adam Admin,Tier 2,10/27/2026 04:47 PM,3,12,5
+FD-70551,Question about data retention,Resolved,2,Other,Email,Leo Agent,Tier 2,11/26/2026 09:45 AM,165,526,5
+FD-70552,Webhook deliveries failing,Resolved,3,Technical,Portal,Leo Agent,Billing,11/19/2026 12:26 AM,46,207,4
+FD-70553,Dashboard loads slowly,Resolved,3,Technical,Email,Mia Support,Tier 2,11/03/2026 10:40 PM,36,261,5
+FD-70554,Can't log in after password reset,Resolved,1,Account,Chat,Noah Support,Billing,10/30/2026 10:56 AM,337,783,5
+FD-70555,Can't log in after password reset,Resolved,3,Account,Chat,Leo Agent,Tier 1,10/23/2026 06:38 PM,23,256,2
+FD-70556,Webhook deliveries failing,Resolved,4,Technical,Email,Mia Support,Tier 2,10/13/2026 05:36 AM,21,37,4
+FD-70557,Charged twice for subscription,Resolved,3,Billing,Email,Leo Agent,Tier 2,11/12/2026 10:29 PM,63,355,
+FD-70558,Invoice shows wrong company name,Resolved,3,Billing,Chat,Adam Admin,Billing,11/05/2026 08:10 PM,197,227,5
+FD-70559,Question about data retention,Resolved,3,Other,Chat,Noah Support,Billing,11/10/2026 07:12 AM,20,269,
+FD-70560,Dashboard loads slowly,Resolved,3,Technical,Chat,Noah Support,Billing,11/27/2026 01:45 AM,13,341,5
+FD-70561,Question about data retention,Resolved,3,Other,Phone,Ava Agent,Tier 1,12/07/2026 03:15 AM,13,65,1
+FD-70562,Can't log in after password reset,Waiting on Customer,3,Account,Portal,Mia Support,Billing,11/19/2026 12:35 PM,17,,5
+FD-70563,Webhook deliveries failing,Resolved,3,Technical,Chat,Ava Agent,Tier 2,10/12/2026 03:16 PM,29,194,
+FD-70564,Enable SSO for our team,Resolved,3,Account,Portal,Noah Support,Billing,10/10/2026 07:27 AM,79,678,
+FD-70565,Invoice shows wrong company name,Resolved,3,Billing,Chat,Adam Admin,Tier 1,10/10/2026 08:38 AM,27,458,5
+FD-70566,CSV export for weekly review,Resolved,2,Feature request,Portal,Ava Agent,Billing,10/11/2026 11:09 PM,182,769,4
+FD-70567,Invoice shows wrong company name,Resolved,1,Billing,Chat,Adam Admin,Tier 2,10/28/2026 06:21 PM,281,994,
+FD-70568,Charged twice for subscription,Resolved,1,Billing,Phone,Adam Admin,Tier 1,11/24/2026 11:42 AM,242,414,3
+FD-70569,Enable SSO for our team,Resolved,2,Account,Portal,Adam Admin,Billing,11/14/2026 08:20 AM,58,484,1
+FD-70570,CSV export for weekly review,Resolved,2,Feature request,Phone,Mia Support,Billing,10/22/2026 04:14 AM,184,617,5
+FD-70571,Enable SSO for our team,Waiting on Customer,2,Account,Email,Ava Agent,Tier 1,11/13/2026 03:39 AM,209,,4
+FD-70572,Enable SSO for our team,Waiting on Customer,3,Account,Phone,Mia Support,Billing,11/12/2026 08:06 AM,11,,4
+FD-70573,Production API returning 500 errors,Resolved,2,Technical,Portal,Leo Agent,Tier 2,11/26/2026 08:43 PM,80,688,5
+FD-70574,Dashboard loads slowly,Resolved,3,Technical,Portal,Noah Support,Billing,10/16/2026 12:20 AM,10,162,4
+FD-70575,Dashboard loads slowly,Resolved,4,Technical,Phone,Adam Admin,Tier 2,10/29/2026 07:10 AM,12,56,4
+FD-70576,Webhook deliveries failing,Resolved,3,Technical,Email,Adam Admin,Billing,11/27/2026 01:17 AM,21,327,5
+FD-70577,Charged twice for subscription,Resolved,3,Billing,Phone,Ava Agent,Tier 1,11/15/2026 11:23 PM,23,79,4
+FD-70578,Webhook deliveries failing,Resolved,2,Technical,Email,Noah Support,Billing,11/10/2026 02:44 PM,267,1426,1
+FD-70579,Question about data retention,Pending,3,Other,Portal,Ava Agent,Billing,11/19/2026 10:35 AM,14,,
+FD-70580,Can't log in after password reset,Resolved,3,Account,Portal,Mia Support,Tier 1,10/17/2026 05:39 AM,50,215,1
+FD-70581,Dashboard loads slowly,Resolved,3,Technical,Portal,Leo Agent,Tier 1,12/04/2026 01:34 PM,17,289,
+FD-70582,Dashboard loads slowly,Resolved,2,Technical,Portal,Mia Support,Billing,11/16/2026 11:52 AM,199,7002,5
+FD-70583,Invoice shows wrong company name,Resolved,3,Billing,Chat,Noah Support,Billing,11/05/2026 09:37 AM,34,81,
+FD-70584,Can't log in after password reset,Resolved,4,Account,Phone,Mia Support,Tier 2,11/24/2026 01:24 AM,24,50,
+FD-70585,Invoice shows wrong company name,Open,3,Billing,Email,Leo Agent,Billing,11/24/2026 05:18 PM,11,,3
+FD-70586,Invoice shows wrong company name,Resolved,3,Billing,Portal,Leo Agent,Billing,11/30/2026 11:44 AM,81,139,5
+FD-70587,Dashboard loads slowly,Resolved,3,Technical,Chat,Noah Support,Tier 1,10/09/2026 05:40 PM,25,392,5
+FD-70588,Webhook deliveries failing,Resolved,3,Technical,Phone,Adam Admin,Billing,10/23/2026 11:22 AM,42,248,4
+FD-70589,Charged twice for subscription,Pending,3,Billing,Portal,Leo Agent,Billing,12/04/2026 03:21 PM,19,,5
+FD-70590,Production API returning 500 errors,Resolved,3,Technical,Phone,Adam Admin,Tier 2,10/27/2026 02:50 PM,33,80,5
+FD-70591,Invoice shows wrong company name,Resolved,3,Billing,Chat,Noah Support,Tier 2,10/26/2026 08:38 AM,64,203,5
+FD-70592,Enable SSO for our team,Resolved,3,Account,Portal,Noah Support,Tier 2,10/13/2026 01:26 AM,37,184,2
+FD-70593,Production API returning 500 errors,Resolved,4,Technical,Email,Ava Agent,Tier 2,11/17/2026 05:05 AM,5,19,4
+FD-70594,CSV export for weekly review,Open,3,Feature request,Portal,Ava Agent,Tier 2,11/18/2026 01:44 PM,16,,
+FD-70595,Invoice shows wrong company name,Resolved,1,Billing,Chat,Noah Support,Billing,11/25/2026 06:39 PM,209,1295,
+FD-70596,Production API returning 500 errors,Resolved,2,Technical,Email,Adam Admin,Tier 2,11/12/2026 10:56 AM,265,926,3
+FD-70597,Question about data retention,Resolved,3,Other,Portal,Ava Agent,Tier 1,12/04/2026 08:48 AM,47,381,4
+FD-70598,Invoice shows wrong company name,Pending,3,Billing,Portal,Mia Support,Billing,10/20/2026 12:36 AM,13,,5
+FD-70599,Charged twice for subscription,Resolved,3,Billing,Email,Leo Agent,Tier 2,10/30/2026 01:17 AM,55,411,3
+FD-79998,Charged twice for subscription,Waiting on Customer,4,Billing,Portal,Mia Support,Billing,11/27/2026 02:56 AM,-12,,3
+FD-70006,Webhook deliveries failing,Resolved,3,Technical,Portal,Ava Agent,Billing,11/19/2026 08:35 AM,10,221,4
