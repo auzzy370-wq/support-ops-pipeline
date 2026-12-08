@@ -8,9 +8,10 @@ normalizes them into one canonical schema, loads them into a **DuckDB**
 analytics warehouse, quarantines bad rows with a reason, and serves the
 results through a read-only **FastAPI** analytics API and a static HTML report.
 
-**Live report (static):** https://auzzy370-wq.github.io/support-ops-pipeline/
-
-![Analytics report](docs/screenshots/report.png)
+**Static report:** [`docs/index.html`](docs/index.html) in this repo (open it in a
+browser). It is set up to publish to GitHub Pages at
+https://auzzy370-wq.github.io/support-ops-pipeline/ once Pages is turned on for
+the repo (Settings → Pages → Source: GitHub Actions).
 
 ## Why this project
 Support and operations teams often work across several tools, each with its own
